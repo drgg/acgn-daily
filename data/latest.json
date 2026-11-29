@@ -1,18 +1,23 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T01:54:57+08:00",
+ "generated_at": "2026-11-29T10:54:49+08:00",
  "count": 158,
  "stories": 2,
  "categories": {
-  "anime": 65,
+  "anime": 60,
   "comic": 10,
-  "game": 58,
-  "novel": 15,
+  "game": 60,
+  "novel": 18,
   "general": 10
  },
  "sources": [
   {
    "name": "Anime News Network",
+   "count": 15,
+   "error": null
+  },
+  {
+   "name": "AUTOMATON",
    "count": 15,
    "error": null
   },
@@ -32,12 +37,12 @@
    "error": null
   },
   {
-   "name": "AUTOMATON",
+   "name": "ラノベニュースオンライン",
    "count": 15,
    "error": null
   },
   {
-   "name": "ラノベニュースオンライン",
+   "name": "GIGAZINE",
    "count": 15,
    "error": null
   },
@@ -49,11 +54,6 @@
   {
    "name": "anilist_airing",
    "count": 20,
-   "error": null
-  },
-  {
-   "name": "GIGAZINE",
-   "count": 15,
    "error": null
   },
   {
@@ -78,6 +78,27 @@
   }
  ],
  "items": [
+  {
+   "id": "69ffc0ee6df3",
+   "title": "The Eminence in Shadow: Phantom Echoes Game to Launch on May 13",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-28/the-eminence-in-shadow-phantom-echoes-game-to-launch-on-may-13/.244274",
+   "source": "Anime News Network",
+   "category": "anime",
+   "lang": "en",
+   "weight": 9,
+   "published": "2026-11-29T08:45:45+08:00",
+   "summary": "Game to run on PS5, Switch 2, PC",
+   "i18n": {
+    "zh": {
+     "title": "《暗影显赫：幻影回响》游戏将于 5 月 13 日推出",
+     "summary": "游戏可在 PS5、Switch 2、PC 上运行"
+    },
+    "ja": {
+     "title": "「The Eminence in Shadow: Phantom Echoes」ゲームが 5 月 13 日にリリース",
+     "summary": "PS5、Switch 2、PC で動作するゲーム"
+    }
+   }
+  },
   {
    "id": "3d3a94449d9f",
    "title": "Fuyu Yukimiya Launches Girl Meets Cakeboy Manga",
@@ -390,6 +411,105 @@
     "ja": {
      "title": "日本のアニメ TV ランキング、11 月 16 日～22 日",
      "summary": "『アポセカリー・ダイアリーズ』シーズン3は3.6%の視聴率を獲得"
+    }
+   }
+  },
+  {
+   "id": "678a503a2878",
+   "title": "ゲームボーイのカートリッジを差し込むと楽曲を鳴らせる不思議なスピーカーのクラウドファンディングが実施中",
+   "url": "https://www.4gamer.net/games/999/G999902/20261129001/",
+   "source": "4Gamer 総合",
+   "category": "game",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-11-29T10:38:18+08:00",
+   "summary": "ゲームボーイのカートリッジを差し込むと楽曲を鳴らせるというスピーカー「RetroSongBird」のクラウドファンディングがKickstarterで行われている。ゲーム内の効果音も鳴らせるほか，懐かしの「ポケットカメラ」をPCに接続できるという。",
+   "i18n": {
+    "zh": {
+     "title": "一款神秘扬声器正在进行众筹，当你插入 Game Boy 卡带时，它就会播放音乐",
+     "summary": "“RetroSongBird”正在 Kickstarter 上进行众筹，这款扬声器可以在插入 Game Boy 卡带时播放歌曲。除了播放游戏中的音效外，您还可以将怀旧的“袖珍相机”连接到您的电脑上。"
+    },
+    "en": {
+     "title": "Crowdfunding is underway for a mysterious speaker that plays music when you insert a Game Boy cartridge",
+     "summary": "Crowdfunding is underway on Kickstarter for ``RetroSongBird,'' a speaker that can play songs when a Game Boy cartridge is inserted. In addition to playing in-game sound effects, you can also connect a nostalgic \"pocket camera\" to your PC."
+    }
+   }
+  },
+  {
+   "id": "cc274048bd20",
+   "title": "GCノベルズ2026年11月刊行のラインナップをご紹介。『婚約者を捨てたら、楽しい魔法学校の生活が待っていました！ 3』『宮廷錬金術師の自由気ままな異世界旅2』など4冊",
+   "url": "https://ln-news.com/articles/127311",
+   "source": "ラノベニュースオンライン",
+   "category": "novel",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-11-29T09:00:00+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "介绍2026年11月出版的GC小说阵容。“当我甩掉未婚夫时，魔法学校的有趣生活正在等待着我！3”和《宫廷炼金术士的自由异世界之旅2》等4本书"
+    },
+    "en": {
+     "title": "Introducing the lineup of GC Novels published in November 2026. “When I dumped my fiance, a fun life at magic school was waiting for me! 3'' and 4 books including ``The Court Alchemist's Free-spirited Journey to Another World 2''"
+    }
+   }
+  },
+  {
+   "id": "a6c561b378d7",
+   "title": "『わたしが恋人になれるわけないじゃん、ムリムリ！（※ムリじゃなかった!?）』水着姿の王塚真唯のノンスケールフィギュアが2027年6月発売",
+   "url": "https://ln-news.com/articles/127265",
+   "source": "ラノベニュースオンライン",
+   "category": "novel",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-11-29T07:00:00+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "“我不可能成为你的爱人，不可能！ （*这不是不可能吗！？）”小冢真衣泳装非比例手办将于 2027 年 6 月发售"
+    },
+    "en": {
+     "title": "``There's no way I can be your lover, no way! (*Wasn’t it impossible!?)” A non-scale figure of Mayi Ozuka in a swimsuit will be released in June 2027"
+    }
+   }
+  },
+  {
+   "id": "a603a9e3413a",
+   "title": "『悪役天才道術士の憤怒 破滅確定だった転生悪役、隠された才能で原作を蹂躙する』のコミカライズ連載が開始",
+   "url": "https://ln-news.com/articles/127292",
+   "source": "ラノベニュースオンライン",
+   "category": "novel",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-11-29T05:00:00+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "《恶道奇才之怒：恶人轮回，恶人必灭，天赋异禀侵犯原著》漫画已开始连载"
+    },
+    "en": {
+     "title": "Comic serialization of “The Fury of a Villainous Genius Taoist: A Reincarnated Villain Who Was Doomed to Destruction, Infringes on the Original Work with His Hidden Talent” has begun"
+    }
+   }
+  },
+  {
+   "id": "2907375f6554",
+   "title": "「フォートナイト」チャプターフィナーレイベント「タイムリミット」12月6日4：00に開催。謎の人物「キャプテンX」の正体がライブパフォーマンスで明らかに",
+   "url": "https://www.4gamer.net/games/144/G014484/20261127053/",
+   "source": "4Gamer 総合",
+   "category": "game",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-11-29T04:00:00+08:00",
+   "summary": "EpicGamesは本日（2026年11月29日），バトルロイヤルゲーム「フォートナイト」において，チャプターフィナーレイベント「タイムリミット」を日本時間12月6日4：00より開催すると発表した。開場は同日3：20となる。",
+   "i18n": {
+    "zh": {
+     "title": "《堡垒之夜》章节结局活动“Time Limit”将于12月6日下午4:00举行。现场表演揭晓神秘人物“X队长”身份",
+     "summary": "Epic Games 今天（2026 年 11 月 29 日）宣布，大逃杀游戏《堡垒之夜》的章节结局活动“Time Limit”将于日本时间 12 月 6 日 4:00 开始。当天下午3点20分开门。"
+    },
+    "en": {
+     "title": "“Fortnite” chapter finale event “Time Limit” will be held on December 6th at 4:00. The identity of the mysterious figure \"Captain X\" is revealed in a live performance",
+     "summary": "Epic Games announced today (November 29, 2026) that the chapter finale event ``Time Limit'' will be held in the battle royale game ``Fortnite'' from 4:00 on December 6, Japan time. Doors will open at 3:20 on the same day."
     }
    }
   },
@@ -798,7 +918,7 @@
    },
    "story": {
     "sources": 2,
-    "heat": 0.87,
+    "heat": 0.67,
     "members": [
      "0d4718c9e2fb"
     ]
@@ -997,6 +1117,153 @@
     },
     "en": {
      "title": "This light novel is amazing! 2027: Dangan Bunko works such as “Rusty Queen Machine Soldier,” “White Commoner Wizard,” and “On the God-Laughing Island” have a strong presence in the books and novels category."
+    }
+   }
+  },
+  {
+   "id": "16fbd60e220d",
+   "title": "淡路島でロトの勇者に！ ニジゲンノモリ「ドラクエ アイランド」大人気特典がリニューアル",
+   "url": "https://animeanime.jp/article/2026/11/29/105181.html",
+   "source": "アニメ！アニメ！",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-11-29T10:30:03+08:00",
+   "summary": "兵庫県立淡路島公園内にある、アニメ×テクノロジー×自然をテーマとした新感覚テーマパーク「ニジゲンノモリ」の人気アトラクション「ドラゴンクエスト アイランド いにしえの魔神と導かれし冒険者たち」において、プレミアムチケットの限定特典として提供中の「ロトの盾バックパックセット」がリニューアルすることがわかった。新たに「ロトのしるしリールホルダー」と「ロトのしるしブックバンド」がセットになり、12月11日の入場分より提供が開始される。",
+   "i18n": {
+    "zh": {
+     "title": "成为淡路岛的彩票英雄！二次元之森《勇者斗恶龙岛》人气福利已续订",
+     "summary": "目前，在兵库县立淡路岛公园内以动漫、科技、自然为主题的新主题公园“虹之森”的热门景点“勇者斗恶龙岛：远古恶魔与引导的冒险家”中，目前以高级门票有限优惠形式提供的“乐透之盾背包套装”已宣布将更新。一套新的“Lotto Sign Reel Holder”和“Lotto Sign Book Band”将于 12 月 11 日开始发售。"
+    },
+    "en": {
+     "title": "Become a lottery hero on Awaji Island! Nijigen no Mori “Dragon Quest Island” popular benefits have been renewed",
+     "summary": "It has been announced that the ``Lotto's Shield Backpack Set'', which is currently being offered as a limited benefit for premium tickets, will be renewed at the popular attraction ``Dragon Quest Island: The Ancient Demon and the Guided Adventurers'' at ``Nijigennomori'', a new theme park with the theme of anime, technology, and nature located in Hyogo Prefectural Awajishima Park. A new set of ``Lotto Sign Reel Holder'' and ``Lotto Sign Book Band'' will be available starting from December 11th."
+    }
+   }
+  },
+  {
+   "id": "cb8e8cbca171",
+   "title": "「PEANUTS」スポーツを楽しむスヌーピーが超キュート♡ふわもこ素材のサガラ刺繍ポーチが新登場",
+   "url": "https://animeanime.jp/article/2026/11/29/105180.html",
+   "source": "アニメ！アニメ！",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-11-29T10:00:03+08:00",
+   "summary": "『PEANUTS（ピーナッツ）』より、カレッジロゴ風の文字やもこもこの「サガラ刺繍」が可愛い2種のポーチが登場。2026年11月下旬より販売される。",
+   "i18n": {
+    "zh": {
+     "title": "享受运动的“PEANUTS”史努比超可爱♡由蓬松材料制成的相乐刺绣袋现已上市",
+     "summary": "从“PEANUTS”开始，现在有两种可爱的小袋，上面有大学标志风格的字母和蓬松的“相良刺绣”。将于 2026 年 11 月下旬开始发售。"
+    },
+    "en": {
+     "title": "\"PEANUTS\" Snoopy enjoying sports is super cute ♡ Sagara embroidery pouch made of fluffy material is now available",
+     "summary": "From ``PEANUTS'', two types of cute pouches with college logo style letters and fluffy ``Sagara embroidery'' are now available. It will be on sale from late November 2026."
+    }
+   }
+  },
+  {
+   "id": "ac03de9a3a2e",
+   "title": "『サブノーティカ2』初の大型アプデは12月1日配信。『ホロウナイト シルクソング』の無料大型DLCは12月11日配信。今週の見逃せないゲーム記事7選",
+   "url": "https://automaton-media.com/articles/newsjp/20261129-481490/",
+   "source": "AUTOMATON",
+   "category": "game",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-11-29T09:52:42+08:00",
+   "summary": "今週のAUTOMATONにて反響の大きかったゲーム紹介系記事を中心に、7本の記事をピックアップ。今週は『サブノーティカ2』のほか、『ホロウナイト シルクソング』や『Drain The Pit』などが話題となった。",
+   "i18n": {
+    "zh": {
+     "title": "《深海迷航 2》的第一个重大更新将于 12 月 1 日发布。 《空洞骑士丝歌》免费大型DLC将于12月11日发售。本周 7 篇必看的游戏文章",
+     "summary": "我们挑选了 7 篇文章，重点关注本周 AUTOMATON 反响热烈的游戏介绍文章。本周，除了《深海迷航2》之外，《空洞骑士Silksong》和《Drain The Pit》也成为热门话题。"
+    },
+    "en": {
+     "title": "The first major update for \"Subnautica 2\" will be released on December 1st. The free large-scale DLC for “Hollow Knight Silk Song” will be released on December 11th. 7 must-see gaming articles this week",
+     "summary": "We have picked up 7 articles, focusing on game introduction articles that received a great response from this week's AUTOMATON. This week, in addition to ``Subnautica 2'', ``Hollow Knight Silksong'' and ``Drain The Pit'' were also talked about."
+    }
+   }
+  },
+  {
+   "id": "81c1e2f85920",
+   "title": "「ゼルダ」マスターソードが目覚まし時計に…起きたら7年後!? ルピーが稼げるツボ型貯金箱も【一番くじ】",
+   "url": "https://animeanime.jp/article/2026/11/29/105179.html",
+   "source": "アニメ！アニメ！",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-11-29T09:30:02+08:00",
+   "summary": "『ゼルダの伝説』シリーズより、「一番くじ ゼルダの伝説 ハイラルコレクション」が登場。マスターソードの目覚まし時計や、ルピーゲット音が鳴るツボ型貯金箱、ハートの器の茶碗など、ゲームの要素を取り入れたアイテムをラインナップし、2026年12月5日より順次発売される。",
+   "i18n": {
+    "zh": {
+     "title": "《塞尔达传说》大师之剑变成了闹钟……7年后你醒来时！？还有一个罐形存钱罐，可以赚取卢比[一番签]",
+     "summary": "《塞尔达传说》系列中的《一番久事塞尔达传说海拉尔合集》现已发售。该系列包括融入了游戏元素的物品，如大师剑闹钟、让卢比发出声音的罐形存钱罐和心形碗，将于 2026 年 12 月 5 日起依次发售。"
+    },
+    "en": {
+     "title": "\"Zelda\" Master Sword becomes an alarm clock... 7 years later when you wake up!? There is also a pot-shaped piggy bank where you can earn rupees [Ichiban Kuji]",
+     "summary": "From the \"The Legend of Zelda\" series, \"Ichiban Kuji The Legend of Zelda Hyrule Collection\" is now available. The lineup includes items that incorporate elements of the game, such as a Master Sword alarm clock, a pot-shaped piggy bank that makes a rupee get sound, and a heart-shaped bowl, and will be released sequentially from December 5, 2026."
+    }
+   }
+  },
+  {
+   "id": "c0894bd3f365",
+   "title": "「ポケモン」ピカチュウのスマホケース、モンスターボールのイヤホンケースも☆ ピクセルアートで表現【CASETiFY】",
+   "url": "https://animeanime.jp/article/2026/11/29/105178.html",
+   "source": "アニメ！アニメ！",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-11-29T09:00:03+08:00",
+   "summary": "ピカチュウたちがCASETiFYのテックアクセサリーになって登場♪ 日常にポケモンたちを取り入れよう！",
+   "i18n": {
+    "zh": {
+     "title": "《精灵宝可梦》皮卡丘智能手机保护壳和怪兽球耳机保护壳☆以像素艺术表现[CASETiFY]",
+     "summary": "皮卡丘等现已作为 CASETiFY 科技配件上市♪ 将神奇宝贝融入您的日常生活！"
+    },
+    "en": {
+     "title": "\"Pokemon\" Pikachu smartphone case and monster ball earphone case ☆ Expressed with pixel art [CASETiFY]",
+     "summary": "Pikachu and others are now available as CASETiFY tech accessories ♪ Incorporate Pokémon into your daily life!"
+    }
+   }
+  },
+  {
+   "id": "e550c8f955bc",
+   "title": "「サンリオ」キティ、マイメロ、クロミとおめかし♡ふわふわ＆キラキラのファーパーカーが新登場",
+   "url": "https://animeanime.jp/article/2026/11/29/105177.html",
+   "source": "アニメ！アニメ！",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-11-29T08:30:03+08:00",
+   "summary": "AS KNOW AS plusから『サンリオキャラクターズ』のファーパーカーが登場！2026年11月26日（木）18時より、「ZOZOTOWN」「Rakuten Fashion」および「AS KNOW AS plus」店舗にて発売中だ。",
+   "i18n": {
+    "zh": {
+     "title": "“Sanrio”Kitty、My Melody、Kuromi 装扮♡新的蓬松闪亮的毛皮派克大衣",
+     "summary": "AS KNOW AS plus 现已发售“Sanrio 角色”毛皮派克大衣！将于2026年11月26日（星期四）18:00起在“ZOZOTOWN”、“Rakuten Fashion”、“AS KNOW AS plus”店铺发售。"
+    },
+    "en": {
+     "title": "\"Sanrio\" Kitty, My Melody, and Kuromi dress up ♡ New fluffy and sparkling fur parka",
+     "summary": "\"Sanrio Characters\" fur parka is now available from AS KNOW AS plus! It will be on sale at \"ZOZOTOWN\", \"Rakuten Fashion\" and \"AS KNOW AS plus\" stores from 18:00 on Thursday, November 26, 2026."
+    }
+   }
+  },
+  {
+   "id": "3d158de61425",
+   "title": "「鬼滅の刃」炭治郎が“透き通る世界”を見出したシーンを立体化！ 無限城の床や天井をイメージしたジオラマ風デザインも必見♪",
+   "url": "https://animeanime.jp/article/2026/11/29/105176.html",
+   "source": "アニメ！アニメ！",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-11-29T08:00:03+08:00",
+   "summary": "アニメ『鬼滅の刃』より「[STARTune] 竈門炭治郎-透き通る世界への覚醒-」が一般店頭販売商品として登場。こちらはフィギュアーツZERO STARTuneシリーズのアイテムとなっており、2026年12月1日より予約受付が開始される。価格は8,250円（税込）で、発売は2027年5月を予定だ。",
+   "i18n": {
+    "zh": {
+     "title": "《鬼灭之刃》中炭治郎发现“透明世界”的场景的三维版！千万不要错过以无限城的地板和天花板为灵感的立体模型风格的设计♪",
+     "summary": "出自动画《鬼灭之刃》的“[STARTune]灶门炭治郎 - 透明世界的觉醒 -”现已作为一般非处方药发​​售。这是 Figuarts ZERO STARTune 系列的商品，将于 2026 年 12 月 1 日开始预订。售价为 8,250 日元（含税），预计于 2027 年 5 月发售。"
+    },
+    "en": {
+     "title": "A three-dimensional version of the scene in “Demon Slayer: Kimetsu no Yaiba” where Tanjiro discovers the “transparent world”! Don't miss the diorama-style design inspired by the floor and ceiling of Mugen Castle♪",
+     "summary": "From the anime \"Demon Slayer: Kimetsu no Yaiba\", \"[STARTune] Tanjiro Kamado - Awakening to the Transparent World -\" is now available as a general over-the-counter product. This is an item from the Figuarts ZERO STARTune series, and reservations will begin from December 1, 2026. The price is 8,250 yen (tax included), and release is scheduled for May 2027."
     }
    }
   },
@@ -1632,7 +1899,7 @@
    },
    "story": {
     "sources": 2,
-    "heat": 0.93,
+    "heat": 0.72,
     "members": [
      "a507924a40bf"
     ]
@@ -2256,7 +2523,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2275,7 +2542,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2294,7 +2561,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2313,7 +2580,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2332,7 +2599,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2351,7 +2618,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2370,7 +2637,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2389,7 +2656,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2408,7 +2675,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2427,7 +2694,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2446,7 +2713,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2465,7 +2732,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2484,7 +2751,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2503,7 +2770,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2522,7 +2789,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-11-29T01:50:57+08:00",
+   "published": "2026-11-29T10:51:20+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2534,234 +2801,6 @@
    }
   },
   {
-   "id": "0e052ec7a6a8",
-   "title": "【今日放送 15:29】しろたん 第9集",
-   "url": "https://anilist.co/anime/209709",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日15:29播出】Sirotan 第9卷"
-    },
-    "en": {
-     "title": "[Broadcast today 15:29] Sirotan Volume 9"
-    }
-   }
-  },
-  {
-   "id": "ea0e451977b7",
-   "title": "【今日放送 15:30】クレヨンしんちゃん 第1363集",
-   "url": "https://anilist.co/anime/966",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日15:30播出】蜡笔小新 第1363集"
-    },
-    "en": {
-     "title": "[Broadcast today 15:30] Crayon Shin-chan Episode 1363"
-    }
-   }
-  },
-  {
-   "id": "478adac7219f",
-   "title": "【今日放送 16:00】ドラえもん (2005) 第943集",
-   "url": "https://anilist.co/anime/8687",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日16:00播出】哆啦A梦（2005）第943集"
-    },
-    "en": {
-     "title": "[Broadcast today 16:00] Doraemon (2005) Episode 943"
-    }
-   }
-  },
-  {
-   "id": "6349a5b686cc",
-   "title": "【今日放送 16:30】朱色の仮面 第8集",
-   "url": "https://anilist.co/anime/195571",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日16:30播出】朱红面具第8卷"
-    },
-    "en": {
-     "title": "[Broadcast today 16:30] Vermilion Mask Volume 8"
-    }
-   }
-  },
-  {
-   "id": "c9836bc0a40f",
-   "title": "【今日放送 17:25】マロニエ王国の七人の騎士 第9集",
-   "url": "https://anilist.co/anime/212799",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日17:25播出】马罗尼尔王国七骑士第9卷"
-    },
-    "en": {
-     "title": "[Broadcast today 17:25] Seven Knights of the Marronnier Kingdom Volume 9"
-    }
-   }
-  },
-  {
-   "id": "4f6910d727a2",
-   "title": "【今日放送 20:00】ロメリア戦記 〜魔王を倒した後も人類やばそうだから軍隊組織した〜 第9集",
-   "url": "https://anilist.co/anime/180894",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日20:00播出】罗梅莉亚战记～即使打倒了魔王，人类似乎也陷入了困境，所以我们组织了军队～第9集"
-    },
-    "en": {
-     "title": "[Broadcast today 20:00] Romeria Senki ~ Even after defeating the Demon King, humanity seemed to be in trouble, so we organized an army ~ Episode 9"
-    }
-   }
-  },
-  {
-   "id": "a7c0415c9be7",
-   "title": "【今日放送 21:00】転生した大聖女は、聖女であることをひた隠す 第10集",
-   "url": "https://anilist.co/anime/187402",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日21:00播出】转世大圣隐瞒自己是圣人的事实第10集"
-    },
-    "en": {
-     "title": "[Broadcast today 21:00] The reincarnated Great Saint hides the fact that she is a saint Episode 10"
-    }
-   }
-  },
-  {
-   "id": "cba2646e4c64",
-   "title": "【今日放送 21:30】野生のラスボスが現れた！ 第2期 第10集",
-   "url": "https://anilist.co/anime/204389",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日21:30播出】狂野最终boss登场！第二季第10卷"
-    },
-    "en": {
-     "title": "[Broadcast today 21:30] The wild final boss has appeared! 2nd season Volume 10"
-    }
-   }
-  },
-  {
-   "id": "9a7ded5eb959",
-   "title": "【今日放送 22:00】ブラッククローバー 第2期 第9集",
-   "url": "https://anilist.co/anime/195604",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日22:00播出】黑色五叶草第二季第9集"
-    },
-    "en": {
-     "title": "[Broadcast today 22:00] Black Clover Season 2 Episode 9"
-    }
-   }
-  },
-  {
-   "id": "db9f97469c98",
-   "title": "【今日放送 22:30】バーテックスフォース 第9集",
-   "url": "https://anilist.co/anime/209562",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日22:30播出】Vertex Force Vol. 1 9"
-    },
-    "en": {
-     "title": "[Broadcast today 22:30] Vertex Force Vol. 9"
-    }
-   }
-  },
-  {
-   "id": "29da999acc93",
-   "title": "【今日放送 22:30】#ゾンビさがしてます 第8集",
-   "url": "https://anilist.co/anime/199007",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日22:30播出】#寻找僵尸第8集"
-    },
-    "en": {
-     "title": "[Broadcast today 22:30] #Looking for zombies Episode 8"
-    }
-   }
-  },
-  {
-   "id": "1271610913c1",
-   "title": "【今日放送 22:45】恐怖コレクター 第8集",
-   "url": "https://anilist.co/anime/203473",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日22:45播出】恐怖收藏家Vol. 8"
-    },
-    "en": {
-     "title": "[Broadcast today 22:45] Horror Collector Vol. 8"
-    }
-   }
-  },
-  {
    "id": "52deeb170a8c",
    "title": "【今日放送 23:00】マジカル★エクスプローラー エロゲの友人キャラに転生したけど、ゲーム知識使って自由に生きる 第10集",
    "url": "https://anilist.co/anime/169581",
@@ -2769,7 +2808,7 @@
    "category": "anime",
    "lang": "ja",
    "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
+   "published": "2026-11-29T10:51:19+08:00",
    "summary": "",
    "i18n": {
     "zh": {
@@ -2788,7 +2827,7 @@
    "category": "anime",
    "lang": "ja",
    "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
+   "published": "2026-11-29T10:51:19+08:00",
    "summary": "",
    "i18n": {
     "zh": {
@@ -2807,7 +2846,7 @@
    "category": "anime",
    "lang": "ja",
    "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
+   "published": "2026-11-29T10:51:19+08:00",
    "summary": "",
    "i18n": {
     "zh": {
@@ -2826,7 +2865,7 @@
    "category": "anime",
    "lang": "ja",
    "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
+   "published": "2026-11-29T10:51:19+08:00",
    "summary": "",
    "i18n": {
     "zh": {
@@ -2845,7 +2884,7 @@
    "category": "anime",
    "lang": "ja",
    "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
+   "published": "2026-11-29T10:51:19+08:00",
    "summary": "",
    "i18n": {
     "zh": {
@@ -2864,7 +2903,7 @@
    "category": "anime",
    "lang": "ja",
    "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
+   "published": "2026-11-29T10:51:19+08:00",
    "summary": "",
    "i18n": {
     "zh": {
@@ -2883,7 +2922,7 @@
    "category": "anime",
    "lang": "ja",
    "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
+   "published": "2026-11-29T10:51:19+08:00",
    "summary": "",
    "i18n": {
     "zh": {
@@ -2902,7 +2941,7 @@
    "category": "anime",
    "lang": "ja",
    "weight": 6,
-   "published": "2026-11-29T01:50:56+08:00",
+   "published": "2026-11-29T10:51:19+08:00",
    "summary": "",
    "i18n": {
     "zh": {
@@ -2914,23 +2953,44 @@
    }
   },
   {
-   "id": "73b11d31ba8e",
-   "title": "なぜ妻は自分を殺したのか？緻密なピクセルアートで描くサイバーパンク・ミステリーADV『Kill Me Yesterday』【WePlay Expo 2026】",
-   "url": "http://www.gamespark.jp/article/2026/11/28/175424.html",
-   "source": "Game*Spark",
-   "category": "game",
+   "id": "1b07de06e093",
+   "title": "日本人の身長は約1500年間にわたって低下し続けていたことが判明",
+   "url": "https://gigazine.net/news/20261129-japanese-height-history/",
+   "source": "GIGAZINE",
+   "category": "general",
    "lang": "ja",
-   "weight": 6,
-   "published": "2026-11-28T20:00:03+08:00",
-   "summary": "中国・上海で開催された「WePlay Expo 2026」にて、サイバーパンク・ミステリーアドベンチャー『Kill Me Yesterday』を試遊しました。緻密なピクセルアートによるハードボイルドな世界観や、映画を思わせるシネマティックな演出など、気になるところの多い一作です。",
+   "weight": 5,
+   "published": "2026-11-29T08:00:00+08:00",
+   "summary": "人間の身長は遺伝的な要因だけでなく、成長期の栄養状態や健康状態にも左右されるため、過去の人々の生活水準を知る手がかりとなります。ドイツのテュービンゲン大学やマックス・プランク地球人類学研究所などの研究チームが、ヨーロッパとアジアの45カ国から出土した1万8457人分の骨格データを分析し、約7000年間にわたる人間の身長の変化と経済発展の関係を明らかにしました。続きを読む...",
    "i18n": {
     "zh": {
-     "title": "为什么我的妻子要杀我？赛博朋克之谜 ADV 《Kill Me Yesterday》采用细致的像素艺术绘制 [WePlay Expo 2026]",
-     "summary": "在中国上海举办的“WePlay Expo 2026”上，我们尝试了赛博朋克悬疑冒险游戏《昨天杀掉我》。这是一部具有许多有趣特征的作品，例如硬派的世界观和细致的像素艺术以及让人想起电影的电影制作。"
+     "title": "原来日本人的身高持续下降了约1500年",
+     "summary": "人的身高不仅由遗传因素决定，还与生长期的营养和健康状况有关，这为过去人们的生活水平提供了线索。德国蒂宾根大学和马克斯·普朗克地球人类学研究所的研究小组分析了从欧洲和亚洲45个国家出土的18457人的骨骼数据，揭示了约7000年来人类身高变化与经济发展之间的关系。阅读更多..."
     },
     "en": {
-     "title": "Why did my wife kill me? Cyberpunk mystery ADV “Kill Me Yesterday” drawn with detailed pixel art [WePlay Expo 2026]",
-     "summary": "At \"WePlay Expo 2026\" held in Shanghai, China, we tried out the cyberpunk mystery adventure \"Kill Me Yesterday\". This is a work that has many interesting features, such as the hard-boiled world view with detailed pixel art and the cinematic production reminiscent of movies."
+     "title": "It turns out that the height of Japanese people has continued to decline for about 1500 years",
+     "summary": "Human height is determined not only by genetic factors, but also by nutritional and health conditions during the growth period, which provides clues to the living standards of people in the past. A research team from the University of Tübingen in Germany and the Max Planck Institute for Geoanthropology analyzed skeletal data of 18,457 people excavated from 45 countries in Europe and Asia, and revealed the relationship between changes in human height and economic development over about 7,000 years. read more..."
+    }
+   }
+  },
+  {
+   "id": "1017eeda3fbd",
+   "title": "化学者が消えるタトゥーを考案",
+   "url": "https://gigazine.net/news/20261129-invisivle-tatoo-inks/",
+   "source": "GIGAZINE",
+   "category": "general",
+   "lang": "ja",
+   "weight": 5,
+   "published": "2026-11-29T07:00:00+08:00",
+   "summary": "UVライトを当てると浮かび上がり、UVライトを消してもしばらく見え続けるという「一定時間で消えるタトゥー」用のインクが開発されました。タトゥーのほか医療用途への応用も考えられています。続きを読む...",
+   "i18n": {
+    "zh": {
+     "title": "化学家发明永久纹身",
+     "summary": "人们已经开发出一种用于“纹身在一定时间后消失”的墨水，这种纹身在暴露于紫外线下时会出现，即使在关闭紫外线后一段时间内仍然可见。除了纹身之外，它也被考虑用于医疗应用。阅读更多..."
+    },
+    "en": {
+     "title": "Chemist invents permanent tattoo",
+     "summary": "An ink has been developed for ``tattoos that disappear after a certain period of time'' that appears when exposed to UV light and remains visible for a while even after the UV light is turned off. In addition to tattoos, it is also being considered for medical applications. read more..."
     }
    }
   },
@@ -3103,234 +3163,192 @@
    }
   },
   {
-   "id": "b0bea4890a53",
-   "title": "AI音声による虚偽通報が深刻化",
-   "url": "https://gigazine.net/news/20261128-fake-911-call-ai/",
-   "source": "GIGAZINE",
-   "category": "general",
-   "lang": "ja",
-   "weight": 5,
-   "published": "2026-11-28T07:00:00+08:00",
-   "summary": "人間の声色と変わらないAI音声が登場したことで、警察への虚偽通報が相次いでいることがアメリカで問題視されていると、海外メディアのNPRが報じています。続きを読む...",
-   "i18n": {
-    "zh": {
-     "title": "AI语音误报现象愈演愈烈",
-     "summary": "海外媒体NPR报道称，随着与人类声音相似的人工智能语音的出现，一系列向警方虚假举报正在成为美国的一个问题。阅读更多..."
-    },
-    "en": {
-     "title": "False reporting by AI voice is becoming more serious",
-     "summary": "Overseas media NPR reports that with the advent of AI voices that are similar to human voices, a series of false reports to the police are becoming a problem in the United States. read more..."
-    }
-   }
-  },
-  {
-   "id": "3d9966166a60",
-   "title": "シンプルな構文で美しい図を自動生成する「D2」が進化、非営利化で独自レイアウトエンジンもオープンソース化",
-   "url": "https://gigazine.net/news/20261127-d2/",
-   "source": "GIGAZINE",
-   "category": "general",
-   "lang": "ja",
-   "weight": 5,
-   "published": "2026-11-27T22:00:00+08:00",
-   "summary": "テキストで図形や矢印の関係を記述するだけで図を自動生成できる「D2」は、2022年に基本的な使い方をレビューしました。その後は手描き風のデザインやアニメーション、ターミナルでも表示できるASCII出力などに対応し、図の表現方法が広がっています。2026年9月には運営体制が非営利に切り替わり、独自の自動配置エンジンもオープンソース化されたので、追加された機能を中心に改めて使ってみました。続きを読む...",
-   "i18n": {
-    "zh": {
-     "title": "“D2”，用简单的语法自动生成漂亮的图表，已经进化，变得非商业化，并开源了自己的布局引擎",
-     "summary": "2022年，我们回顾了“D2”的基本用法，它可以通过简单地描述文本中的形状和箭头之间的关系来自动生成图表。从那时起，表达图表的方法得到了扩展，支持手绘设计、动画和可以在终端上显示的 ASCII 输出。 2026年9月，管理系统转为非盈利，独特的自动投放引擎开源，所以我再次尝试使用它，重点关注增加的功能。阅读更多..."
-    },
-    "en": {
-     "title": "\"D2\", which automatically generates beautiful diagrams with simple syntax, has evolved, becoming non-commercial and making its own layout engine open source",
-     "summary": "In 2022, we reviewed the basic usage of ``D2,'' which can automatically generate diagrams simply by describing the relationships between shapes and arrows in text. Since then, the methods of expressing diagrams have expanded with support for hand-drawn designs, animations, and ASCII output that can be displayed on terminals. In September 2026, the management system changed to non-profit, and the unique automatic placement engine was made open source, so I tried using it again, focusing on the added functions. read more..."
-    }
-   }
-  },
-  {
-   "id": "fb188b5693a8",
-   "title": "【漫画更新】SSS-Rank Dungeon de Knife Ippon Tewatasare Tsuihou Sareta Shiro Madoushi: Yggdrasil no Noroi ni Yori Jakuten de Aru Maryoku Fusoku o Kokufukushi Sekai Saikyou e to Itaru 第 34.1 话",
-   "url": "https://mangadex.org/chapter/c1d54b16-b92e-47b6-91b1-21dbad0001f6",
+   "id": "71aff28e37c6",
+   "title": "【漫画更新】Isekai Henkyou Meshi 第 64 话「Kairo Tempura Soba」",
+   "url": "https://mangadex.org/chapter/1e831ef3-0a89-41ae-868f-8a41626d689b",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-11-29T01:50:58+08:00",
+   "published": "2026-11-29T10:51:21+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】SSS-Rank ダンジョンでナイフ 一本手渡され追放された白魔道士 ユグドラシルのノロイより邪天でとある魔力フーソクを国福し世界最強へ 第34.1話"
+     "title": "【マンガ更新】異世界転生飯 第64話「カイロ天ぷらそば」"
     },
     "en": {
-     "title": "[Manga Update] SSS-Rank Dungeon de Knife Ippon Tewatasare Tsuihou Sareta Shiro Madoushi: Yggdrasil no Noroi ni Yori Jakuten de Aru Maryoku Fusoku o Kokufukushi Sekai Saikyou e to Itaru Chapter 34.1"
+     "title": "【Manga Update】Isekai Henkyou Meshi Chapter 64 \"Kairo Tempura Soba\""
     }
    }
   },
   {
-   "id": "17bef87bbe7a",
-   "title": "【漫画更新】Onee-chan ga Kita 第 102 话",
-   "url": "https://mangadex.org/chapter/4b2b91a9-7e33-4f45-94ce-7514ce29a785",
+   "id": "0bb228bb1b39",
+   "title": "【漫画更新】Class no Gal ni Kuuki Atsukai Sareteimasu 第 88.5 话「Dress Up Nokki ⑥」",
+   "url": "https://mangadex.org/chapter/7a05bcaa-fa27-464b-b01d-c70bc331e5ba",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-11-29T01:50:58+08:00",
+   "published": "2026-11-29T10:51:21+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【漫画更新】お姉ちゃんが来た 第102話"
+     "title": "【マンガ更新】クラスのギャルに空気が読まれてます 第88.5話「ドレスアップのっき⑥」"
     },
     "en": {
-     "title": "【Manga Update】Onee-chan ga Kita Chapter 102"
+     "title": "【Manga Update】Class no Gal ni Kuuki Atsukai Sareteimasu Chapter 88.5 \"Dress Up Nokki ⑥\""
     }
    }
   },
   {
-   "id": "2ba042227326",
-   "title": "【漫画更新】Pura Pura Chicketta 第 6 话「Windmills and Waterfronts By the Food Truck」",
-   "url": "https://mangadex.org/chapter/95000b9d-7394-41d1-9104-537e93392f08",
+   "id": "576340232fbe",
+   "title": "【漫画更新】Cursed is the Flesh 第 8.1 话「[NSFW] Extra: Me & The Moon Priestess」",
+   "url": "https://mangadex.org/chapter/220fffe1-02f5-4b8a-aee9-28f59d87c44d",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-11-29T01:50:58+08:00",
+   "published": "2026-11-29T10:51:21+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】ぷらぷらチケッタ 第6話「キッチンカーで風車と水辺」"
+     "title": "[マンガ更新] Cursed is the Flesh Chapter 8.1「[NSFW] Extra: Me & The Moon Priestess」"
     },
     "en": {
-     "title": "【Manga Update】Pura Pura Chicketta Chapter 6 \"Windmills and Waterfronts By the Food Truck\""
+     "title": "[Manga Update] Cursed is the Flesh Chapter 8.1 \"[NSFW] Extra: Me & The Moon Priestess\""
     }
    }
   },
   {
-   "id": "8065841afbc7",
-   "title": "【漫画更新】Chirizokonai no Hiraeth 第 7 话",
-   "url": "https://mangadex.org/chapter/d09561ce-7d64-4fdf-907e-5a5be0f9400a",
+   "id": "314456acf6e4",
+   "title": "【漫画更新】Cursed is the Flesh 第 8 话「The boy」",
+   "url": "https://mangadex.org/chapter/cd4d5c73-397f-46da-882b-6ef026b46dcd",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-11-29T01:50:58+08:00",
+   "published": "2026-11-29T10:51:21+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】散り際のヒラエス 第7話"
+     "title": "【コミック更新】Cursed is the Fish Chapter 8「少年」"
     },
     "en": {
-     "title": "【Manga Update】Chirizokonai no Hiraeth Chapter 7"
+     "title": "[Comic Update] Cursed is the Flesh Chapter 8 \"The boy\""
     }
    }
   },
   {
-   "id": "cd07f1c86b33",
-   "title": "【漫画更新】Kusozako Boukou Oshii-san 第 22 话「Together」",
-   "url": "https://mangadex.org/chapter/d39d7de3-daf8-48a2-beae-a89b247f8a58",
+   "id": "77e8adfdfee8",
+   "title": "【漫画更新】Cursed is the Flesh 第 7 话「The Deal」",
+   "url": "https://mangadex.org/chapter/9f03bced-b555-49ae-8cb6-faf9cf738c84",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-11-29T01:50:58+08:00",
+   "published": "2026-11-29T10:51:21+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】クソザコ冒険押井さん 第22話「一緒に」"
+     "title": "【マンガ更新】Cursed is the Fish 第7章「取引」"
     },
     "en": {
-     "title": "【Manga Update】Kusozako Boukou Oshii-san Chapter 22 \"Together\""
+     "title": "[Manga Update] Cursed is the Flesh Chapter 7 \"The Deal\""
     }
    }
   },
   {
-   "id": "b3ba5f1f5165",
-   "title": "【漫画更新】Buta Kizoku wa Mirai wo Kiri Hiraku you desu 第 24.2 话「The Final Match」",
-   "url": "https://mangadex.org/chapter/fea02d62-fdae-44a3-89b7-17f839619bb8",
+   "id": "5c6d04226212",
+   "title": "【漫画更新】Eko Eko Azarak 第 154 话「The Ocean Knows」",
+   "url": "https://mangadex.org/chapter/323ee73b-6bf9-4b1b-b073-ec181cc2d502",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-11-29T01:50:58+08:00",
+   "published": "2026-11-29T10:51:21+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】豚貴族は未来を切り開く君です 第24.2話「決勝戦」"
+     "title": "【マンガ更新】エコエコアザラク 第154話「海は知っている」"
     },
     "en": {
-     "title": "【Manga Update】Buta Kizoku wa Mirai wo Kiri Hiraku you desu Chapter 24.2 \"The Final Match\""
+     "title": "【Manga Update】Eko Eko Azarak Chapter 154 \"The Ocean Knows\""
     }
    }
   },
   {
-   "id": "3b350d24014d",
-   "title": "【漫画更新】Aoi Homura no Majo 第 1 话",
-   "url": "https://mangadex.org/chapter/ab8e0b5f-fb15-4ce7-ad2c-fa666ddd5d06",
+   "id": "c5748320dc78",
+   "title": "【漫画更新】Code Geass: Hangyaku no Lelouch - Lost Stories 第 5 话「 Awakening of Vengeance (05)」",
+   "url": "https://mangadex.org/chapter/7d829fc7-085a-462a-899f-cf0014563b9b",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-11-29T01:50:58+08:00",
+   "published": "2026-11-29T10:51:21+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】蒼い焔の魔女 第1話"
+     "title": "【マンガ更新】コードギアス 反逆のルルーシュ Lost Stories 第5章「復讐の目覚め(05)」"
     },
     "en": {
-     "title": "【Manga Update】Aoi Homura no Majo Chapter 1"
+     "title": "【Manga Update】Code Geass: Hangyaku no Lelouch - Lost Stories Chapter 5 \"Awakening of Vengeance (05)\""
     }
    }
   },
   {
-   "id": "4f694bfd6287",
-   "title": "【漫画更新】Angnyeogyosil 第 69 话",
-   "url": "https://mangadex.org/chapter/45db4c93-1661-4965-ac98-8fd749cffe16",
+   "id": "1e26cce24f7f",
+   "title": "【漫画更新】Serial Killer Isekai ni Oritatsu 第 49 话「The Serial Killer And A Black Roar」",
+   "url": "https://mangadex.org/chapter/0a1941c2-cacb-4bb4-a729-d93c5811d8ed",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-11-29T01:50:58+08:00",
+   "published": "2026-11-29T10:51:21+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【コミック更新】アンニョギョシル 第69話"
+     "title": "【マンガ更新】シリアルキラー異世界に散る 第49話「連続殺人犯と黒い咆哮」"
     },
     "en": {
-     "title": "【Comic Update】Angnyeogyosil Chapter 69"
+     "title": "【Manga Update】Serial Killer Isekai ni Oritatsu Chapter 49 \"The Serial Killer And A Black Roar\""
     }
    }
   },
   {
-   "id": "db7096350596",
-   "title": "【漫画更新】Touhou - Kappa-Squad 第 7.1 话「Omake 1」",
-   "url": "https://mangadex.org/chapter/b706e2df-68c4-4696-b140-720dacdcf62e",
+   "id": "270145c30133",
+   "title": "【漫画更新】Crystal Age 第 102 话「First Lesson」",
+   "url": "https://mangadex.org/chapter/9aa2d798-6aa5-476f-a1f0-d14fda8a9cf5",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-11-29T01:50:58+08:00",
+   "published": "2026-11-29T10:51:21+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】東方河童隊 第7.1章「おまけ１」"
+     "title": "【マンガ更新】クリスタル・エイジ 第102話「初めてのレッスン」"
     },
     "en": {
-     "title": "【Manga Update】Touhou - Kappa-Squad Chapter 7.1 \"Omake 1\""
+     "title": "【Manga Update】Crystal Age Chapter 102 \"First Lesson\""
     }
    }
   },
   {
-   "id": "e5284fa565ae",
-   "title": "【漫画更新】Empire: the hidden heir 第 81 话「EP 37. part 2」",
-   "url": "https://mangadex.org/chapter/30228448-449c-48d3-8cae-42f033409836",
+   "id": "c43d32afe937",
+   "title": "【漫画更新】Crystal Age 第 101 话「Gospel」",
+   "url": "https://mangadex.org/chapter/f86f9566-cdf6-4436-94cb-080edda46840",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-11-29T01:50:58+08:00",
+   "published": "2026-11-29T10:51:21+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【コミック更新】Empire: 隠された後継者 第81章「EP 37.part 2」"
+     "title": "【コミック更新】クリスタル・エイジ 第101話「福音」"
     },
     "en": {
-     "title": "【Comic Update】Empire: the hidden heir Chapter 81 \"EP 37. part 2\""
+     "title": "【Comic Update】Crystal Age Chapter 101 \"Gospel\""
     }
    }
   }
