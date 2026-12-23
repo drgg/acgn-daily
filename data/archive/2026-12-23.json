@@ -1,14 +1,14 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T01:22:07+08:00",
- "count": 150,
- "stories": 6,
+ "generated_at": "2026-12-23T10:01:24+08:00",
+ "count": 156,
+ "stories": 2,
  "categories": {
   "anime": 54,
-  "comic": 15,
-  "game": 53,
-  "novel": 15,
-  "general": 13
+  "comic": 10,
+  "game": 65,
+  "novel": 18,
+  "general": 9
  },
  "sources": [
   {
@@ -17,12 +17,12 @@
    "error": null
   },
   {
-   "name": "アニメ！アニメ！",
+   "name": "AUTOMATON",
    "count": 15,
    "error": null
   },
   {
-   "name": "AUTOMATON",
+   "name": "アニメ！アニメ！",
    "count": 15,
    "error": null
   },
@@ -37,11 +37,6 @@
    "error": null
   },
   {
-   "name": "触乐",
-   "count": 0,
-   "error": "HTTPError: 502 Server Error: Bad Gateway for url: http://www.chuapp.com/feed"
-  },
-  {
    "name": "ラノベニュースオンライン",
    "count": 15,
    "error": null
@@ -52,13 +47,13 @@
    "error": null
   },
   {
-   "name": "GIGAZINE",
-   "count": 15,
+   "name": "anilist_airing",
+   "count": 13,
    "error": null
   },
   {
-   "name": "anilist_airing",
-   "count": 12,
+   "name": "GIGAZINE",
+   "count": 15,
    "error": null
   },
   {
@@ -72,12 +67,138 @@
    "error": null
   },
   {
+   "name": "触乐",
+   "count": 15,
+   "error": null
+  },
+  {
    "name": "jikan_season_now",
    "count": 0,
    "error": "ConnectionError: HTTPSConnectionPool(host='api.jikan.moe', port=443): Max retries exceeded with url: /v4/seasons/now?limit=10&sfw=true (Caused by NewConnectionError(\"HTTPSConnection(host='api.jikan.moe', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
   }
  ],
  "items": [
+  {
+   "id": "a24fb829b5dd",
+   "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
+   "source": "Anime News Network",
+   "category": "anime",
+   "lang": "en",
+   "weight": 9,
+   "published": "2026-12-23T09:00:00+08:00",
+   "summary": "School rom-com manga debuts on December 29"
+  },
+  {
+   "id": "64feb16048d1",
+   "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
+   "source": "Anime News Network",
+   "category": "anime",
+   "lang": "en",
+   "weight": 9,
+   "published": "2026-12-23T08:46:39+08:00",
+   "summary": "Imagica Infos/Imageworks Studio animate story of fan who enters dating sim's world, tries to change favorite character's fate"
+  },
+  {
+   "id": "98d841d702a9",
+   "title": "Haruto Shiota Launches New Kōkyū no Chōki Historical Fantasy Manga",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/haruto-shiota-launches-new-kokyu-no-choki-historical-fantasy-manga/.245105",
+   "source": "Anime News Network",
+   "category": "anime",
+   "lang": "en",
+   "weight": 9,
+   "published": "2026-12-23T08:00:00+08:00",
+   "summary": "Manga adaptation of Rin Touma's novels launched on December 21"
+  },
+  {
+   "id": "f6e955086570",
+   "title": "Misuho Kobota Launches New Isekai FIRE Fantasy Manga",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138",
+   "source": "Anime News Network",
+   "category": "anime",
+   "lang": "en",
+   "weight": 9,
+   "published": "2026-12-23T07:00:00+08:00",
+   "summary": "Isekai Fire Heimin Shōjo wa Konse koso Nonbiri Inkyo ga Shitai! launched on November 19"
+  },
+  {
+   "id": "09ab5379bad4",
+   "title": "Inio Asano, Yoshikazu Yasuhiko Launch New Manga on March 23",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/inio-asano-yoshikazu-yasuhiko-launch-new-manga-on-march-23/.245109",
+   "source": "Anime News Network",
+   "category": "anime",
+   "lang": "en",
+   "weight": 9,
+   "published": "2026-12-23T05:30:00+08:00",
+   "summary": "Both manga write new manga for Kodansha, PARCO's new joint magazine On the Corner"
+  },
+  {
+   "id": "5ba0850bce4c",
+   "title": "Live-Action My Noisy Roommate Series Reveals 2 More Cast Members",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-my-noisy-roommate-series-reveals-2-more-cast-members/.245108",
+   "source": "Anime News Network",
+   "category": "anime",
+   "lang": "en",
+   "weight": 9,
+   "published": "2026-12-23T05:00:00+08:00",
+   "summary": "Yūki Hayama, Rintaraō Hinotsu join cast"
+  },
+  {
+   "id": "acfa4f00ae60",
+   "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
+   "source": "Anime News Network",
+   "category": "anime",
+   "lang": "en",
+   "weight": 9,
+   "published": "2026-12-23T04:00:00+08:00",
+   "summary": "Kowloon Jyōsai: Tatsuki Dai Ittō debuts on December 23"
+  },
+  {
+   "id": "87877f59a37b",
+   "title": "Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
+   "source": "Anime News Network",
+   "category": "anime",
+   "lang": "en",
+   "weight": 9,
+   "published": "2026-12-23T03:30:00+08:00",
+   "summary": "Hulu to also release English dub on February 27"
+  },
+  {
+   "id": "03181099d13f",
+   "title": "Aikatsu Stars 10th Anniversary Film Casts Anna Nagase",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/aikatsu-stars-10th-anniversary-film-casts-anna-nagase/.245128",
+   "source": "Anime News Network",
+   "category": "anime",
+   "lang": "en",
+   "weight": 9,
+   "published": "2026-12-23T03:00:00+08:00",
+   "summary": "Nagase voices new character Spica"
+  },
+  {
+   "id": "3f0eef8a39e1",
+   "title": "Aoharu Once More Light Anime's 2nd Teaser Promo Video Reveals Ending Theme Song",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/aoharu-once-more-light-anime-2nd-teaser-promo-video-reveals-ending-theme-song/.245132",
+   "source": "Anime News Network",
+   "category": "anime",
+   "lang": "en",
+   "weight": 9,
+   "published": "2026-12-23T02:00:05+08:00",
+   "summary": "Main voice actors Tasuku Kaito, Kazuki Ura perform ending theme by music producer Tonbi"
+  },
+  {
+   "id": "60fa68d1e784",
+   "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Anime Continues With 'THUG Arc'",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133",
+   "source": "Anime News Network",
+   "category": "anime",
+   "lang": "en",
+   "weight": 9,
+   "published": "2026-12-23T01:04:29+08:00",
+   "summary": "Visual unveiled for upcoming \"Hangure Arc\""
+  },
   {
    "id": "6ec44e322fa1",
    "title": "Nano Machine Webtoon Wins Comics Category's President's Award at 2026 Korea Content Awards",
@@ -120,12 +241,11 @@
     }
    },
    "story": {
-    "sources": 5,
-    "heat": 4.59,
+    "sources": 4,
+    "heat": 2.86,
     "members": [
      "54277a3e6afe",
      "26e0f7393812",
-     "12a873577929",
      "4639cb631fae"
     ]
    }
@@ -404,6 +524,61 @@
    }
   },
   {
+   "id": "2a736f8adf16",
+   "title": "「Football Manager 27」はどのように現実のサッカーを再現しているのか。選手の能力評価や戦術の仕組みを聞いた［インタビュー］",
+   "url": "https://www.4gamer.net/games/037/G103744/20261222001/",
+   "source": "4Gamer 総合",
+   "category": "game",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-12-23T09:00:00+08:00",
+   "summary": "2026年11月に発売された「FootballManager27」の開発元・SportsInteractiveにメールインタビューを行った。Unityに移行した前作からの改善点や選手のデータベースの構築，多彩な戦術の再現など，ゲームプレイと“リアル”を支える仕組みに迫る。"
+  },
+  {
+   "id": "1f15d7a5e847",
+   "title": "ダンガン文庫2026年12月刊行のラインナップをご紹介。『迷宮クソたわけ3』『グリムコネクト3』など4冊",
+   "url": "https://ln-news.com/articles/127426",
+   "source": "ラノベニュースオンライン",
+   "category": "novel",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-12-23T08:30:00+08:00",
+   "summary": ""
+  },
+  {
+   "id": "afc6f419df89",
+   "title": "ゲームの売上金が受け取れない「デバンキング問題」。実態調査を行うIGDA日本はどのような情報を求めているのか，佐藤 翔氏に聞いた",
+   "url": "https://www.4gamer.net/games/999/G999905/20261222029/",
+   "source": "4Gamer 総合",
+   "category": "game",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-12-23T08:00:00+08:00",
+   "summary": "IGDA日本は，ゲーム開発者が直面する「デバンキング問題」に関する実態調査を実施している。売上金の受け取りや口座の利用を拒否されるという問題は，開発者にどのような影響をもたらすのか。調査ではどのような情報を求めているのか。IGDA日本理事の佐藤翔氏に聞いた。"
+  },
+  {
+   "id": "031e0e1701a6",
+   "title": "『ゴブリンスレイヤー』神楽を舞う女神官1／7スケールフィギュアが2027年8月発売",
+   "url": "https://ln-news.com/articles/127450",
+   "source": "ラノベニュースオンライン",
+   "category": "novel",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-12-23T07:00:00+08:00",
+   "summary": ""
+  },
+  {
+   "id": "fd154086b965",
+   "title": "『悪役聖女に転生？ だが断る』のコミカライズ連載が開始",
+   "url": "https://ln-news.com/articles/127486",
+   "source": "ラノベニュースオンライン",
+   "category": "novel",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-12-23T05:00:00+08:00",
+   "summary": ""
+  },
+  {
    "id": "54277a3e6afe",
    "title": "実写映画「ゼルダの伝説」，初のトレイラーを公開。日本での劇場公開日は予定より1日早い2027年4月29日に",
    "url": "https://www.4gamer.net/games/015/G101542/20261222058/",
@@ -447,7 +622,7 @@
    },
    "story": {
     "sources": 2,
-    "heat": 1.56,
+    "heat": 1.21,
     "members": [
      "596a2d8a3fd3"
     ]
@@ -617,13 +792,6 @@
      "title": "\"Genshin\", information on new character \"Seiten\" (Tsinpin) released. God's eyes are \"ice\" and the constellation of life is \"Kino Fox\"",
      "summary": "HoYoverse today released information on the new character ``Seishin'' (Tsinping) for the open world RPG ``Genshin''. Aoki is the shogun of the ``Jushoku-ryu'' who was the youngest player in history to become a top-ranked shogi player. God's eyes are \"ice\" and the constellation of life is \"Kino Fox\"."
     }
-   },
-   "story": {
-    "sources": 2,
-    "heat": 1.71,
-    "members": [
-     "884ba5f2dcd2"
-    ]
    }
   },
   {
@@ -723,13 +891,6 @@
      "title": "Survive an alien land in search of your missing brother. Survival ADV “THE SIGNAL: Stranded on Sirenis” to be released on February 4, 2027",
      "summary": "GooseByte announced on December 18, 2026 that the new title \"THESIGNAL: Strandedon Sirenis\" under development will be released on February 4, 2027. This is a story-oriented survival adventure game in which the main character, who crashes on an unknown planet while searching for his missing brother, explores an alien planet while being guided by a mysterious voice."
     }
-   },
-   "story": {
-    "sources": 2,
-    "heat": 1.75,
-    "members": [
-     "2b68925396b8"
-    ]
    }
   },
   {
@@ -1018,6 +1179,126 @@
    }
   },
   {
+   "id": "0b5f6edc6b2d",
+   "title": "傑作メタ2D探索ADV『OneShot』スピンオフ『OneShot: The Pancake Episode』、Steamにて無料で配信開始。10周年記念のパンケーキ作り、レシピもあるから実際に作れる",
+   "url": "https://automaton-media.com/articles/newsjp/20261223-486548/",
+   "source": "AUTOMATON",
+   "category": "game",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-12-23T09:20:54+08:00",
+   "summary": "Future Cat Gamesは12月23日、『OneShot: The Pancake Episode』をPC（Steam）向けに無料でリリースした。本作は『OneShot』のスピンオフとなる作品だ。"
+  },
+  {
+   "id": "21d1a9149291",
+   "title": "《彩虹六号：围攻》X《毁灭战士》联动现已实装",
+   "url": "https://www.gcores.com/articles/223868",
+   "source": "机核 GCORES",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-23T09:20:00+08:00",
+   "summary": "《彩虹六号：围攻》现已实装《毁灭战士》联动，带来Tachanka 毁灭战士精英套装。官方表示，这款精英套装的灵感源自一位游戏史上最具传奇色彩的战士。将 Tachanka 重塑为毁灭战士，穿上极具辨识度的护甲，以势不可挡的气势加入战场。封锁目标点或是带头冲锋，以历经地狱烈焰锤锻的造型登场，倾泻毁灭之力。 Tachanka毁灭战士精英套装现已上架游戏内商店，内含传奇毁灭战士制服、配套头部装备、特勤干员卡片、精英装备涂装、胜利庆祝姿势，以及其他主题物品。玩家可加入这场别具一格的《彩虹六号：围攻》联动，感受还原《毁灭战士》宇宙标志性外观的精妙设计。 官方表示：“Tachanka威力惊人的武器装备与毁灭"
+  },
+  {
+   "id": "5d39750f023a",
+   "title": "《Risen Isles》正式公布，将于27年3月发售",
+   "url": "https://www.gcores.com/articles/223866",
+   "source": "机核 GCORES",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-23T09:15:00+08:00",
+   "summary": "由 Next Visuals 打造的 《Risen Isles》正式公布，将于2027年3月发售。本作是一款城市建造游戏。玩家将从海里升起一座岛，一下一下点出一座温馨的小小城镇。然后走进去，在街巷里漫步，帮这里的人实现他们的小小心愿。 风格方面，游戏将带来里维埃拉、基克拉泽斯、中世纪、庄园、樱花以及威尼斯在内的多种类型。可以只用一种，也可以让两种风格隔水相遇。每种风格都有自己的音乐，每多一层，音就升高一阶。没有预算，没有计时，一切都能撤销。想建什么就建什么，想象力就是极限。 开发者表示：“《Townscaper》给了我很大的启发。我太喜欢它了，所以想把这个点子延伸下去，看看那种神奇的感觉还能走"
+  },
+  {
+   "id": "a4bb2789b26c",
+   "title": "Xbox持续中断数小时后恢复，官方深表歉意",
+   "url": "https://www.gcores.com/articles/223870",
+   "source": "机核 GCORES",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-23T08:50:00+08:00",
+   "summary": "在持续数小时的故障，微软旗下的 Xbox Live 联网系统现已全面恢复正常。本次的故障始于北京时间2026年12月22日18点30分，问题出在账号与个人资料板块。故障期间玩家可能无法登录账号，或在已登录时掉线，多数需要登录的游戏、应用和社交功能都无法使用。就连《GTA6》等单人游戏也需要把主机切到离线模式才能打开。 首席技术官 Scott Van Vliet 向受到影响的每个人致歉，尤其是正值年底，许多玩家终于有空玩游戏。据悉，部分运行Xbox服务的云服务器当天早些时候互相失去同步，导致不少玩家无法登录或联机。团队很快查明原因并制定了修复方案，但由于方案需要逐一覆盖到各项受影响的服务，恢复过"
+  },
+  {
+   "id": "6983a10642e4",
+   "title": "【《我在地府打麻将》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
+   "url": "https://www.gcores.com/articles/223780",
+   "source": "机核 GCORES",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-23T08:45:00+08:00",
+   "summary": "为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址：【12月23日】 <《抓抓地牢》免费领>【12月22日】 <《我在地府打麻将》免费领>【12月21日】 <《守墓人》免费领>【12月20日】 <《千年抵抗》>【12月19日】 <《速速上菜！》>【12月18日】 <《沙石镇时光》>【12月17日】《碧海黑帆》（本游戏锁国区）",
+   "i18n": {
+    "ja": {
+     "title": "[「私は冥界で麻雀をします」] 15 日間の景品: Epic がクリスマスエンドの「ハッピー プラス ワン」カーニバルを開始",
+     "summary": "2026 年の終わりと 2027 年の到来を記念して、Epic Games ストアは最新の特典である Plus One イベントをプレイヤーに提供しました。 12月11日から毎日、公式から「謎のゲーム」がプレゼントされる。各ゲームの獲得期限は 24 時間です。興味のあるプレイヤーはこの絶好の機会をお見逃しなく。毎日更新される引き換えアドレスは次のとおりです。 [12 月 22 日] <「冥界で麻雀をします」無料> [12 月 21 日] <「墓守」無料> [12 月 20 日] <「千年の抵抗」> [12 月 19 日] <「すぐにサービス! >>>[12 月 18 日] <「サンドストーン タウン タイム」> [12 月 17 日] 「青い海と黒い帆」 (このゲームはロックされています)田舎の地域では）"
+    },
+    "en": {
+     "title": "[\"I Play Mahjong in the Underworld\"] 15 days of freebies: Epic kicks off the Christmas-end \"Happy Plus One\" carnival",
+     "summary": "To celebrate the end of 2026 and the arrival of 2027, the Epic Games Store has brought players the latest benefit, the Plus One event. Starting from December 11, the official will give away a \"mysterious game\" every day. Each game has 24 hours to claim. Interested players must not miss this great opportunity. The following is the redemption address updated daily: [December 22] <\"I Play Mahjong in the Underworld\" for free> [December 21] <\"Gravekeeper\" for free> [December 20] <\"Thousand Years of Resistance\"> [December 19] <\"Serve quickly! 》>[December 18th] <\"Sandstone Town Time\">[December 17th] \"Blue Sea and Black Sails\" (this game is locked in the country)"
+    }
+   }
+  },
+  {
+   "id": "9a5c20eed050",
+   "title": "《超时空战士2》独立版正式公布",
+   "url": "https://www.gcores.com/articles/223867",
+   "source": "机核 GCORES",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-23T08:40:00+08:00",
+   "summary": "《超时空战士2》独立版正式公布，将于2027年第一季度在 Steam 发售。本作是一款快节奏横版射击游戏，包含主线战役、联机对战、合作，以及社区长期积累的自定义地图都可以玩。地图编辑器用来制作新关卡，并且可以在社区中游玩。 开发团队表示，本作的英文名《Sad Burst 2》来自对《Plazma Burst 2》几乎停止维护的无奈。本作的意图不是取代《Plazma Burst 2》。独立版的开发不会改动《Plazma Burst 2》的任何内容。本作是在继承 《Plazma Burst 2》官网已有内容的基础上继续做的改进版，让熟悉的射击、关卡和自定义地图还能玩下去。"
+  },
+  {
+   "id": "d939ef1e57f0",
+   "title": "「orange－未来－」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法",
+   "url": "https://animeanime.jp/article/2026/12/23/105874.html",
+   "source": "アニメ！アニメ！",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-12-23T08:18:10+08:00",
+   "summary": "『orange－未来－』の配信状況を主要な動画配信サービスで調査しました。見放題のDMM TV・U-NEXT・dアニメストア・Hulu・FODや、Amazonプライムビデオのレンタル、無料で見る方法と声優・主題歌も紹介します。"
+  },
+  {
+   "id": "329973b7dd3b",
+   "title": "映画「ペンギン・ハイウェイ」の配信はどこで見れる？見放題のサブスクとアマプラで見る方法を調査",
+   "url": "https://animeanime.jp/article/2026/12/23/105873.html",
+   "source": "アニメ！アニメ！",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-12-23T08:14:25+08:00",
+   "summary": "アニメ映画『ペンギン・ハイウェイ』の配信状況を主要な動画配信サービスで調査しました。見放題で見られるサブスクやAmazonプライムビデオのレンタル、DMM TVで安く見る方法に加え、あらすじ・声優、炎上や気まずいと言われる理由も紹介します。"
+  },
+  {
+   "id": "7de853665718",
+   "title": "5年かけたゲームを模倣され「AIなら20分、あなたの5年は無駄」と煽られた開発者が悲しみの引退表明。相次ぐ誹謗中傷、もうゲーム作りを楽しめない",
+   "url": "https://automaton-media.com/articles/newsjp/20261223-486541/",
+   "source": "AUTOMATON",
+   "category": "game",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-12-23T07:42:31+08:00",
+   "summary": "あるゲーム開発者が、5年以上かけて開発してきたゲームを生成AIを利用して模倣されたと報告。さらに模倣作品の制作者から「AIで20分で作れるゲームに、なぜ人生の5年間を無駄にしたのか」といった罵りまで受けたという。"
+  },
+  {
+   "id": "914fecea43ef",
+   "title": "鈴代紗弓、水瀬いのり、夏吉ゆうこら注目声優の2026年を総括！「My Girl vol.47」発売♪ 裏表紙には「いきづらい部！」が登場",
+   "url": "https://animeanime.jp/article/2026/12/23/105872.html",
+   "source": "アニメ！アニメ！",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-12-23T06:30:03+08:00",
+   "summary": "女性声優のビジュアルブック『My Girl vol.47』が発売中。鈴代紗弓、水瀬いのり、夏吉ゆうこらが登場するほか、裏表紙と32ページ特集には『イキヅライブ！ LOVELIVE! BLUEBIRD』のスクールアイドルグループ・いきづらい部！が登場する。"
+  },
+  {
    "id": "4752bb84065a",
    "title": "高評価クレーンゲーム×ローグライク『ダンジョンクロウラー』24時間限定で無料配布中、Epic Gamesストアにて。定価1460円のゲーム",
    "url": "https://automaton-media.com/articles/newsjp/20261223-486528/",
@@ -1036,13 +1317,6 @@
      "title": "Highly rated crane game x roguelike ``Dungeon Crawler'' is available for free for 24 hours only at the Epic Games Store. A game with a list price of 1,460 yen",
      "summary": "On December 23rd, Epic Games Store started giving out free copies of ``Dungeon Crawler Lucky Rabbit and the Magic Claw.''"
     }
-   },
-   "story": {
-    "sources": 2,
-    "heat": 1.93,
-    "members": [
-     "4280c49da0d8"
-    ]
    }
   },
   {
@@ -1054,7 +1328,7 @@
    "lang": "zh",
    "weight": 7,
    "published": "2026-12-22T22:22:44+08:00",
-   "summary": "《塞尔达传说》大电影在专场直面会公布首个预告。本作由索尼影视发行，威斯·柏执导，德瑞克·康诺利和托马斯·诺林共同编剧，波·布莱格森、本杰明·伊凡·安斯沃思、乌利·拉图克夫、迪辰·拉克曼、伊冯娜·斯特拉霍夫斯基和山姆·尼尔主演。 <内嵌内容，请前往机核查看>",
+   "summary": "《塞尔达传说》大电影在专场直面会公布首个预告。《塞尔达传说》大电影由索尼影视发行，威斯·柏执导，德瑞克·康诺利和托马斯·诺林共同编剧，波·布莱格森、本杰明·伊凡·安斯沃思、乌利·拉图克夫、迪辰·拉克曼、伊冯娜·斯特拉霍夫斯基和山姆·尼尔主演。 <内嵌内容，请前往机核查看>",
    "i18n": {
     "ja": {
      "title": "映画「ゼルダの伝説」初の予告編が公開",
@@ -1086,13 +1360,6 @@
      "title": "From Software apologizes for the issue that the ``SEKIRO'' animated movie was ``actually an edited version of the TV series.'' Controversial “later release” announcement",
      "summary": "On December 22nd, the anime ``SEKIRO: NO DEFEAT'' production committee posted an apology statement regarding the release of information about this work. From Software's official X account also posted an apology to users."
     }
-   },
-   "story": {
-    "sources": 2,
-    "heat": 1.7,
-    "members": [
-     "c04852a3eafb"
-    ]
    }
   },
   {
@@ -1115,6 +1382,28 @@
      "summary": "I would like to introduce all the useful elements that will make exploring the field of ``Silver Castle'' more comfortable."
     }
    }
+  },
+  {
+   "id": "3779a4e30ab0",
+   "title": "触乐夜话：遇见一只“小比噶”",
+   "url": "http://www.chuapp.com/article/291864.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-22T19:05:00+08:00",
+   "summary": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 这张图一定包含了私人恩怨！三花好~（图/小罗） 大概两个月前，我在骑车回家的路上偶遇了一只小猫，远远看去，白色的它在路边像一片雪飘过去了。我便停下车倒回去看，这才发现是一只小三花。然后我把它带回了家。 路边的小三花 那段时间，其实我一直想领养一只小猫，尤其是小黑猫。今年6月，在家里的猫老大托帕离开的时候，护士询问我们：“希望托帕转生成什么样？”我不假思索地回答道：“小黑猫。”等回过神来，我才在想：“为什么不说简州长毛猫（托帕的猫咪身份）呢？”但后来我和家人商量后觉得，我们养过一只这样的猫就好。但是，从何寻找小黑猫呢？刚刚领养了小猫的陈静老师向"
+  },
+  {
+   "id": "2dc2a02a4d6d",
+   "title": "不到40人、3000万成本，当一家AVG团队偏要挑战3D RPG",
+   "url": "http://www.chuapp.com/article/291850.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-22T19:05:00+08:00",
+   "summary": "“从做游戏PV到现在做第三款游戏，你们觉得自己从未改变的部分是什么？” “不变的是要赚钱。” 对面答案抛得太快，让我有些惊讶。我原本以为会获得一个相对理想主义的回答，没想到却如此实际。我眼前的人是谣，成都异美科技的研发负责人，在新作《卫青传》里任主策划一职。面对我短暂的沉默，他有些好笑地强调：“开公司、做产品不是为了赚钱，是为了什么梦想吗？” 不过，他们制作游戏的路径，看起来却没那么实际。成都异美在2020年成立，从前叫红茶Games，核心成员来自同人社团二维镜像。从2021年起，他们在3年内推出了硬派+黑色幽默风格的《海沙风云》和双女主文字冒险游戏《梦灯花》。近日，在12月中旬，他们又曝光了"
   },
   {
    "id": "c19a9dc94411",
@@ -1262,6 +1551,17 @@
      "summary": "Check out the lineup of Shimamura's first sale \"Lucky Bag\"!"
     }
    }
+  },
+  {
+   "id": "deb3c4a04459",
+   "title": "UGA2026游戏大赏线上投票正式开启！投票即抽 PS5 等近千份好礼",
+   "url": "http://www.chuapp.com/article/291865.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-22T18:00:06+08:00",
+   "summary": "由多家中国游戏媒体联合主办、面向中国玩家的游戏大奖——UGA游戏大赏2026（Ultra Game Awards 2026），线上投票今日正式开启。 ■ 三大赛道 21 个奖项，年度归属由玩家定夺 本届UGA2026线上投票共设立 21 个奖项，覆盖年度游戏赛道、独立游戏赛道与玩家之声三大赛道，汇聚海内外知名厂商、开发者、行业伙伴与 20 余家核心游戏媒体，共同见证属于中国玩家的年度评选。 ■ 三重福利活动连轴开启，近千份好礼回馈玩家 活动期间，多家硬件、外设与游戏品牌联袂助阵，准备了 PS5 主机、人体工学椅、多款热门联名外设与海量实用好礼。除参与线上投票即可解锁的投票抽奖外，颁奖典礼前还将"
   },
   {
    "id": "ec55cf8a7dba",
@@ -1432,27 +1732,6 @@
    }
   },
   {
-   "id": "1ad505b09bb6",
-   "title": "『シャドウバース ワールズビヨンド』新カードパック「トゥインクル・スノーフェスタ」より、エルフの新カード「アイスハレーション・リリィ」を独占公開。器用な3コストフォロワー、スノーマンたちを従えて環境で活躍できるか",
-   "url": "https://automaton-media.com/articles/newsjp/20261222-486431/",
-   "source": "AUTOMATON",
-   "category": "game",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-22T17:00:03+08:00",
-   "summary": "本稿では新カードパック「トゥインクル・スノーフェスタ ～不思議で素敵な贈り物～」より、「アイスハレーション・リリィ」の情報をお届けする。",
-   "i18n": {
-    "zh": {
-     "title": "《影之宇宙彼岸》新卡包“闪雪节”内含独家发售的精灵新卡“冰光百合”。跟随灵巧的三费追随者和雪人，你能在环境中发挥积极作用吗？",
-     "summary": "在这篇文章中，我们将介绍新卡包“闪烁雪祭～神秘而美妙的礼物～”中的“冰光百合”的信息。"
-    },
-    "en": {
-     "title": "\"Shadowverse Worlds Beyond\" new card pack \"Twinkle Snow Festa\" includes an exclusive release of the elf's new card \"Ice Halation Lily\". Will you be able to play an active role in the environment by following the dexterous 3-cost followers and snowmen?",
-     "summary": "In this article, we will provide information on ``Ice Halation Lily'' from the new card pack ``Twinkle Snow Festival ~A Mysterious and Wonderful Gift~''."
-    }
-   }
-  },
-  {
    "id": "45245374f9cf",
    "title": "韓国発ロマンスファンタジー「よくある令嬢転生だと思ったのに」TVアニメ化！ お祝いイラストも公開",
    "url": "https://animeanime.jp/article/2026/12/22/105861.html",
@@ -1470,6 +1749,27 @@
     "en": {
      "title": "Romance fantasy from Korea “I thought it was a typical reincarnation of a young lady” will be made into a TV anime! Celebration illustrations also released",
      "summary": "It has been announced that the Korean webtoon ``I thought it was a common young lady's reincarnation'' will be made into a TV anime and will be broadcast on the TV Asahi network BS Asahi. Along with the announcement, an anime visual depicting Edit, a gorgeous evil woman lying in the darkness, was released, and comments and illustrations from the original creators also arrived."
+    }
+   }
+  },
+  {
+   "id": "1ad505b09bb6",
+   "title": "『シャドウバース ワールズビヨンド』新カードパック「トゥインクル・スノーフェスタ」より、エルフの新カード「アイスハレーション・リリィ」を独占公開。器用な3コストフォロワー、スノーマンたちを従えて環境で活躍できるか",
+   "url": "https://automaton-media.com/articles/newsjp/20261222-486431/",
+   "source": "AUTOMATON",
+   "category": "game",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-12-22T17:00:03+08:00",
+   "summary": "本稿では新カードパック「トゥインクル・スノーフェスタ ～不思議で素敵な贈り物～」より、「アイスハレーション・リリィ」の情報をお届けする。",
+   "i18n": {
+    "zh": {
+     "title": "《影之宇宙彼岸》新卡包“闪雪节”内含独家发售的精灵新卡“冰光百合”。跟随灵巧的三费追随者和雪人，你能在环境中发挥积极作用吗？",
+     "summary": "在这篇文章中，我们将介绍新卡包“闪烁雪祭～神秘而美妙的礼物～”中的“冰光百合”的信息。"
+    },
+    "en": {
+     "title": "\"Shadowverse Worlds Beyond\" new card pack \"Twinkle Snow Festa\" includes an exclusive release of the elf's new card \"Ice Halation Lily\". Will you be able to play an active role in the environment by following the dexterous 3-cost followers and snowmen?",
+     "summary": "In this article, we will provide information on ``Ice Halation Lily'' from the new card pack ``Twinkle Snow Festival ~A Mysterious and Wonderful Gift~''."
     }
    }
   },
@@ -1936,27 +2236,6 @@
    }
   },
   {
-   "id": "6983a10642e4",
-   "title": "【《我在地府打麻将》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
-   "url": "https://www.gcores.com/articles/223780",
-   "source": "机核 GCORES",
-   "category": "game",
-   "lang": "zh",
-   "weight": 7,
-   "published": "2026-12-22T08:45:00+08:00",
-   "summary": "为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址：【12月22日】 <《我在地府打麻将》免费领>【12月21日】 <《守墓人》免费领>【12月20日】 <《千年抵抗》>【12月19日】 <《速速上菜！》>【12月18日】 <《沙石镇时光》>【12月17日】《碧海黑帆》（本游戏锁国区）",
-   "i18n": {
-    "ja": {
-     "title": "[「私は冥界で麻雀をします」] 15 日間の景品: Epic がクリスマスエンドの「ハッピー プラス ワン」カーニバルを開始",
-     "summary": "2026 年の終わりと 2027 年の到来を記念して、Epic Games ストアは最新の特典である Plus One イベントをプレイヤーに提供しました。 12月11日から毎日、公式から「謎のゲーム」がプレゼントされる。各ゲームの獲得期限は 24 時間です。興味のあるプレイヤーはこの絶好の機会をお見逃しなく。毎日更新される引き換えアドレスは次のとおりです。 [12 月 22 日] <「冥界で麻雀をします」無料> [12 月 21 日] <「墓守」無料> [12 月 20 日] <「千年の抵抗」> [12 月 19 日] <「すぐにサービス! >>>[12 月 18 日] <「サンドストーン タウン タイム」> [12 月 17 日] 「青い海と黒い帆」 (このゲームはロックされています)田舎の地域では）"
-    },
-    "en": {
-     "title": "[\"I Play Mahjong in the Underworld\"] 15 days of freebies: Epic kicks off the Christmas-end \"Happy Plus One\" carnival",
-     "summary": "To celebrate the end of 2026 and the arrival of 2027, the Epic Games Store has brought players the latest benefit, the Plus One event. Starting from December 11, the official will give away a \"mysterious game\" every day. Each game has 24 hours to claim. Interested players must not miss this great opportunity. The following is the redemption address updated daily: [December 22] <\"I Play Mahjong in the Underworld\" for free> [December 21] <\"Gravekeeper\" for free> [December 20] <\"Thousand Years of Resistance\"> [December 19] <\"Serve quickly! 》>[December 18th] <\"Sandstone Town Time\">[December 17th] \"Blue Sea and Black Sails\" (this game is locked in the country)"
-    }
-   }
-  },
-  {
    "id": "d42aae51cab9",
    "title": "奇幻|哈利波特剧版映前预热（刻梦回归）",
    "url": "https://www.gcores.com/radios/223831",
@@ -1978,6 +2257,138 @@
    }
   },
   {
+   "id": "5eb0838b7df7",
+   "title": "创造全球销量纪录之后，《盛世天下》总制作人Demi频频 “走错片场”？",
+   "url": "http://www.chuapp.com/article/291862.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-21T23:20:00+08:00",
+   "summary": "在《南风窗》社会价值年度盛典上，《盛世天下》总制作人单米（Demi）荣获“年度游戏制作人”。据悉，这是《南风窗》首次颁发“年度游戏制作人”荣誉，也是游戏、互动影视品类首次登上社会价值年度盛典。 当一部单机互动影视作品主线故事尘埃落定，它为什么还能持续吸引圈外新玩家入局，不断向外生长？答案藏在作品最核心的设计里：它不再单向交付既定剧情，而是把“命运的主体性”和“故事的解释权”完整交还给玩家。 12月19日，《南风窗》社会价值年度盛典现场，《盛世天下》总制作人单米（Demi）缓步上台，捧起了“年度游戏制作人”奖杯。同台领奖的，还有年度作家冯唐、年度思想者何怀宏、年度科学家马兆远、年度科普专家王一、"
+  },
+  {
+   "id": "27112485db49",
+   "title": "触乐夜话：精神病狼人杀",
+   "url": "http://www.chuapp.com/article/291861.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-21T23:20:00+08:00",
+   "summary": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 The World！发动！（图/小罗） 历时两周，我终于磨磨唧唧打完了《异病侦探》。倒不是说这游戏不好玩，反而是让我生出一股“得抽空匀一个周末来专门打通它”的冲动，但众所周知计划赶不上变化，越是如此规划，越是容易走形。所以最后也只是抽片刻闲暇来断断续续体验它。 《异病侦探》的官方介绍说，这是一款融合“认知障碍”与“本格推理”的解谜游戏。认知障碍在本作中体现为“异能”，即可以作用于自身也可以扩大范围作用于他人的特殊能力，再加上鲜明的群像刻画与悬疑推理元素，很难不联想到《弹丸论破》及相关作品。 但和《弹丸论破》不同的是，本作对异能的开发更深入 第"
+  },
+  {
+   "id": "989c4726e884",
+   "title": "从科隆到斩获TGA，《燕云十六声》的一亿个江湖",
+   "url": "http://www.chuapp.com/article/291859.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-20T19:05:00+08:00",
+   "summary": "撰稿：陈可安，祝佳音 2026年12月10日，在 TGA 颁奖典礼上，《燕云十六声》（下文简称《燕云》）获得了“最佳移动游戏”，成为继《原神》和《崩坏：星穹铁道》之后，第三款拿下这一奖项的国产游戏。这也是《燕云》继今年夏天在德国科隆游戏展上斩获“最佳移动游戏”之后，在短短四个月内，再次摘得国际主流游戏盛会的奖项。 玩家在游戏内收到的庆贺邮件中写道：“满襟意气，成此江湖，才力有所不逮，间有疏失，丹心难陈；不意四海同调，千里倾盖，遥相应和，一朝声闻远域，为寰宇所共知。” 同样是在今年夏天，有玩家发布了一条视频，标题叫“从籍籍到声名鹊起”。视频开头是 2022 年科隆游戏展上《燕云》首次公开实机演示"
+  },
+  {
+   "id": "4d2a6d977a8e",
+   "title": "搜打撤也能萌，《雾海之下》想要这个品类更轻松",
+   "url": "http://www.chuapp.com/article/291860.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-19T18:21:14+08:00",
+   "summary": "在一款搜打撤游戏里，成功撤离之后，你通常会做什么？整理仓库，卖掉战利品，换上新的装备，然后开始下一局。 但来到《雾海之下》，你可以回到陆兽背上的家园，去附近的城镇转转，看看其他猎人都带回了些什么，或者约上几个朋友，玩会儿小游戏，再商量下一次冒险去哪里。 对一款以撤离为核心目标的游戏来说，这多少有些特别——它似乎花了不少心思，去设计整个世界的幻想、与玩家撤离之后的生活。 在昨晚的二测前瞻直播中，《雾海之下》公布了更多关于这个世界的新内容。 “千万撤离”测试将在1月25日开启 这款由网易雷火织屋工作室开发的“吃打撤”游戏，自今年8月首曝并开启首测以来，就被外界视为一款有潜力成长为大DAU产品的新作"
+  },
+  {
+   "id": "4b72023c6875",
+   "title": "《白银之城》这次铁了心要做一个全球玩家都知道的IP",
+   "url": "http://www.chuapp.com/article/291858.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-18T18:21:30+08:00",
+   "summary": "“竟然真的有猫！”一位玩家说着，拍了拍朋友的包，让他快来看。 12月14日，《白银之城》广州快闪活动现场，一只猫咪正安静地站在“猫咪出逃”活动的舞台上。它穿着游戏里角色菲斯的衣服，和主人一起来参加活动。 “猫咪出逃”是《白银之城》中的一项趣味玩法。玩家扮演的侦探为了养家糊口，需要接手各种日常委托，其中就包括帮助市民找回走失的猫咪。这次快闪活动也把这个任务搬到了线下。别担心，不是真的有猫走丢了，玩家只需要在屏幕上数猫猫，就能赢得奖励。 《白银之城》公测广州快闪活动首日，现场出现一只漂亮的小猫 除“猫咪出逃”外，现场还设置了“破幕预演”和“红藤的邀约”活动。由于有红蔷薇Coser坐镇，“红藤的邀约"
+  },
+  {
+   "id": "7684dbc2b9fb",
+   "title": "触乐夜话：真正的高手玩什么都行云流水",
+   "url": "http://www.chuapp.com/article/291857.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-18T18:20:00+08:00",
+   "summary": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 图/小罗 现在市面上的游戏类型可以说是花样繁多，大家或多或少也能感受到，有些游戏是做来给你玩的，只有自己上手才能从中获得乐趣；但另一些游戏，倒不是说不适合玩，只不过你玩一会儿可能就累了，或者兴趣明显下降，但看别人玩，尤其是高手，反而有种解压效果。 上个月，《黄金矿工：派对狂欢》在Steam上推出了抢先体验版。顾名思义，这是一款主打多人联机的派对游戏，支持最多6人同场挖金。原版游戏里经典的玩法得以保留，玩家操作角色伸出抓钩，根据抓住的物品价格来获得分数。多人对战时还加入了相互抢夺、击落等机制，关卡也由简单的金块、钻石、石块、骨头布局衍生出了停电"
+  },
+  {
+   "id": "89767b3b873c",
+   "title": "对话“暗黑地牢”传播总监：两代游戏并行，维持更长久的生命力",
+   "url": "http://www.chuapp.com/article/291855.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-18T18:20:00+08:00",
+   "summary": "2026年8月，正式发售10年的《暗黑地牢》迎来一次少见的更新：开发商Red Hook Studios推出DLC《The Fire's Edge》，把原本在续作《暗黑地牢2》里登场的“逃离者”和“决斗家”重新适配回初代游戏里，同时加入的还有灼烧机制与3座新的小镇建筑。 一款老游戏在10年后“反向吸收”续作的角色和系统，这在当下的游戏行业里并不多见。 实际上，两代“暗黑地牢”有着截然不同的形态。2016年发售的初代《暗黑地牢》主打地牢探险与回合制战斗。玩家在小镇招募并培养佣兵，带着4人小队深入阴暗遗迹作战；除了血量与站位，队伍还得时刻盯着不断上升的压力——一旦压力失控，角色可能当场崩溃、拒绝听从"
+  },
+  {
+   "id": "96733e6995aa",
+   "title": "从副驾驶开始做起",
+   "url": "http://www.chuapp.com/article/291849.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-17T19:47:36+08:00",
+   "summary": "■ 1 又是一年TGA。现在TGA已经成了游戏行业影响力最大的颁奖典礼，考虑到这些年它一直目的明确，坚持不懈，每年都搞出很大的声势，请很多跨界明星，和各种媒体、社交平台进行合作，十几年下来，获得了如今的影响力，也算是应有之义。 TGA颁奖典礼现场 今年的TGA相较于以往几年相对来说是最没有悬念的，所谓“有（GTA）6选6”，今年《GTA 6》获得9项提名，获得了8个奖项，而且基本上所有人对这个结果都没什么话可说。我个人对于《GTA 6》拿到“最佳配乐与音乐”心情略有复杂。一方面，《GTA 6》找了十几位当前顶级的流行音乐人专门选曲和录歌，还能让王羽佳亲自担任游戏里的电台（Symphony FM"
+  },
+  {
+   "id": "edc0cb2161af",
+   "title": "对话《黎明杀机》团队：运营10年，单一玩法如何继续吸引玩家",
+   "url": "http://www.chuapp.com/article/291854.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-17T19:10:21+08:00",
+   "summary": "在《黎明杀机》的标准对局里，5名玩家被放进同一张封闭地图，分成力量悬殊的两个阵营。4名逃生者无法正面击败对手，通常要借地形躲避追捕、互相救助，合作修好5台发电机，通电后打开大门离开；1名独自行动的“屠夫”则要循着踪迹、声响与血迹追击，在他们逃离前逐一拦下。 自2016年6月首发开始，《黎明杀机》已经靠这套框架走过了10年。严格来说，《黎明杀机》不算“非对称对抗”玩法的滥觞，但不可否认的是，它将这个原本有些小众的玩法推向了大众玩家，让它成为一个具有长期运营能力、稳定用户群体和商业价值的热门品类。 10年里，《黎明杀机》最直观的变化是角色阵容扩张。最初，游戏只有3名原创屠夫、4名原创逃生者；10周"
+  },
+  {
+   "id": "de6dff8702f3",
+   "title": "触乐夜话：颓然的“单机加多人”开发模式",
+   "url": "http://www.chuapp.com/article/291856.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-17T19:05:00+08:00",
+   "summary": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 真假德雷克！（图/小罗） 年底是晒各游戏平台总结报告的时段，我有一位打了很多年“FIFA”和“FC”系列游戏的朋友，在告别足球的第一年晒出了亮眼的成绩，报告中列出的几乎都是剧情向单机大作。他不禁感慨，只要不去踢球，人生都变精彩了，并且对足球游戏占据他过去数年的年度榜单深感耻辱。 所谓人以群分，我周围有大量只玩单机，几乎不碰多人游戏的朋友，他们的存在显然表明，即使厂商们卖力地推广多人游戏数十年，也成功吸引到了巨大的用户群，可天生不怎么玩多人的群体依旧庞大。他们不是真的跟多人游戏对立、绝缘，肯定也会被某个类型的网游吸引，偶尔投入一下，不过心还是在"
+  },
+  {
+   "id": "87139b59c915",
+   "title": "“少女前线”的下半场攻势，羽中谈危机、玩家与心中的追放",
+   "url": "http://www.chuapp.com/article/291853.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-16T18:13:02+08:00",
+   "summary": "“如果可以逃避的话，我想把它从记忆中抹掉。”羽中和我说。 羽中，散爆网络CEO，也是“少女前线”系列制作人。《少女前线2：追放》（以下简称《少前2》）在开服前后经历过一场前所未有的信任危机。2023年11月至2024年1月，羽中和制作组先后三次向玩家道歉，但密集的道歉并没能迅速挽回玩家的信任。游戏开服后，收入持续下滑。在当时，许多人认为，《少前2》的商业表现已经很难扭转。 “像是被击溃了，或者说打得很惨烈。”羽中回忆那段时间的状态。作为一位习惯以军武作为创作语言的制作人，他在交谈中也喜欢使用一些带有军事色彩的词语：“经历了一段时间的调整之后，我们才建立起相对稳固的防线。” 2024年7月和12"
+  },
+  {
+   "id": "c88f6e20b622",
+   "title": "触乐夜话：硬盘争夺战",
+   "url": "http://www.chuapp.com/article/291852.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-16T18:12:07+08:00",
+   "summary": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 小罗是对的，二游是时空黑洞（图/小罗） 周一，《白银之城》公测。下载提示说，需预留超过115GB的存储空间（但最后安装完也就40GB出头）。于是，经过左右取舍，我选择卸载《星塔旅人》，它在我电脑硬盘里占据了20GB，之后可以继续用手机做日常。 这是我从11月中旬开始，就一直在做的事情：来回卸载和安装这些新开服和测试的二游。它的后果是：截至目前，所有单机游戏都陆续从我的硬盘里消失了。游戏的硬盘争夺战，终于也是烧到我这里了。 在这之前，我的电脑硬盘容量已经稳定了很长一段时间。因为在我保持上线的二游里，只有几款必须在电脑上玩，剩下的空间还能装一个《"
+  },
+  {
    "id": "6b96787a8f33",
    "title": "【今日更新】航海王",
    "url": "https://bgm.tv/subject/975",
@@ -1985,7 +2396,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-12-23T01:17:49+08:00",
+   "published": "2026-12-23T09:58:08+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2004,7 +2415,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-12-23T01:17:49+08:00",
+   "published": "2026-12-23T09:58:08+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2023,7 +2434,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-12-23T01:17:49+08:00",
+   "published": "2026-12-23T09:58:08+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2042,7 +2453,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-12-23T01:17:49+08:00",
+   "published": "2026-12-23T09:58:08+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2061,7 +2472,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-12-23T01:17:49+08:00",
+   "published": "2026-12-23T09:58:08+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2080,7 +2491,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-12-23T01:17:49+08:00",
+   "published": "2026-12-23T09:58:08+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2099,7 +2510,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-12-23T01:17:49+08:00",
+   "published": "2026-12-23T09:58:08+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2118,7 +2529,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-12-23T01:17:49+08:00",
+   "published": "2026-12-23T09:58:08+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2137,7 +2548,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-12-23T01:17:49+08:00",
+   "published": "2026-12-23T09:58:08+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2156,7 +2567,7 @@
    "category": "anime",
    "lang": "zh",
    "weight": 6,
-   "published": "2026-12-23T01:17:49+08:00",
+   "published": "2026-12-23T09:58:08+08:00",
    "summary": "",
    "i18n": {
     "ja": {
@@ -2168,590 +2579,37 @@
    }
   },
   {
-   "id": "979bd7147963",
-   "title": "【今日更新】ゲルぴよ 第2期",
-   "url": "https://bgm.tv/subject/709475",
-   "source": "Bangumi 每日放送",
-   "category": "anime",
-   "lang": "zh",
-   "weight": 6,
-   "published": "2026-12-23T01:17:49+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【本日の更新】ゲルぴよ第2号"
-    },
-    "en": {
-     "title": "【Today’s update】ゲルぴよ Issue 2"
-    }
-   }
-  },
-  {
-   "id": "9c4cae62aa85",
-   "title": "【今日更新】都市古医仙2",
-   "url": "https://bgm.tv/subject/712926",
-   "source": "Bangumi 每日放送",
-   "category": "anime",
-   "lang": "zh",
-   "weight": 6,
-   "published": "2026-12-23T01:17:49+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【本日更新】都市古代の医療妖精2"
-    },
-    "en": {
-     "title": "【Today’s Update】Urban Ancient Medical Fairy 2"
-    }
-   }
-  },
-  {
-   "id": "4ab252ef6dba",
-   "title": "【今日放送 20:25】凶乱令嬢ニア・リストン 第12集",
-   "url": "https://anilist.co/anime/206949",
-   "source": "AniList 放送表",
-   "category": "anime",
+   "id": "8e8523913e6d",
+   "title": "Googleが骨格・体格・表情・関節の動きまで細かく再現できるオープンソースの3D人体モデル「GNM Body」を公開",
+   "url": "https://gigazine.net/news/20261223-google-gnm-body/",
+   "source": "GIGAZINE",
+   "category": "general",
    "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-23T01:17:48+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日20:25播出】烈女妮娅·利斯顿第12集"
-    },
-    "en": {
-     "title": "[Broadcast today 20:25] Fierce Lady Nia Liston Episode 12"
-    }
-   }
+   "weight": 5,
+   "published": "2026-12-23T09:49:00+08:00",
+   "summary": "Googleは2026年12月21日、人間の骨格や体格、表情などを数値で調整できる3D人体モデル「GNM Body」のプレビュー版を公開しました。オープンソースで公開されており、ゲームやVR、CGアニメーションなどへの応用が期待されます。続きを読む..."
   },
   {
-   "id": "6c3c2cfece41",
-   "title": "【今日放送 21:00】塩対応の佐藤さんが俺にだけ甘い 第12集",
-   "url": "https://anilist.co/anime/209502",
-   "source": "AniList 放送表",
-   "category": "anime",
+   "id": "13b05878eff6",
+   "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
+   "url": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
+   "source": "GIGAZINE",
+   "category": "general",
    "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-23T01:17:48+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今天21:00播出】处理盐的佐藤先生只对我来说是甜的第12集"
-    },
-    "en": {
-     "title": "[Broadcast today 21:00] Mr. Sato who handles salt is sweet only to me Episode 12"
-    }
-   }
+   "weight": 5,
+   "published": "2026-12-23T09:23:00+08:00",
+   "summary": "国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開しました。音声の入出力を同時に実行できる全二重モデル(Full-duplexモデル)として開発されており、ユーザーの発話中に相づちを打ったり割り込んで発話したりしながら日本語で自然に会話することができます。続きを読む..."
   },
   {
-   "id": "57d3588b083d",
-   "title": "【今日放送 21:25】mofusand 第51集",
-   "url": "https://anilist.co/anime/204656",
-   "source": "AniList 放送表",
-   "category": "anime",
+   "id": "00b7f41385db",
+   "title": "Metaが閉鎖された海賊版サイト「Anna’s Archive」を通じて82TiBもの海賊版書籍を共有していた可能性、2000台のAWSサーバーを運用か",
+   "url": "https://gigazine.net/news/20261223-meta-annas-archives-seeded-pirated-books/",
+   "source": "GIGAZINE",
+   "category": "general",
    "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-23T01:17:48+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日21:25播出】mofusand Vol.1 51"
-    },
-    "en": {
-     "title": "[Broadcast today 21:25] mofusand Vol. 51"
-    }
-   }
-  },
-  {
-   "id": "3633784ded9a",
-   "title": "【今日放送 22:00】超巡！超条先輩 第12集",
-   "url": "https://anilist.co/anime/200294",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-23T01:17:48+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日22:00播出】超级巡演！长城学姐第12卷"
-    },
-    "en": {
-     "title": "[Broadcast today 22:00] Super tour! Chojo Senpai Volume 12"
-    }
-   }
-  },
-  {
-   "id": "be1900c0cc38",
-   "title": "【今日放送 22:00】千歳くんはラムネ瓶のなか 2クール 第11集",
-   "url": "https://anilist.co/anime/198727",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-23T01:17:48+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日22:00播出】千岁君在弹珠汽水瓶里 第二季 第11集"
-    },
-    "en": {
-     "title": "[Broadcast today 22:00] Chitose-kun is in the ramune bottle 2nd season Episode 11"
-    }
-   }
-  },
-  {
-   "id": "c1455ea0fd19",
-   "title": "【今日放送 22:00】Battle Spirits [Re] 絶界の空 第11集",
-   "url": "https://anilist.co/anime/187990",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-23T01:17:48+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "[今日22:00播出] 战斗之魂 [Re] 绝海之空 Vol.1 11"
-    },
-    "en": {
-     "title": "[Broadcast today 22:00] Battle Spirits [Re] Zekkai no Sora Vol. 11"
-    }
-   }
-  },
-  {
-   "id": "9ab182a70659",
-   "title": "【今日放送 22:30】幻想水滸伝 第12集",
-   "url": "https://anilist.co/anime/187316",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-23T01:17:48+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日22:30播出】水浒传第12卷"
-    },
-    "en": {
-     "title": "[Broadcast today 22:30] Suikoden Volume 12"
-    }
-   }
-  },
-  {
-   "id": "35f177380768",
-   "title": "【今日放送 23:00】追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～ 第12集",
-   "url": "https://anilist.co/anime/207329",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-23T01:17:48+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日23:00播出】流亡的作弊魔术师享受着无忧无虑的第二人生。 ～我可以给所有东西加上“强化点”，不仅仅是武器，而且我可以随时取消效果，但是剩下的人会好吗？ ~ 第 12 卷"
-    },
-    "en": {
-     "title": "[Broadcast today 23:00] An exiled cheat-granting magician enjoys a carefree second life. ~I can add \"enhancement points\" to everything, not just weapons, and I can cancel the effects whenever I want, but will the remaining people be okay? ~ Volume 12"
-    }
-   }
-  },
-  {
-   "id": "ad0d49d8eeaa",
-   "title": "【今日放送 00:45】DARK MACHINE -The Animation- 第11集",
-   "url": "https://anilist.co/anime/179876",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-23T01:17:48+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "[今天00:45播出] DARK MACHINE -动画-第11卷"
-    },
-    "en": {
-     "title": "[Broadcast today 00:45] DARK MACHINE -The Animation- Volume 11"
-    }
-   }
-  },
-  {
-   "id": "109fb961799b",
-   "title": "【今日放送 06:06】ちびゴジラの逆襲 シーズン4 第20集",
-   "url": "https://anilist.co/anime/218008",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-23T01:17:48+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日06:06播出】《赤壁哥斯拉反击》第4季第20集"
-    },
-    "en": {
-     "title": "[Broadcast today 06:06] Chibi Godzilla Strikes Back Season 4 Episode 20"
-    }
-   }
-  },
-  {
-   "id": "037c11434cbf",
-   "title": "【今日放送 10:00】一念永恒 第四季 第25集",
-   "url": "https://anilist.co/anime/199409",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-23T01:17:48+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日10:00播出】一年荣光 第4季第25集"
-    },
-    "en": {
-     "title": "[Broadcast today 10:00] Ichinen Eikou Season 4 Episode 25"
-    }
-   }
-  },
-  {
-   "id": "80a504f32064",
-   "title": "【今日放送 10:00】大夏守墓人 第27集",
-   "url": "https://anilist.co/anime/214974",
-   "source": "AniList 放送表",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-23T01:17:48+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【今日10:00播出】小津森通彬第27集"
-    },
-    "en": {
-     "title": "[Broadcast today 10:00] Onatsumori Tombin Episode 27"
-    }
-   }
-  },
-  {
-   "id": "4280c49da0d8",
-   "title": "【PC版無料配布】クレーンゲームのデッキ構築ローグライト『ダンジョンクロウラー幸運ウサギと魔法の爪』ホリデーセール中のEpic Gamesストアにて12月23日まで",
-   "url": "http://www.gamespark.jp/article/2026/12/23/176426.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-23T00:14:48+08:00",
-   "summary": "12月23日午前1時より24時間の期間限定で開始されました。",
-   "i18n": {
-    "zh": {
-     "title": "【PC版免费发行】仙鹤游戏卡牌构建Roguelite游戏《地下城爬行者幸运兔与魔爪》将于假期期间在Epic Games Store上架直至12月23日",
-     "summary": "12月23日凌晨1点开始，限时24小时。"
-    },
-    "en": {
-     "title": "[Free distribution of PC version] Crane game deck-building roguelite \"Dungeon Crawler Lucky Rabbit and the Magic Claw\" will be available at the Epic Games Store during the holiday sale until December 23rd",
-     "summary": "It started for a limited time of 24 hours from 1:00 am on December 23rd."
-    }
-   },
-   "dup_of": "4752bb84065a"
-  },
-  {
-   "id": "3bc219042835",
-   "title": "美少女サバイバルCo-opシューター『CODEXIUM』初のゲームプレイトレイラー公開―廃施設で異形と戦うSFアクション",
-   "url": "http://www.gamespark.jp/article/2026/12/23/176425.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-22T23:04:34+08:00",
-   "summary": "アニメ風美少女×サバイバル―ソロプレイにも対応の新作シューター",
-   "i18n": {
-    "zh": {
-     "title": "美少女生存合作射击游戏《CODEXIUM》首个预告片发布——在废弃设施中对抗奇异形态的科幻动作",
-     "summary": "动漫风格美少女x求生——一款也支持单人游玩的全新射击游戏"
-    },
-    "en": {
-     "title": "Beautiful girl survival co-op shooter \"CODEXIUM\" first gameplay trailer released - SF action fighting against strange forms in an abandoned facility",
-     "summary": "Anime-style beautiful girl x survival - a new shooter that also supports solo play"
-    }
-   }
-  },
-  {
-   "id": "2b68925396b8",
-   "title": "ヤンデレ惑星から脱出を目指す！？ストーリー重視サバイバルクラフト『THE SIGNAL: Stranded on Sirenis』早期アクセス2027年2月5日開始",
-   "url": "http://www.gamespark.jp/article/2026/12/22/176424.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-22T22:30:03+08:00",
-   "summary": "本当に危険なのは異星自体？ストーリーを楽しみたい人向けのモードも実装",
-   "i18n": {
-    "zh": {
-     "title": "目标是逃离Yandere星球！ ？以故事为中心的救生艇“信号：搁浅塞雷尼斯”抢先体验将于 2027 年 2 月 5 日开始",
-     "summary": "外星人本身真的很危险吗？还为那些想要享受故事的人推出了一种模式。"
-    },
-    "en": {
-     "title": "Aim to escape from the Yandere planet! ? Story-focused survival craft “THE SIGNAL: Stranded on Sirenis” early access starts February 5, 2027",
-     "summary": "Are the aliens themselves really dangerous? A mode for those who want to enjoy the story has also been implemented."
-    }
-   },
-   "dup_of": "c1cd89d01684"
-  },
-  {
-   "id": "12a873577929",
-   "title": "実写映画『ゼルダの伝説』ガノンドロフやデクの樹サマの姿も！公式トレイラーが世界初公開",
-   "url": "http://www.gamespark.jp/article/2026/12/22/176423.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-22T22:16:00+08:00",
-   "summary": "「映画『ゼルダの伝説』Direct 2026.12.22」にて、オフィシャルトレイラーが世界初公開！ハイラルの世界や新たなキャスト陣もお披露目。",
-   "i18n": {
-    "zh": {
-     "title": "真人电影《塞尔达传说》Ganondorf 和 Deku Tree Sama 也可以看到！全球首次发布官方预告片",
-     "summary": "官方预告片将于“塞尔达传说电影直营2026.12.22”全球首次公开！海拉尔世界和新演员阵容也将揭晓。"
-    },
-    "en": {
-     "title": "Live-action movie \"The Legend of Zelda\" Ganondorf and Deku Tree Sama are also seen! Official trailer released for the first time in the world",
-     "summary": "The official trailer will be released for the first time in the world at “The Legend of Zelda Movie Direct 2026.12.22”! The world of Hyrule and new cast members will also be unveiled."
-    }
-   },
-   "dup_of": "9069d6a6e7f6"
-  },
-  {
-   "id": "2b7c934cb55d",
-   "title": "猫増えすぎておやつが足りない…！鼠と戦うデッキ構築型タワーディフェンス『デッキに猫が多すぎる』無料体験版配信開始",
-   "url": "http://www.gamespark.jp/article/2026/12/22/176422.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-22T22:15:03+08:00",
-   "summary": "まだ引いていないカードや使用したカードも含め、デッキに組み込んだカードがすべて猫の姿を取ったユニットとして戦います。",
-   "i18n": {
-    "zh": {
-     "title": "猫太多了，零食却不够……！对抗老鼠的牌组构建塔防游戏《Too Many Cats in the Deck》现已推出免费试用版",
-     "summary": "你牌组中的所有卡牌，包括你尚未抽到的卡牌和你已经使用过的卡牌，都将以猫的形式作为一个单位进行战斗。"
-    },
-    "en": {
-     "title": "Too many cats and not enough snacks...! Free trial version of “Too Many Cats in the Deck”, a deck-building tower defense game that fights against mice, now available",
-     "summary": "All cards in your deck, including cards you haven't drawn yet and cards you've used, will fight as a unit in the form of a cat."
-    }
-   }
-  },
-  {
-   "id": "5b9650ede992",
-   "title": "ゼウスシルエットを装着！『Gジェネ エターナル』次回ガシャで「デスティニーガンダムSpecII」が参戦―おなじみ「分身はこうやるんだぁぁっ！」も",
-   "url": "http://www.gamespark.jp/article/2026/12/22/176421.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-22T22:00:03+08:00",
-   "summary": "『SDガンダム ジージェネレーション エターナル』12月末に開催されるガシャ情報が公開！「G-セルフ」や「デスティニーSpecII」が参戦。",
-   "i18n": {
-    "zh": {
-     "title": "配备宙斯剪影！ 《G基因永恒》《命运高达Spec II》将参加下一次扭蛋——熟悉的“克隆人就会这么做！”",
-     "summary": "将于12月底举办的「SD高达G世代 永恒」扭蛋情报公开！ 《G-Self》和《Destiny SpecII》将参加。"
-    },
-    "en": {
-     "title": "Equipped with Zeus silhouette! \"G Gene Eternal\" \"Destiny Gundam Spec II\" will participate in the next Gasha - The familiar \"This is how the clone will do it!\"",
-     "summary": "\"SD Gundam G Generation Eternal\" Gasha information to be held at the end of December has been released! \"G-Self\" and \"Destiny SpecII\" will participate."
-    }
-   }
-  },
-  {
-   "id": "6676de7de9aa",
-   "title": "“ダーク可愛い”デッキ構築型ローグライク×3Dボドゲ『ひとりあそび』体験版配信―「初心者モード」も実装",
-   "url": "http://www.gamespark.jp/article/2026/12/22/176420.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-22T21:45:02+08:00",
-   "summary": "あわせて公開された3rdティザームービーでは小見川千明さんが演じる新キャラクターのボイスもお披露目されています。",
-   "i18n": {
-    "zh": {
-     "title": "“黑暗又可爱”的卡组构建 Roguelike x 3D 桌游“Hitori Asobi”试玩版发布 – 还实现了“初学者模式”",
-     "summary": "在同时发布的第3部预告片中，由大江川千秋饰演的新角色的声音也被公开。"
-    },
-    "en": {
-     "title": "“Dark and cute” deck-building roguelike x 3D board game “Hitori Asobi” trial version released – “Beginner mode” also implemented",
-     "summary": "In the 3rd teaser movie released at the same time, the voice of a new character played by Chiaki Omigawa is also unveiled."
-    }
-   }
-  },
-  {
-   "id": "e1d2fe93a2f5",
-   "title": "「LoLをやったら宇宙計画にダメージ」イーロン・マスクの冗談交じりの一言が再拡散―元は2024年に公開されたKai Trumpの動画",
-   "url": "http://www.gamespark.jp/article/2026/12/22/176419.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-22T21:30:03+08:00",
-   "summary": "イーロン・マスク氏が「LoLを始めたら宇宙計画に支障が出る」と話す動画が、日本のXで再び拡散。元は2024年11月にKai Trump氏がYouTubeで公開したSpaceX訪問動画です。",
-   "i18n": {
-    "zh": {
-     "title": "“如果我们玩英雄联盟，就会损害太空计划。”埃隆·马斯克的玩笑言论再次传播——凯·特朗普的视频最初于 2024 年发布",
-     "summary": "埃隆·马斯克 (Elon Musk) 的视频称，“如果我们启动 LoL，它将阻碍太空计划”，该视频再次在日本 X 上疯传。最初的 SpaceX 访问视频由凯·特朗普 (Kai Trump) 于 2024 年 11 月在 YouTube 上发布。"
-    },
-    "en": {
-     "title": "“If we play LoL, it will hurt the space program.” Elon Musk's joking comment re-spreads - Kai Trump's video originally released in 2024",
-     "summary": "A video of Elon Musk saying, ``If we start LoL, it will hinder the space program,'' has gone viral again on Japan's X. The original SpaceX visit video was released by Kai Trump on YouTube in November 2024."
-    }
-   }
-  },
-  {
-   "id": "5ec7793ae385",
-   "title": "尻を叩き体を支えてサポートも。汗だくで踏ん張る美女とスターを目指せ！ローグライト系インクリメンタル『Squat Squat Fever!』発表",
-   "url": "http://www.gamespark.jp/article/2026/12/22/176418.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-22T21:15:02+08:00",
-   "summary": "胸躍るトレイラーも公開。",
-   "i18n": {
-    "zh": {
-     "title": "通过拍打你的屁股并支撑你的身体来提供支持。目标是成为与美女们一起流汗、坚守阵地的明星！轻度 Rogue 增量游戏“Squat Squat Fever！”的公告",
-     "summary": "还发布了激动人心的预告片。"
-    },
-    "en": {
-     "title": "Support by patting your butt and supporting your body. Aim to become a star with beautiful women who are sweating and standing their ground! Announcement of roguelite incremental “Squat Squat Fever!”",
-     "summary": "An exciting trailer has also been released."
-    }
-   }
-  },
-  {
-   "id": "a225051809bd",
-   "title": "『Gジェネ エターナル』に「Gのレコンギスタ」「ジオニックフロント」など6コンテンツが順次登場！「ガンダムSEED FREEDOM ZERO」公開直前記念の特別シナリオも",
-   "url": "http://www.gamespark.jp/article/2026/12/22/176417.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-22T21:00:03+08:00",
-   "summary": "「宇宙、閃光の果てに…」「機動戦士ガンダム戦記 Lost War Chronicles」「機動戦士ガンダム戦記」など外伝作品も参戦！",
-   "i18n": {
-    "zh": {
-     "title": "《G Reconguista》、《Zionic Front》等6个内容将在《G基因永恒》中公开！还有纪念《高达SEED FREEDOM ZERO》发售的特别场景",
-     "summary": "《闪光的终结……》、《机动战士高达战记 失落的战争编年史》、《机动战士高达战记》等外传作品也参与其中！"
-    },
-    "en": {
-     "title": "6 contents such as “G Reconguista” and “Zionic Front” will be released in “G Gene Eternal”! There is also a special scenario to commemorate the release of \"Gundam SEED FREEDOM ZERO\"",
-     "summary": "Gaiden works such as \"At the End of the Flash...\", \"Mobile Suit Gundam Senki Lost War Chronicles\", and \"Mobile Suit Gundam Senki\" are also participating!"
-    }
-   }
-  },
-  {
-   "id": "884ba5f2dcd2",
-   "title": "『原神』新キャラクター「青枰（ツィンピン）」が公開！璃月で囲碁を生業とする、元実力者の棋士",
-   "url": "http://www.gamespark.jp/article/2026/12/22/176416.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-22T20:45:03+08:00",
-   "summary": "『原神』の新キャラクター「青枰（ツィンピン）」が公開！「萍末（ピンマ）」と共にVer.7.4での実装に期待。",
-   "i18n": {
-    "zh": {
-     "title": "《原神》新角色“青品”已发布！前将棋天才，在 Rizuki 以下围棋为生。",
-     "summary": "Genshin的新角色“Tsinpin”已发布！我期待它与“Pingma”一起在Ver.7.4中实现。"
-    },
-    "en": {
-     "title": "“Genshin” new character “Tsingpin” has been released! A former talented shogi player who plays Go for a living in Rizuki.",
-     "summary": "Genshin's new character \"Tsinpin\" has been released! I look forward to its implementation in Ver.7.4 along with \"Pingma\"."
-    }
-   },
-   "dup_of": "7c9c73181fa1"
-  },
-  {
-   "id": "3fe875b2372e",
-   "title": "無許可移植疑惑のSteam版『アランドラ』、開発者が声明を発表―「ソニーの商標は失効」「マトリックスへの成りすましはしていない」と強気の反論",
-   "url": "http://www.gamespark.jp/article/2026/12/22/176415.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-22T20:30:02+08:00",
-   "summary": "スレッドの返信欄では「ソニーは依然として著作権を所有している」といった冷ややかな指摘が相次ぎました。",
-   "i18n": {
-    "zh": {
-     "title": "涉嫌未经授权移植的《Alundra》Steam 版开发商发表声明——“索尼商标已过期”和“我们没有冒充《黑客帝国》”。",
-     "summary": "帖子的回复部分，充斥着诸如“版权仍归索尼”之类的冷言冷语。"
-    },
-    "en": {
-     "title": "The developer of the Steam version of ``Alundra'', which is suspected of being an unauthorized port, releases a statement - ``Sony's trademark has expired'' and ``We are not impersonating The Matrix.''",
-     "summary": "In the reply section of the thread, there were many cold comments such as ``Sony still owns the copyright.''"
-    }
-   }
-  },
-  {
-   "id": "cda16d4e3232",
-   "title": "何者にもなれるサンドボックス『歴史の終わり』日本列島マップでプレイできるMod登場",
-   "url": "http://www.gamespark.jp/article/2026/12/22/176414.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-22T20:00:03+08:00",
-   "summary": "街・城の戦場は和風の城となります。",
-   "i18n": {
-    "zh": {
-     "title": "一个可以成为任何人的沙盒《历史的终结》一个可以让你在日本列岛地图上玩的模组现已推出",
-     "summary": "城镇/城堡战场将是一座日式城堡。"
-    },
-    "en": {
-     "title": "A sandbox where you can become anyone “The End of History” A mod that allows you to play on the Japanese archipelago map is now available",
-     "summary": "The town/castle battlefield will be a Japanese-style castle."
-    }
-   }
-  },
-  {
-   "id": "c04852a3eafb",
-   "title": "フロム・ソフトウェアも謝罪。『SEKIRO』アニメ劇場版、“実は編集版だった”告知の順序を製作委員会がお詫び",
-   "url": "http://www.gamespark.jp/article/2026/12/22/176413.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-22T19:39:54+08:00",
-   "summary": "9月のARCHのお詫びに続き、製作委員会と原作元がそれぞれ声明を出しました。",
-   "i18n": {
-    "zh": {
-     "title": "From Software也道歉了。 《只狼》动画电影版制作委员会对“实际上是剪辑版”的公告顺序表示歉意",
-     "summary": "ARCH于9月道歉后，制作委员会和原作者分别发表声明。"
-    },
-    "en": {
-     "title": "From Software also apologized. ``SEKIRO'' anime movie version, production committee apologizes for order of announcement that ``it was actually an edited version''",
-     "summary": "Following ARCH's apology in September, the production committee and the original author each issued statements."
-    }
-   },
-   "dup_of": "c3813a570acb"
-  },
-  {
-   "id": "d6b45ba5e05d",
-   "title": "「原作の面白さを守る」「フィードバックを反映し完成度を高めていく段階」―『パルワールドモバイル』開発チームへのインタビュー動画が公開",
-   "url": "http://www.gamespark.jp/article/2026/12/22/176412.html",
-   "source": "Game*Spark",
-   "category": "game",
-   "lang": "ja",
-   "weight": 6,
-   "published": "2026-12-22T19:30:03+08:00",
-   "summary": "『パルワールドモバイル』開発陣へのインタビュー動画が公開。",
-   "i18n": {
-    "zh": {
-     "title": "“保护原作的乐趣”“通过反映反馈提高完美程度”——《伙伴世界移动》开发团队采访视频发布",
-     "summary": "《Pal World Mobile》开发团队的采访视频已经发布。"
-    },
-    "en": {
-     "title": "\"Protecting the fun of the original work\" and \"Increasing the level of perfection by reflecting feedback\" - Interview video with the \"Pal World Mobile\" development team released",
-     "summary": "An interview video with the development team of \"Pal World Mobile\" has been released."
-    }
-   }
+   "weight": 5,
+   "published": "2026-12-23T06:00:00+08:00",
+   "summary": "個人向けAIエージェントの「Muse」や大規模言語モデル「LLaMA」を開発するMetaが、2026年12月に閉鎖された海賊版サイト「Anna's Archive」を通じて約82テビバイト(TiB)もの海賊版書籍を共有していた可能性があると、Metaに対する略式判決の申し立てで主張されています。続きを読む..."
   },
   {
    "id": "4639cb631fae",
@@ -2902,457 +2760,114 @@
    }
   },
   {
-   "id": "e2ff94141af1",
-   "title": "ブラウザでローカル動作する文字起こしAI「chibi-asr」が登場、読み上げモデルと組み合わせてローカル動作する音声会話AIキャラをウェブサイトに実装可能",
-   "url": "https://gigazine.net/news/20261222-chibi-asr-llm/",
-   "source": "GIGAZINE",
-   "category": "general",
-   "lang": "ja",
-   "weight": 5,
-   "published": "2026-12-22T15:56:00+08:00",
-   "summary": "ウェブサイトに組み込んでブラウザ上でローカル実行できる音声認識モデル「chibi-asr」が登場しました。音声合成モデル「chibi-tts」などと組み合わせることでブラウザ上で動作する音声会話AIを作ることができます。続きを読む...",
-   "i18n": {
-    "zh": {
-     "title": "在浏览器本地运行的转录AI“chibi-asr”已经出现，结合阅读模型，可以实现在网站本地运行的语音对话AI角色",
-     "summary": "可以嵌入网站并在浏览器本地运行的语音识别模型“chibi-asr”已经发布。通过将其与“chibi-tts”等语音合成模型相结合，您可以创建在浏览器上运行的语音对话 AI。阅读更多..."
-    },
-    "en": {
-     "title": "Transcription AI \"chibi-asr\" that operates locally in the browser has appeared, and in combination with a reading model, it is possible to implement a voice conversation AI character that operates locally on the website",
-     "summary": "A speech recognition model ``chibi-asr'' that can be embedded into a website and run locally on a browser has been released. By combining it with a speech synthesis model such as \"chibi-tts\", you can create a voice conversation AI that runs on a browser. read more..."
-    }
-   }
-  },
-  {
-   "id": "25592a0f02eb",
-   "title": "Anthropicの自社AIを利用したAI開発を制限する方針にMistral AIのCEOが「他人から学んだのに」と痛烈批判",
-   "url": "https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/",
-   "source": "GIGAZINE",
-   "category": "general",
-   "lang": "ja",
-   "weight": 5,
-   "published": "2026-12-22T15:40:00+08:00",
-   "summary": "AIエージェントのClaudeを開発するAnthropicは2026年12月、AIの研究開発にClaudeを利用する際の制限を強化すると発表しました。これに対しフランスのAI開発企業・Mistral AIのアーサー・メンシュCEOが、Xで「他人から学んだことの恩返しにしては良い方法ではない」と痛烈な批判を浴びせています。続きを読む...",
-   "i18n": {
-    "zh": {
-     "title": "Mistral AI 的首席执行官批评 Anthropic 限制使用自己的人工智能进行人工智能开发的政策，称“尽管我向别人学习”",
-     "summary": "2026年12月，开发AI代理Claude的Anthropic宣布将收紧对使用Claude进行AI研发的限制。对此，法国人工智能开发公司 Mistral AI 的首席执行官 Arthur Mensch 严厉批评了 X，他说：“这不是回报从别人那里学到的东西的好方法。”阅读更多..."
-    },
-    "en": {
-     "title": "Mistral AI's CEO criticizes Anthropic's policy to restrict AI development using its own AI, saying, ``Even though I learned from others''",
-     "summary": "In December 2026, Anthropic, which develops the AI ​​agent Claude, announced that it would tighten restrictions on using Claude for AI research and development. In response, Arthur Mensch, CEO of Mistral AI, a French AI development company, harshly criticized X, saying, ``This is not a good way to repay what you have learned from others.'' read more..."
-    }
-   }
-  },
-  {
-   "id": "d4bab1f667dd",
-   "title": "AIチップの中国向け輸出規制を強化する法案がアメリカ議会両院を通過",
-   "url": "https://gigazine.net/news/20261222-house-passes-export-controls-modernization-act/",
-   "source": "GIGAZINE",
-   "category": "general",
-   "lang": "ja",
-   "weight": 5,
-   "published": "2026-12-22T14:54:00+08:00",
-   "summary": "人工知能向けに用いられる半導体の対中輸出規制を強化する内容の「2026年輸出規制近代化法」法案が、アメリカ上院での満場一致での可決に続いて、下院も331対0の満場一致で可決しました。法案はドナルド・トランプ大統領に回され、大統領が署名すると法律として成立します。続きを読む...",
-   "i18n": {
-    "zh": {
-     "title": "美国参众两院通过加强对华人工智能芯片出口管制的法案",
-     "summary": "美国参议院一致通过了《2026年出口管制现代化法案》，该法案加强了对中国用于人工智能的半导体的出口管制，随后在众议院以331票对0票全票通过。该法案将提交给唐纳德·特朗普总统，并由他签署成为法律。阅读更多..."
-    },
-    "en": {
-     "title": "Bill to tighten export controls on AI chips to China passes both houses of the US Congress",
-     "summary": "The Export Control Modernization Act of 2026, which strengthens export controls on semiconductors used for artificial intelligence to China, was passed unanimously in the U.S. Senate, followed by a unanimous vote of 331-0 in the House of Representatives. The bill will be forwarded to President Donald Trump, who will sign it into law. read more..."
-    }
-   }
-  },
-  {
-   "id": "9364d8e539e3",
-   "title": "Epic Gamesが自社製品をAIに学習させる行為を禁止へ、フォートナイトなど自社ライセンス製品に適用予定",
-   "url": "https://gigazine.net/news/20261222-epic-games-ai-training-tos/",
-   "source": "GIGAZINE",
-   "category": "game",
-   "lang": "ja",
-   "weight": 5,
-   "published": "2026-12-22T14:00:00+08:00",
-   "summary": "ゲーム「フォートナイト」などを開発するEpic Gamesがサービス利用規約を更新し、AI学習に関する条項を盛り込んだことが分かりました。Epic Gamesは以前から積極的にAIの導入を進めているため、一部では「自分たちはAIを使うのに他人から使われるのは嫌なのか」と反発する声が上がりましたが、CEOは「理由がある」として反論しています。続きを読む...",
-   "i18n": {
-    "zh": {
-     "title": "Epic Games将禁止让AI学习自己产品的行为，计划适用于《堡垒之夜》等自有授权产品",
-     "summary": "据透露，开发《堡垒之夜》等游戏的 Epic Games 已更新其服务条款，纳入有关人工智能学习的条款。 Epic Games积极引入AI已经有一段时间了，所以有人提出反对，说“我们不是用AI却不想让别人用吗？”然而，首席执行官反驳说，“这是有原因的。”阅读更多..."
-    },
-    "en": {
-     "title": "Epic Games will ban the act of letting AI learn its own products, scheduled to apply to own licensed products such as Fortnite",
-     "summary": "It has been revealed that Epic Games, which develops games such as ``Fortnite'', has updated its terms of service to include provisions regarding AI learning. Epic Games has been actively introducing AI for some time, so some people objected, saying, ``Aren't we using AI but don't want others to use it?'' However, the CEO countered by saying, ``There's a reason.'' read more..."
-    }
-   }
-  },
-  {
-   "id": "7eec0f7b27fc",
-   "title": "「Anthropicを有利に扱わない」「他AIの不正行為を人間に報告する」などAnthropicがClaudeの「憲法」を改訂",
-   "url": "https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/",
-   "source": "GIGAZINE",
-   "category": "general",
-   "lang": "ja",
-   "weight": 5,
-   "published": "2026-12-22T13:00:00+08:00",
-   "summary": "AIエージェントのClaudeを開発するAnthropicが2026年12月21日、Claudeの行動指針や価値観を定義した「Claude’s constitution(Claudeの憲法)」を改訂しました。内容およびアプローチは2026年1月に公開されたバージョンとおおむね一致しているものの、文書の内容がより洗練されてわかりやすくなっているほか、「他のAIエージェントとの共同作業」といった特定領域への対応が明確化されています。続きを読む...",
-   "i18n": {
-    "zh": {
-     "title": "人类修改了克劳德的“宪法”，例如“不善待人类”和“向人类报告其他AI的不当行为”",
-     "summary": "2026年12月21日，开发AI智能体克劳德的Anthropic修订了《克劳德宪法》，定义了克劳德的行为准则和价值观。虽然内容和方式与 2026 年 1 月发布的版本大致一致，但该文件的内容更加复杂且更容易理解，并且对“与其他 AI 代理协作”等特定领域的响应进行了明确。阅读更多..."
-    },
-    "en": {
-     "title": "Anthropic revised Claude's \"Constitution\" such as \"Do not treat Anthropic favorably\" and \"Report other AI's wrongdoing to humans\"",
-     "summary": "On December 21, 2026, Anthropic, which develops the AI ​​agent Claude, revised its ``Claude's constitution,'' which defines Claude's behavioral guidelines and values. Although the content and approach are broadly consistent with the version published in January 2026, the content of the document is more sophisticated and easier to understand, and the response to specific areas such as \"collaboration with other AI agents\" has been clarified. read more..."
-    }
-   }
-  },
-  {
-   "id": "14a242ddf299",
-   "title": "イーロン・マスクが「Xは投稿の質だけが重要であるべき」と主張してPV数やいいね数など全指標の非表示化を示唆",
-   "url": "https://gigazine.net/news/20261222-x-engagement-score-hiding/",
-   "source": "GIGAZINE",
-   "category": "general",
-   "lang": "ja",
-   "weight": 5,
-   "published": "2026-12-22T12:46:00+08:00",
-   "summary": "Xでは「投稿がどれだけ表示されたか」をはじめ返信数・リポスト数・いいね数・ブックマーク数が公開されていますが、イーロン・マスク氏が「重要なのは投稿の質」と述べ、今後メインフィードですべての数値を非表示にすることを示唆しました。続きを読む...",
-   "i18n": {
-    "zh": {
-     "title": "埃隆·马斯克 (Elon Musk) 声称“只有帖子的质量对 X 来说才是重要的”，并建议隐藏所有指标，例如 PV 和点赞数",
-     "summary": "在X中，回复、转发、点赞和书签的数量以及“显示了多少帖子”都是公开的，但埃隆·马斯克表示，“重要的是帖子的质量”，并建议将来所有数字都将从主要提要中隐藏。阅读更多..."
-    },
-    "en": {
-     "title": "Elon Musk claims that ``Only the quality of posts should be important for X'' and suggests hiding all indicators such as the number of PVs and likes",
-     "summary": "In X, the number of replies, reposts, likes, and bookmarks, as well as ``how many posts were displayed,'' are made public, but Elon Musk said, ``What is important is the quality of the posts,'' and suggested that all numbers will be hidden from the main feed in the future. read more..."
-    }
-   }
-  },
-  {
-   "id": "36cbcfbec3f8",
-   "title": "中国製AI「Kimi K3.2 Flash」が登場、コスパ重視モデルながらKimi K3.1 Proと同等の性能を発揮し近日中にオープンウェイトモデルとしても公開予定",
-   "url": "https://gigazine.net/news/20261222-kimi-k3-2-flash/",
-   "source": "GIGAZINE",
-   "category": "general",
-   "lang": "ja",
-   "weight": 5,
-   "published": "2026-12-22T12:32:00+08:00",
-   "summary": "中国企業のMoonshot AIがAIモデル「Kimi K3.2 Flash」を発表しました。Kimiシリーズで初のコスト効率を重視したFlashモデルです。続きを読む...",
-   "i18n": {
-    "zh": {
-     "title": "国产AI“Kimi K3.2 Flash”已经亮相，虽然是一款注重性价比的机型，但表现出与Kimi K3.1 Pro相同的性能，并且即将作为开放重量机型发布。",
-     "summary": "中国公司Moonshot AI发布了AI模型“Kimi K3.2 Flash”。这是Kimi系列中首款强调成本效率的Flash型号。阅读更多..."
-    },
-    "en": {
-     "title": "China-made AI \"Kimi K3.2 Flash\" has appeared, and although it is a cost performance-oriented model, it exhibits the same performance as Kimi K3.1 Pro, and will be released as an open weight model soon.",
-     "summary": "Chinese company Moonshot AI has announced the AI ​​model \"Kimi K3.2 Flash\". This is the first Flash model in the Kimi series that emphasizes cost efficiency. read more..."
-    }
-   }
-  },
-  {
-   "id": "3949146332cb",
-   "title": "ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能",
-   "url": "https://gigazine.net/news/20261222-styledocx/",
-   "source": "GIGAZINE",
-   "category": "general",
-   "lang": "ja",
-   "weight": 5,
-   "published": "2026-12-22T08:00:00+08:00",
-   "summary": "ChatGPTやClaudeなどの生成AIを使えば報告書や議事録を短時間で作成できますが、文書を作るたびにデザインが変わってしまったり、ちょっとした修正のためにAIに何度も指示を出す必要があったりします。有限会社テクノスタイルが開発したWindows向けの文書作成ソフト「StyleDocx(スタイルドックス)」を使えば、普段使っている生成AIで作成する文書の体裁を統一できるだけでなく、HTMLやCSSの知識がなくても文書の編集やデザインの変更が可能です。117種類のデザインパーツと168通りのテーマを備えているとのことなので、実際に複数の生成AIを使って営業活動報告書やシステムの基本設計書を作",
-   "i18n": {
-    "zh": {
-     "title": "我尝试使用“StyleDocx”，它可以快速统一使用ChatGPT和Claude创建的文档的不同设计。它可以在不了解HTML或CSS的情况下进行编辑，具有117种设计部分和丰富的主题。",
-     "summary": "生成ChatGPT和Claude等AI可以让你在短时间内创建报告和会议记录，但每次创建文档时设计可能会发生变化，或者你可能需要多次向AI发出指令来进行微小的修正。通过使用Technostyle Co., Ltd.开发的Windows版文档创建软件“StyleDocx”，您不仅可以标准化您通常使用的生成AI创建的文档格式，而且无需了解HTML或CSS即可编辑文档和更改设计。据说它有117种设计部件和168种主题，因此您实际上可以使用多代AI创建销售活动报告和基本系统设计文档。"
-    },
-    "en": {
-     "title": "I tried using \"StyleDocx\" which can quickly unify the disparate designs of documents created with ChatGPT and Claude.It can be edited without knowledge of HTML or CSS with 117 types of design parts and rich themes.",
-     "summary": "Generating AI such as ChatGPT and Claude allows you to create reports and minutes in a short time, but the design may change each time you create a document, or you may need to issue instructions to the AI ​​multiple times to make minor corrections. By using the document creation software ``StyleDocx'' for Windows developed by Technostyle Co., Ltd., you can not only standardize the format of documents created with the generation AI that you usually use, but also make it possible to edit documents and change the design without knowledge of HTML or CSS. It is said that it has 117 types of design parts and 168 types of themes, so you can actually create sales activity reports and basic system design documents using multiple generation AIs."
-    }
-   }
-  },
-  {
-   "id": "b81fc4643a34",
-   "title": "【漫画更新】This Bug Won't Leave Me Alone! 第 41 话「The bug was mad」",
-   "url": "https://mangadex.org/chapter/504be472-7472-45ff-893d-565641d7d188",
+   "id": "5aaa4c1c7904",
+   "title": "【漫画更新】Sonic to Yuuki no Tsurugi 第 19 话",
+   "url": "https://mangadex.org/chapter/8d0cbc18-2d3c-49fe-bab9-22952fd349ea",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【コミック更新】この虫が私を放っておけない！第41話「虫は狂っていた」"
-    },
-    "en": {
-     "title": "【Comic Update】This Bug Won't Leave Me Alone! Chapter 41 \"The bug was mad\""
-    }
-   }
+   "published": "2026-12-23T09:58:09+08:00",
+   "summary": ""
   },
   {
-   "id": "945b89a0017b",
-   "title": "【漫画更新】Kakeru 第 108 话「Hymn To Life - 4 - Fit For Consumption」",
-   "url": "https://mangadex.org/chapter/46369e83-1048-4bde-97d6-4678cc5df2e6",
+   "id": "e0e75619755e",
+   "title": "【漫画更新】Code Geass: Mechanical Completion 第 1 话「Mechanic File 01 (Unfinished)」",
+   "url": "https://mangadex.org/chapter/9dfe3dbf-b7c8-4ea8-82b4-7daf6e7951f0",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【マンガ更新】カケル 第108話「人生讃歌 - 4 - 消費に適した」"
-    },
-    "en": {
-     "title": "[Manga Update] Kakeru Chapter 108 \"Hymn To Life - 4 - Fit For Consumption\""
-    }
-   }
+   "published": "2026-12-23T09:58:09+08:00",
+   "summary": ""
   },
   {
-   "id": "f9d02fd52be6",
-   "title": "【漫画更新】Tamberlane 第 214 话「Restored Books」",
-   "url": "https://mangadex.org/chapter/08ee79b4-ae77-4c59-9fc1-544115f35263",
+   "id": "a6db6a711569",
+   "title": "【漫画更新】Tokusatsu Gagaga 第 101 话「Accumulation」",
+   "url": "https://mangadex.org/chapter/6ee0e30f-adee-4e25-9307-79859b1cd706",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【マンガ更新】タンバレーン 第214話「復元された本」"
-    },
-    "en": {
-     "title": "【Manga Update】Tamberlane Chapter 214 \"Restored Books\""
-    }
-   }
+   "published": "2026-12-23T09:58:09+08:00",
+   "summary": ""
   },
   {
-   "id": "585c0ca31df8",
-   "title": "【漫画更新】Kasou Slum de Garakuta o Shuuri Shiteita Tenseisha wa Arayuru Majutsu o [Saigen] shi, Sekai Saikou no Majutsushi e to Itaru: Genten Majutsu no Souzousha 第 6 话",
-   "url": "https://mangadex.org/chapter/7ce7b2d6-c7a9-4e1f-93e7-20cb9997a6b2",
+   "id": "aef82158ab7b",
+   "title": "【漫画更新】The Failed Experiment 第 12 话「She Wants To Go Home」",
+   "url": "https://mangadex.org/chapter/67e52813-6a16-4e26-be89-cf5190a570c5",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【マンガ更新】「Kasou Slum de Garakuta o Shuuri Shiteita Tenseisha wa Arauru Majuku o [Saigen] shi, Sekai Saikou no Magicushi e to Itaru: Genten Magic no Souzousha Chapter 6」"
-    },
-    "en": {
-     "title": "【Manga Update】Kasou Slum de Garakuta o Shuuri Shiteita Tenseisha wa Arayuru Majutsu o [Saigen] shi, Sekai Saikou no Majutsushi e to Itaru: Genten Majutsu no Souzousha Chapter 6"
-    }
-   }
+   "published": "2026-12-23T09:58:09+08:00",
+   "summary": ""
   },
   {
-   "id": "9aede75e97d2",
-   "title": "【漫画更新】Tonari no Jii-san 第 45 话",
-   "url": "https://mangadex.org/chapter/61ccdc9a-adc3-47dd-b26a-368f8044901f",
+   "id": "fa545db7069c",
+   "title": "【漫画更新】Kimi ni Aisarete Itakatta 第 83 话「Nightmare」",
+   "url": "https://mangadex.org/chapter/0fa1c772-ba38-4b72-b118-37027717bacb",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【マンガ更新】となりのじいさん 第45話"
-    },
-    "en": {
-     "title": "【Manga Update】Tonari no Jii-san Chapter 45"
-    }
-   }
+   "published": "2026-12-23T09:58:09+08:00",
+   "summary": ""
   },
   {
-   "id": "149d28286c53",
-   "title": "【漫画更新】Inaka de Hajimeru Kyuukatsu Slow Life ~Chotto Shigoto Yamete Jikka ni Kaeru wa~ 第 3 话「 Going for a Walk with Nanami」",
-   "url": "https://mangadex.org/chapter/347b891d-d571-439d-868c-6dfcceb6a9b7",
+   "id": "b5862543bec2",
+   "title": "【漫画更新】Youheidan no Ryouriban 第 16.5 话「Resolve and Miroton ~Altros~ Part 5」",
+   "url": "https://mangadex.org/chapter/1169efcb-b843-445f-9dce-b502e88afcc9",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【マンガ更新】田舎ではじめる休暇スローライフ ～ちょっと仕事やめて日常に帰るのは～ 第３章「ナナミとお散歩に行く」"
-    },
-    "en": {
-     "title": "【Manga Update】Inaka de Hajimeru Kyuukatsu Slow Life ~Chotto Shigoto Yamete Jikka ni Kaeru wa~ Chapter 3 \"Going for a Walk with Nanami\""
-    }
-   }
+   "published": "2026-12-23T09:58:09+08:00",
+   "summary": ""
   },
   {
-   "id": "048c78b0dd0c",
-   "title": "【漫画更新】The Ancient Magus' Bride 第 106 话「Misery makes strange bedfellows. I」",
-   "url": "https://mangadex.org/chapter/46ab60a9-e7ec-45ed-8acf-c600cf12314b",
+   "id": "a326815e69e6",
+   "title": "【漫画更新】Wolf-chan wa Sumashitai 第 77 话「Chocolates and Sports Drinks」",
+   "url": "https://mangadex.org/chapter/bd84d705-7923-4cc7-b7b1-5ecefb067ce3",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【漫画更新】魔法使いの嫁 第106話「不幸は奇妙なベッドフェローを作る。私」"
-    },
-    "en": {
-     "title": "【Manga Update】The Ancient Magus' Bride Chapter 106 \"Misery makes strange bedfellows. I\""
-    }
-   }
+   "published": "2026-12-23T09:58:09+08:00",
+   "summary": ""
   },
   {
-   "id": "6d4ee5e00bbe",
-   "title": "【漫画更新】Inaka de Hajimeru Kyuukatsu Slow Life ~Chotto Shigoto Yamete Jikka ni Kaeru wa~ 第 2 话「Nanami Arrives」",
-   "url": "https://mangadex.org/chapter/9f84e8d9-311a-4ef5-91f7-07c6a665cd00",
+   "id": "e6ed9588a8ad",
+   "title": "【漫画更新】Kodomo-beya Dragon 第 22 话「Sleepover with Gyao」",
+   "url": "https://mangadex.org/chapter/a7435dff-e751-4848-9f8f-d3970f6d6a76",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【マンガ更新】田舎で始める休暇スローライフ ～ちょっと仕事やめて十日間に帰るのは～ 第２章「ナナミ参上」"
-    },
-    "en": {
-     "title": "【Manga Update】Inaka de Hajimeru Kyuukatsu Slow Life ~Chotto Shigoto Yamete Jikka ni Kaeru wa~ Chapter 2 \"Nanami Arrives\""
-    }
-   }
+   "published": "2026-12-23T09:58:09+08:00",
+   "summary": ""
   },
   {
-   "id": "044eab968c07",
-   "title": "【漫画更新】Ring (Koujiro Nagai) 第 2 话",
-   "url": "https://mangadex.org/chapter/4a754796-2138-4353-9728-296e237591c3",
+   "id": "85f631ede210",
+   "title": "【漫画更新】Muhai no Futari 第 42 话「Nagi's Desperate Struggle」",
+   "url": "https://mangadex.org/chapter/a3df3b37-d297-4022-b429-5e6eb3ff3918",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【マンガ更新】リング（永井幸次郎）第2話"
-    },
-    "en": {
-     "title": "【Manga Update】Ring (Koujiro Nagai) Chapter 2"
-    }
-   }
+   "published": "2026-12-23T09:58:09+08:00",
+   "summary": ""
   },
   {
-   "id": "9691c0c167d5",
-   "title": "【漫画更新】Maybe Lot: Awayokuba Unmei de Aritai 第 2 话",
-   "url": "https://mangadex.org/chapter/2e66bfec-f0c9-44bd-873a-1e5d96ef55ac",
+   "id": "406d944f101c",
+   "title": "【漫画更新】Dàyuánhún 第 44 话「Eternal Empire, Part 4: Demons Riot in Chang'an」",
+   "url": "https://mangadex.org/chapter/badd8a78-6f08-471c-a120-06f2f47ea8af",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【マンガ更新】Maybe Lot：あわよくば運命でありたい 第2章"
-    },
-    "en": {
-     "title": "【Manga Update】Maybe Lot: Awayokuba Unmei de Aritai Chapter 2"
-    }
-   }
-  },
-  {
-   "id": "70bc5d566e12",
-   "title": "【漫画更新】Fei Ren Zai 第 690 话「Hearing Certain Music Will Procure Pictures in My Mind」",
-   "url": "https://mangadex.org/chapter/6f92e4f3-0168-46bf-89bc-d8b66dba2a8c",
-   "source": "MangaDex",
-   "category": "comic",
-   "lang": "zh",
-   "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【マンガ更新】フェイ・レン・ザイ 第690話「ある音楽を聞くと頭の中に絵が浮かぶ」"
-    },
-    "en": {
-     "title": "[Manga Update] Fei Ren Zai Chapter 690 \"Hearing Certain Music Will Procure Pictures in My Mind\""
-    }
-   }
-  },
-  {
-   "id": "e59dec9161f7",
-   "title": "【漫画更新】May I help you? 第 5 话",
-   "url": "https://mangadex.org/chapter/05ddc997-735a-4785-ae46-3547cdfe7445",
-   "source": "MangaDex",
-   "category": "comic",
-   "lang": "zh",
-   "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【漫画更新】お手伝いしてもいいですか？第5章"
-    },
-    "en": {
-     "title": "【Comic Update】May I help you? Chapter 5"
-    }
-   }
-  },
-  {
-   "id": "d9478b9956af",
-   "title": "【漫画更新】Saijaku to Yobareta Shounen, Jitsu wa Sainankan Dungeon Kouraku-zumi: Dungeon Tansaku o Tanoshindeitara Elite Class no Bishoujo kara Deshiiri Shigan Sareteimasu 第 2 话「Gnome's Cavern」",
-   "url": "https://mangadex.org/chapter/3548423e-01ae-46c0-bc6f-f8485790b4b2",
-   "source": "MangaDex",
-   "category": "comic",
-   "lang": "zh",
-   "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【マンガ更新】彩雀と夜バレタ少年、現実は最南館ダンジョン後楽組:ダンジョン短作をたのしんでいたらエリートクラスの美少女から弟子視されています 第2章「ノームの洞窟」"
-    },
-    "en": {
-     "title": "[Manga Update] Saijaku to Yobareta Shounen, Jitsu wa Sainankan Dungeon Kouraku-zumi: Dungeon Tansaku o Tanoshindeitara Elite Class no Bishoujo kara Deshiiri Shigan Sareteimasu Chapter 2 \"Gnome's Cavern\""
-    }
-   }
-  },
-  {
-   "id": "df9b5a2758a1",
-   "title": "【漫画更新】Hitoribocchi no Isekai Kouryaku 第 343 话「Keep Your Eyes on Me」",
-   "url": "https://mangadex.org/chapter/8bd219b7-fda5-425f-bc07-c1e45f371d78",
-   "source": "MangaDex",
-   "category": "comic",
-   "lang": "zh",
-   "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【漫画更新】ひとりぼっちの異世界旅行 第343話「目を離さないで」"
-    },
-    "en": {
-     "title": "【Manga Update】Hitoribocchi no Isekai Kouryaku Chapter 343 \"Keep Your Eyes on Me\""
-    }
-   }
-  },
-  {
-   "id": "93a2c2450583",
-   "title": "【漫画更新】Aru Hi Kareshi ga Onnanoko ni Natteshimata Couple no Nichijou 第 52 话「Back」",
-   "url": "https://mangadex.org/chapter/c7d5b264-b54f-4a3d-8138-cd4f7eab4495",
-   "source": "MangaDex",
-   "category": "comic",
-   "lang": "zh",
-   "weight": 4,
-   "published": "2026-12-23T01:17:50+08:00",
-   "summary": "",
-   "i18n": {
-    "ja": {
-     "title": "【マンガ更新】とある日カレシがオンナノコになってしまいました夫婦の日常 第52話「裏」"
-    },
-    "en": {
-     "title": "【Manga Update】Aru Hi Kareshi ga Onnanoko ni Natteshimata Couple no Nichijou Chapter 52 \"Back\""
-    }
-   }
+   "published": "2026-12-23T09:58:09+08:00",
+   "summary": ""
   }
  ]
 }
