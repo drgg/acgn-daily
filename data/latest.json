@@ -1,13 +1,13 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-27T00:01:23+08:00",
- "count": 157,
- "stories": 3,
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T09:17:03+08:00",
+ "count": 155,
+ "stories": 4,
  "categories": {
-  "anime": 56,
+  "anime": 65,
   "comic": 10,
-  "game": 57,
-  "novel": 24,
+  "game": 55,
+  "novel": 15,
   "general": 10
  },
  "sources": [
@@ -17,12 +17,12 @@
    "error": null
   },
   {
-   "name": "AUTOMATON",
+   "name": "アニメ！アニメ！",
    "count": 15,
    "error": null
   },
   {
-   "name": "アニメ！アニメ！",
+   "name": "AUTOMATON",
    "count": 15,
    "error": null
   },
@@ -35,11 +35,6 @@
    "name": "Game*Spark",
    "count": 15,
    "error": null
-  },
-  {
-   "name": "触乐",
-   "count": 0,
-   "error": "HTTPError: 502 Server Error: Bad Gateway for url: http://www.chuapp.com/feed"
   },
   {
    "name": "ラノベニュースオンライン",
@@ -72,12 +67,38 @@
    "error": null
   },
   {
+   "name": "触乐",
+   "count": 15,
+   "error": null
+  },
+  {
    "name": "jikan_season_now",
    "count": 0,
    "error": "ConnectionError: HTTPSConnectionPool(host='api.jikan.moe', port=443): Max retries exceeded with url: /v4/seasons/now?limit=10&sfw=true (Caused by NewConnectionError(\"HTTPSConnection(host='api.jikan.moe', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
   }
  ],
  "items": [
+  {
+   "id": "0b8a0873a755",
+   "title": "Horror Manga Creator Hideshi Hino Dies at 80",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-26/horror-manga-creator-hideshi-hino-dies-at-80/.245246",
+   "source": "Anime News Network",
+   "category": "anime",
+   "lang": "en",
+   "weight": 9,
+   "published": "2026-12-27T02:47:33+08:00",
+   "summary": "Creator of Panorama of Hell, Red Snake, The Town of Pigs manga was diagnosed with pancreatic cancer",
+   "i18n": {
+    "zh": {
+     "title": "恐怖漫画创作者日野英志去世，享年 80 岁",
+     "summary": "漫画《地狱全景》、《红蛇》、《猪之镇》创作者被诊断患有胰腺癌"
+    },
+    "ja": {
+     "title": "ホラー漫画家・日野日出志氏死去、80歳",
+     "summary": "漫画『地獄のパノラマ』『レッド・スネーク』『豚の町』の作者が膵臓がんと診断"
+    }
+   }
+  },
   {
    "id": "5ff5965ca149",
    "title": "Black Clover Anime Gets 'Final Season'",
@@ -163,7 +184,7 @@
    },
    "story": {
     "sources": 2,
-    "heat": 1.86,
+    "heat": 1.43,
     "members": [
      "344b3fc3556c"
     ]
@@ -380,149 +401,59 @@
    }
   },
   {
-   "id": "7756287720e1",
-   "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Posts 3rd Video",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-24/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-posts-3rd-video/.245195",
-   "source": "Anime News Network",
-   "category": "anime",
-   "lang": "en",
-   "weight": 9,
-   "published": "2026-12-24T17:15:12+08:00",
-   "summary": "Series debuts on January 5",
+   "id": "6758d3ebdc26",
+   "title": "HJ文庫2027年1月刊行のラインナップをご紹介。『魔界帰りの劣等能力者15』『リピート・ヴァイス8』など5冊",
+   "url": "https://ln-news.com/articles/127549",
+   "source": "ラノベニュースオンライン",
+   "category": "novel",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-12-27T08:30:00+08:00",
+   "summary": "",
    "i18n": {
     "zh": {
-     "title": "Monster Strike 的 Mera×Death: Shinigami to Boku no Ijō na Koi Anime Posts 3rd Video",
-     "summary": "系列将于 1 月 5 日首播"
+     "title": "介绍2027年1月出版的HJ文库的阵容。《劣等能力从魔界归来15》、《重复恶习8》等5本书"
     },
-    "ja": {
-     "title": "モンスターストライク「メラ×デス ～死神と僕の異常な恋～」アニメ第3弾動画投稿",
-     "summary": "シリーズは1月5日にデビューします"
+    "en": {
+     "title": "Introducing the lineup of HJ Bunko published in January 2027. 5 books including “Inferior Abilities Returning from the Demon World 15” and “Repeat Vice 8”"
     }
    }
   },
   {
-   "id": "4e8e3dc381f2",
-   "title": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
-   "source": "Anime News Network",
-   "category": "anime",
-   "lang": "en",
-   "weight": 9,
-   "published": "2026-12-24T17:11:14+08:00",
-   "summary": "Aoki, Furukawa play elf ranger, human cleric",
+   "id": "f6b30457ac79",
+   "title": "アニメ『異世界魔王と召喚少女の奴隷魔術ULT』は2027年放送開始 メインキャスト陣も続投が発表",
+   "url": "https://ln-news.com/articles/127579",
+   "source": "ラノベニュースオンライン",
+   "category": "novel",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-12-27T07:00:00+08:00",
+   "summary": "",
    "i18n": {
     "zh": {
-     "title": "超凡脱俗的曼奇金动画演员青木琉璃子、古川诚",
-     "summary": "青木、古川饰演精灵游侠、人类牧师"
+     "title": "动画《异世界魔王与召唤少女的奴隶魔法ULT》将于2027年开播，主要演员阵容也将持续公布。"
     },
-    "ja": {
-     "title": "異世界のマンチカン アニメキャスト 青木ルリ子、古川慎",
-     "summary": "青木、古川はエルフのレンジャー、人間の聖職者を演じる"
+    "en": {
+     "title": "The anime “Different World Demon King and Summoned Girl’s Slave Magic ULT” will start broadcasting in 2027, and the main cast will continue to be announced."
     }
    }
   },
   {
-   "id": "cec96ba8f8cb",
-   "title": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113",
-   "source": "Anime News Network",
-   "category": "anime",
-   "lang": "en",
-   "weight": 9,
-   "published": "2026-12-24T14:00:00+08:00",
-   "summary": "Manga launches on December 27",
+   "id": "3bd21aa92060",
+   "title": "『馬乗りされて体力がなくなるまでやられる悪役 今度は主人公の好感度を上げまくっていたら全員に惚れられた件』のコミカライズ配信が開始",
+   "url": "https://ln-news.com/articles/127511",
+   "source": "ラノベニュースオンライン",
+   "category": "novel",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-12-27T05:00:00+08:00",
+   "summary": "",
    "i18n": {
     "zh": {
-     "title": "小筱亮推出新作 Hazukashii Byōki de wa Arimasen 漫画",
-     "summary": "漫画将于 12 月 27 日发售"
+     "title": "《被骑在马上体力耗尽的反派，这次主角好感度不断提升，大家都爱上了他》的漫画版已经开始发行。"
     },
-    "ja": {
-     "title": "こしのりょう、新作「はずかしい病ではありません」マンガを発売",
-     "summary": "漫画は12月27日に発売されます"
-    }
-   }
-  },
-  {
-   "id": "003eb54f07bc",
-   "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
-   "source": "Anime News Network",
-   "category": "anime",
-   "lang": "en",
-   "weight": 9,
-   "published": "2026-12-24T13:20:40+08:00",
-   "summary": "Web shorts about normal high schoolers with paranormal powers launched in 2022",
-   "i18n": {
-    "zh": {
-     "title": "Shiritsu Para no Maru Kōkō 网络动漫短片 Get TV Anime Run",
-     "summary": "2022 年推出关于普通高中生拥有超自然能力的网络短片"
-    },
-    "ja": {
-     "title": "「私立パラのまる高校」WebアニメショートパンツがTVアニメ化決定！",
-     "summary": "超常的な力を持つ普通の高校生を描いたウェブ短編作品が 2022 年に公開"
-    }
-   }
-  },
-  {
-   "id": "9073177f6ccc",
-   "title": "Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-24/fumika-minami-kawaii-domei-manga-ends-in-2-chapters/.245158",
-   "source": "Anime News Network",
-   "category": "anime",
-   "lang": "en",
-   "weight": 9,
-   "published": "2026-12-24T13:00:00+08:00",
-   "summary": "Manga about 2 girls finding shared love of cute things launched in June 2025",
-   "i18n": {
-    "zh": {
-     "title": "南富美香的卡哇伊同名漫画仅两章就完结",
-     "summary": "漫画讲述了 2 个女孩发现对可爱事物的共同热爱，于 2025 年 6 月推出"
-    },
-    "ja": {
-     "title": "南ふみかの『かわいい同盟』マンガは2章で終了",
-     "summary": "2 人の女の子がかわいいものへの共通の愛を見つけることを描いたマンガが 2025 年 6 月に発売"
-    }
-   }
-  },
-  {
-   "id": "d2bb003d744e",
-   "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
-   "source": "Anime News Network",
-   "category": "anime",
-   "lang": "en",
-   "weight": 9,
-   "published": "2026-12-24T12:26:25+08:00",
-   "summary": "New Christmas visual for anime also unveiled",
-   "i18n": {
-    "zh": {
-     "title": "动画《坠入爱河，你们这些假天使》将于 2027 年 4 月在电视上首播",
-     "summary": "动画的新圣诞视觉效果也揭晓"
-    },
-    "ja": {
-     "title": "アニメ「Fall in Love, False Angels」が2027年4月にテレビデビューすることが明らかに",
-     "summary": "アニメの新クリスマスビジュアルも公開"
-    }
-   }
-  },
-  {
-   "id": "70dbd412287a",
-   "title": "Shinigami-san wa Yomei Hantoshi Manga Gets TV Anime Next April",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-23/shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april/.245193",
-   "source": "Anime News Network",
-   "category": "anime",
-   "lang": "en",
-   "weight": 9,
-   "published": "2026-12-24T12:21:48+08:00",
-   "summary": "Kurumiya's manga about god of death confronting her own impending end",
-   "i18n": {
-    "zh": {
-     "title": "死神先生和阳明半岁漫画将于明年四月电视动画化",
-     "summary": "车三宫的漫画讲述了死神面对自己即将到来的结局"
-    },
-    "ja": {
-     "title": "漫画「死神さんは妖精ハンター」来年4月にTVアニメ化",
-     "summary": "死神が自らの差し迫った終末と向き合う胡桃屋の漫画"
+    "en": {
+     "title": "The comic version of ``A villain who is ridden on a horse until his physical strength runs out, and this time when he kept increasing the protagonist's likeability, everyone fell in love with him'' has started distribution."
     }
    }
   },
@@ -608,25 +539,6 @@
    }
   },
   {
-   "id": "5d4fc92ab411",
-   "title": "Nintendo Switch™用ソフト『探偵はもう、死んでいる。』が2027年発売決定",
-   "url": "https://ln-news.com/articles/127441",
-   "source": "ラノベニュースオンライン",
-   "category": "novel",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-26T15:00:00+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "Nintendo Switch™ 软件“侦探已死”。 》将于2027年上映"
-    },
-    "en": {
-     "title": "Nintendo Switch™ software “The Detective is Already Dead.” ” will be released in 2027"
-    }
-   }
-  },
-  {
    "id": "42d21823a24b",
    "title": "「Escape from Tarkov」のSeason2“UNTAR Control”が開幕。4Gamerプロモコード配布中",
    "url": "https://www.4gamer.net/games/375/G037564/20261225017/",
@@ -647,11 +559,31 @@
     }
    },
    "story": {
-    "sources": 2,
-    "heat": 1.64,
+    "sources": 3,
+    "heat": 1.92,
     "members": [
-     "674f9047c837"
+     "674f9047c837",
+     "8edfea89d5ae"
     ]
+   }
+  },
+  {
+   "id": "5d4fc92ab411",
+   "title": "Nintendo Switch™用ソフト『探偵はもう、死んでいる。』が2027年発売決定",
+   "url": "https://ln-news.com/articles/127441",
+   "source": "ラノベニュースオンライン",
+   "category": "novel",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-12-26T15:00:00+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "Nintendo Switch™ 软件“侦探已死”。 》将于2027年上映"
+    },
+    "en": {
+     "title": "Nintendo Switch™ software “The Detective is Already Dead.” ” will be released in 2027"
+    }
    }
   },
   {
@@ -754,25 +686,6 @@
    }
   },
   {
-   "id": "98d6109064fa",
-   "title": "第2回BK小説大賞の最終選考結果が発表 「銀賞」に1作品など7作品が受賞",
-   "url": "https://ln-news.com/articles/127561",
-   "source": "ラノベニュースオンライン",
-   "category": "novel",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-26T10:00:00+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "第二届BK小说奖最终评选结果已揭晓。七件作品荣获银奖，其中一件作品。"
-    },
-    "en": {
-     "title": "The final selection results for the 2nd BK Novel Award have been announced. Seven works won the Silver Prize, including one work."
-    }
-   }
-  },
-  {
    "id": "84a12bcd0d0f",
    "title": "「勝利の女神：NIKKE」，新年SP放送を12月27日19：00から配信。冬の装いのラプンツェルと紅蓮を描いたビジュアルも公開",
    "url": "https://www.4gamer.net/games/456/G045622/20261225046/",
@@ -790,6 +703,25 @@
     "en": {
      "title": "\"Goddess of Victory: NIKKE\", New Year's special broadcast will be distributed from 19:00 on December 27th. A visual depicting Rapunzel and Guren in winter attire has also been released.",
      "summary": "LevelInfinite today announced that the New Year SP broadcast of \"Goddess of Victory: NIKKE\" \"New Year's News from Ark\" will be distributed from 19:00 on December 27, 2026. The official X account also released visuals of ``Rapunzel'' wearing a white beret and ``Guren'' wearing red and white Japanese clothing."
+    }
+   }
+  },
+  {
+   "id": "98d6109064fa",
+   "title": "第2回BK小説大賞の最終選考結果が発表 「銀賞」に1作品など7作品が受賞",
+   "url": "https://ln-news.com/articles/127561",
+   "source": "ラノベニュースオンライン",
+   "category": "novel",
+   "lang": "ja",
+   "weight": 8,
+   "published": "2026-12-26T10:00:00+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "第二届BK小说奖最终评选结果已揭晓。七件作品荣获银奖，其中一件作品。"
+    },
+    "en": {
+     "title": "The final selection results for the 2nd BK Novel Award have been announced. Seven works won the Silver Prize, including one work."
     }
    }
   },
@@ -893,7 +825,7 @@
    },
    "story": {
     "sources": 2,
-    "heat": 0.88,
+    "heat": 0.67,
     "members": [
      "4a77ba67aec6"
     ]
@@ -1024,46 +956,6 @@
    }
   },
   {
-   "id": "22dc95739d4b",
-   "title": "実写群像劇ADV「シブヤスクランブルストーリーズ」，クラウドファンディングの支援額が開始7日目に1000万円突破。累計1億4000万円を超え，国内の完全新作ゲーム開発で最高記録を更新",
-   "url": "https://www.4gamer.net/games/905/G090534/20261225049/",
-   "source": "4Gamer 総合",
-   "category": "game",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-25T18:28:29+08:00",
-   "summary": "イシイジロウ氏は本日，実写群像劇ADV「シブヤスクランブルストーリーズ」のクラウドファンディングで，支援額が募集開始から7日目に1000万円を突破したと発表した。過去3回分を含む累計支援額は1億4000万円を超えた。",
-   "i18n": {
-    "zh": {
-     "title": "真人群剧ADV《涩谷争夺物语》开播7天众筹支持金额突破1000万日元。累计金额超过1.4亿日元，创下日本全新游戏开发最高纪录",
-     "summary": "石井二郎今天宣布，真人合奏剧ADV《涩谷争夺故事》众筹的支持金额在开始招募后的第七天就突破了1000万日元。包括过去三届在内，援助总额已超过1.4亿日元。"
-    },
-    "en": {
-     "title": "Crowdfunding support for the live-action group drama ADV \"Shibuya Scramble Stories\" exceeds 10 million yen on the 7th day of its launch. Cumulative total exceeds 140 million yen, setting the highest record for completely new game development in Japan",
-     "summary": "Jiro Ishii announced today that the amount of support for the live-action ensemble drama ADV ``Shibuya Scramble Stories'' crowdfunding exceeded 10 million yen on the seventh day after the start of recruitment. The total amount of support, including the past three, has exceeded 140 million yen."
-    }
-   }
-  },
-  {
-   "id": "a976fe9b4464",
-   "title": "「チェンクロ」，メインストーリー「ミレニアムの未来 III」を追加",
-   "url": "https://www.4gamer.net/games/223/G022384/20261225048/",
-   "source": "4Gamer 総合",
-   "category": "game",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-25T18:01:38+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "“Cencro”，追加主线故事“千年未来III”"
-    },
-    "en": {
-     "title": "\"Cencro\", main story \"Millennium Future III\" added"
-    }
-   }
-  },
-  {
    "id": "553eb1177f57",
    "title": "週末はイベントに行こう！：「『Unnamed Memory』画集発売記念POP UP SHOP」や「TVアニメ『塩対応の佐藤さんが俺にだけ甘い』×ミツバチガーデンカフェ」など",
    "url": "https://ln-news.com/articles/127578",
@@ -1079,107 +971,6 @@
     },
     "en": {
      "title": "Let's go to an event this weekend! : \"POP UP SHOP commemorating the release of the 'Unnamed Memory' art book\" and \"TV anime 'Salt-friendly Mr. Sato is sweet only to me' x Bee Garden Cafe\", etc."
-    }
-   }
-  },
-  {
-   "id": "faa917b07301",
-   "title": "心霊系配信者として都市伝説「ワタヌキさん」の真相を確かめる。一人称視点の3Dホラーゲーム「怖録」，早期アクセスを開始",
-   "url": "https://www.4gamer.net/games/070/G107045/20261225043/",
-   "source": "4Gamer 総合",
-   "category": "game",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-25T17:42:30+08:00",
-   "summary": "アイロリ・エンタテインメントは本日，PC用ソフト「怖録」の早期アクセスを開始した。本作は，心霊系配信者として都市伝説「ワタヌキさん」の真相を確かめる一人称視点の3Dホラーゲームだ。",
-   "i18n": {
-    "zh": {
-     "title": "作为一名通灵主播，我试图找出都市传说“渡贯先生”背后的真相。第一人称 3D 恐怖游戏《Koroku》开始抢先体验",
-     "summary": "Airori Entertainment 今天推出了 PC 软件“Koroku”的抢先体验。这是一款以第一人称视角进行的 3D 恐怖游戏，玩家将扮演一位通灵主播，试图查明都市传说“Watanuki-san”背后的真相。"
-    },
-    "en": {
-     "title": "As a psychic streamer, I try to find out the truth behind the urban legend \"Watanuki-san.\" First-person 3D horror game “Koroku” begins early access",
-     "summary": "Airori Entertainment today launched early access for the PC software ``Koroku''. This is a 3D horror game played from a first-person perspective as a psychic streamer trying to ascertain the truth behind the urban legend ``Watanuki-san.''"
-    }
-   }
-  },
-  {
-   "id": "6930aa4d2c3d",
-   "title": "「ガーディアンヒーローズ」「ダイナマイト刑事」のサウンドトラックが配信中",
-   "url": "https://www.4gamer.net/games/991/G999109/20261225040/",
-   "source": "4Gamer 総合",
-   "category": "game",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-25T17:41:51+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "《守护英雄》和《炸药侦探》的原声带现已推出"
-    },
-    "en": {
-     "title": "Soundtracks for “Guardian Heroes” and “Dynamite Detective” are now available"
-    }
-   }
-  },
-  {
-   "id": "bada63674033",
-   "title": "「P5X」，Ver.5.1アップデートで「P3R」のエリザベスが登場",
-   "url": "https://www.4gamer.net/games/693/G069335/20261225039/",
-   "source": "4Gamer 総合",
-   "category": "game",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-25T17:29:03+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "“P5X”、“P3R”伊丽莎白出现在Ver.5.1更新中"
-    },
-    "en": {
-     "title": "“P5X”, “P3R” Elizabeth appears in Ver.5.1 update"
-    }
-   }
-  },
-  {
-   "id": "105c1b816dfd",
-   "title": "「WePlay Expo JAPAN 2027」，「インディー出展」のエントリー受付を開始",
-   "url": "https://www.4gamer.net/games/991/G999110/20261225035/",
-   "source": "4Gamer 総合",
-   "category": "game",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-25T17:25:18+08:00",
-   "summary": "WePlayExpoJAPAN実行委員会は，2027年4月2日から4日まで幕張メッセで開催するゲームとカルチャーの祭典「WePlayExpoJAPAN2027」について，「インディー出展」のエントリー受付を開始した。",
-   "i18n": {
-    "zh": {
-     "title": "“WePlay Expo JAPAN 2027”开始接受“独立参展商”报名",
-     "summary": "WePlayExpoJAPAN 执行委员会已开始接受 2027 年 4 月 2 日至 4 日在幕张展览馆举办的游戏文化节“WePlayExpoJAPAN2027”的“独立参展商”报名。"
-    },
-    "en": {
-     "title": "“WePlay Expo JAPAN 2027” starts accepting entries for “Indie exhibitors”",
-     "summary": "The WePlayExpoJAPAN Executive Committee has started accepting entries for \"indie exhibitors\" for the game and culture festival \"WePlayExpoJAPAN2027\" to be held at Makuhari Messe from April 2nd to 4th, 2027."
-    }
-   }
-  },
-  {
-   "id": "f03e3b33b9a0",
-   "title": "Switch2用ゲームパッドやPC用レバーレスコントローラが入ったホリの福袋3種類の予約受付を開始。各150セット限定",
-   "url": "https://www.4gamer.net/games/999/G999902/20261225037/",
-   "source": "4Gamer 総合",
-   "category": "game",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-25T17:22:40+08:00",
-   "summary": "2026年12月25日，ホリは，同社製のゲーム周辺機器を詰め合わせた「HORIの福袋2027」の予約受付を，直販サイト「ホリストア」で開始した。ラインナップは全3種類で，それぞれ150セット限定となる。",
-   "i18n": {
-    "zh": {
-     "title": "我们现在正在接受 3 种 Hori 福袋的预订，其中包括 Switch 2 的游戏手柄和 PC 的无杆控制器。每份限量150套",
-     "summary": "2026年12月25日，Hori开始在其直销网站“Hori Store”上接受该公司制造的各种游戏周边设备“HORI Lucky Bag 2027”的预订。产品阵容共有三种类型，每种限量150套。"
-    },
-    "en": {
-     "title": "We are now accepting reservations for 3 types of Hori lucky bags containing game pads for Switch 2 and leverless controllers for PC. Limited to 150 sets each",
-     "summary": "On December 25, 2026, Hori began accepting reservations for the ``HORI Lucky Bag 2027,'' an assortment of game peripherals manufactured by the company, on its direct sales site ``Hori Store.'' There are three types in the lineup, each limited to 150 sets."
     }
    }
   },
@@ -1222,251 +1013,136 @@
    }
   },
   {
-   "id": "0e6d04562956",
-   "title": "アニメ『転生したら剣でした』第三期制作決定",
-   "url": "https://ln-news.com/articles/127575",
-   "source": "ラノベニュースオンライン",
-   "category": "novel",
+   "id": "dd541436f44e",
+   "title": "「ドラえもん」まるで四次元ポケット!? のび太やドラミちゃんのパケ風ボックスからひみつ道具型のチョコが♪ 「CHOCOBOX（チョコボックス）」シリーズ",
+   "url": "https://animeanime.jp/article/2026/12/27/106000.html",
+   "source": "アニメ！アニメ！",
+   "category": "anime",
    "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-25T13:30:00+08:00",
-   "summary": "",
+   "weight": 7,
+   "published": "2026-12-27T09:00:03+08:00",
+   "summary": "『ドラえもん』キャラクターがあしらわれた、おもちゃばこからフィギュアが出てくる食玩「ドラえもん チョコボックス ボックスフィギュアコレクション」が登場。2027年3月より、全国量販店の菓子売場などで発売されることがわかった。",
    "i18n": {
     "zh": {
-     "title": "动画《我转生为剑》第三季已确定"
+     "title": "《哆啦A梦》就像一个四维口袋！？大雄和哆啦美的包装盒里装着秘密工具形状的巧克力♪“CHOCOBOX”系列",
+     "summary": "隆重推出“哆啦A梦巧克力盒盒人物系列”，这是一款从玩具袋中取出的以“哆啦A梦”角色为特色的糖果玩具。据透露，将于2027年3月起在全国大型零售商的糖果部发售。"
     },
     "en": {
-     "title": "The third season of the anime “I Got Reincarnated as a Sword” has been decided"
+     "title": "\"Doraemon\" is like a four-dimensional pocket!? Nobita and Dorami-chan's package-style box contains secret tool-shaped chocolates ♪ \"CHOCOBOX\" series",
+     "summary": "Introducing the ``Doraemon Chocolate Box Box Figure Collection,'' a candy toy featuring ``Doraemon'' characters that comes out of a toy bag. It has been revealed that it will be on sale in confectionery departments of mass retailers nationwide from March 2027."
     }
    }
   },
   {
-   "id": "01fa34448f9f",
-   "title": "モンスター文庫＆Mノベルス2026年11月刊行のラインナップをご紹介。『オタクに優しいギャル達と、スキル【クラフト】で快適な異世界生活始めます。』『悪役王女の剃毛係2』など6冊",
-   "url": "https://ln-news.com/articles/127571",
-   "source": "ラノベニュースオンライン",
-   "category": "novel",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-25T12:00:00+08:00",
-   "summary": "",
+   "id": "40758d940342",
+   "title": "【《UNBEATABLE》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
+   "url": "https://www.gcores.com/articles/223780",
+   "source": "机核 GCORES",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-27T08:45:00+08:00",
+   "summary": "为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址：【12月27日】 <《UNBEATABLE》>【12月26日】 <《死亡循环》>【12月25日】 <《星之海：日落版》>【12月24日】 <《Fortune Seller》>【12月23日】 <《抓抓地牢》免费领>【12月22日】 <《我在地府打麻将》免费领>【12月21日】 <《守墓人》免费领>【12月20日】 <《千年抵抗》>【12月19日】 <《速",
    "i18n": {
-    "zh": {
-     "title": "介绍将于 2026 年 11 月出版的 Monster Bunko & M 小说阵容。“与御宅族友好的女孩和技能 [手艺] 在另一个世界开始舒适的生活。 ”以及《恶毒公主的剃须店员2》等6本书"
+    "ja": {
+     "title": "[「UNBEATABLE」] 15 日間の景品: Epic がクリスマス終了の「Plus One」カーニバルを開始",
+     "summary": "2026 年の終わりと 2027 年の到来を記念して、Epic Games ストアは最新の特典である Plus One イベントをプレイヤーに提供しました。 12月11日から毎日、公式から「謎のゲーム」がプレゼントされる。各ゲームの申請期限は 24 時間です。興味のあるプレイヤーはこの絶好の機会をお見逃しなく。毎日更新される引換アドレスは以下の通りです。 [12月27日] <『UNBEATABLE』> 【12月26日】 <『デスループ』> 【12月25日】 <『スターオーシャン サンセットエディション』> 【12月24日】 <『フォーチュンセラー』> 【12月23日】 <『グラブダンジョン』無料> 【12月22日】 <『冥界で麻雀します』無料> 【12月21日】 <『墓守』無料> [12月20日] <「千年の抵抗」> [12月19日] <「スピード」"
     },
     "en": {
-     "title": "Introducing the Monster Bunko & M Novels lineup to be published in November 2026. ``Start a comfortable life in another world with otaku-friendly gals and skills [craft]. ” and 6 books including “The Villainous Princess’ Shaving Clerk 2”"
+     "title": "[\"UNBEATABLE\"] 15 days of freebies: Epic kicks off the Christmas-end \"Plus One\" carnival",
+     "summary": "To celebrate the end of 2026 and the arrival of 2027, the Epic Games Store has brought players the latest benefit, the Plus One event. Starting from December 11, the official will give away a \"mysterious game\" every day. Each game has 24 hours to claim. Interested players must not miss this great opportunity. The following is the redemption address updated daily: [December 27] <\"UNBEATABLE\"> [December 26] <\"Death Loop\"> [December 25] <\"Star Ocean: Sunset Edition\"> [December 24] <\"Fortune Seller\"> [December 23] <\"Grab Dungeon\" for free> [December 22] <\"I Play Mahjong in the Underworld\" for free> [December 21] <\"Gravekeeper\" for free> [December 20] <\"Thousand Years of Resistance\"> [December 19] <\"Speed\""
+    }
+   },
+   "dup_of": "d70a1d50882e"
+  },
+  {
+   "id": "e4a2872959e4",
+   "title": "「クレヨンしんちゃん」歴代映画33本＆アニメ93話が一挙無料！ 年末年始は野原一家＆かすかべ防衛隊と過ごそう♪【ABEMA】",
+   "url": "https://animeanime.jp/article/2026/12/27/105999.html",
+   "source": "アニメ！アニメ！",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-12-27T08:00:03+08:00",
+   "summary": "『クレヨンしんちゃん』の公式無料チャンネルが、2026年12月27日から2027年1月8日までの期間限定でABEMAに開設されることが決定した。さらに、視聴者参加型の特別企画「みんなで選ぶ！もう一度見たい映画クレヨンしんちゃん作品10選」も実施される。",
+   "i18n": {
+    "zh": {
+     "title": "33部《蜡笔小新》电影和93集动画免费开放！与野原家和春日部防卫队一起度过年末年初♪【ABEMA】",
+     "summary": "决定于2026年12月27日至2027年1月8日期间在ABEMA限时开放《蜡笔小新》官方免费频道。此外，还有观众参与的特别企划《大家来选择吧！》 10部想再看一遍的蜡笔小新电影》即将举行。"
+    },
+    "en": {
+     "title": "33 “Crayon Shin-chan” movies and 93 anime episodes are available for free! Spend the year-end and New Year holidays with the Nohara family and the Kasukabe Defense Force ♪ [ABEMA]",
+     "summary": "It has been decided that the official free channel for ``Crayon Shin-chan'' will be opened on ABEMA for a limited time from December 27, 2026 to January 8, 2027. In addition, a special project with audience participation, ``Let's all choose! 10 Crayon Shin-chan movies we want to see again,'' will be held."
     }
    }
   },
   {
-   "id": "5fff2aab1c17",
-   "title": "アニメ『雑用付与術師が自分の最強に気付くまで』追加キャストに間宮康弘さん、高梨謙吾さん、日高里菜さん 放送直前特番が12月26日（土）配信",
-   "url": "https://ln-news.com/articles/127577",
-   "source": "ラノベニュースオンライン",
-   "category": "novel",
+   "id": "175a319c0910",
+   "title": "冬アニメ「スピリットサークル」初回は3時間SP！風太と鉱子の出会いに隠された衝撃の運命とは─ 先行カット公開",
+   "url": "https://animeanime.jp/article/2026/12/27/105998.html",
+   "source": "アニメ！アニメ！",
+   "category": "anime",
    "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-25T10:00:00+08:00",
-   "summary": "",
+   "weight": 7,
+   "published": "2026-12-27T07:30:03+08:00",
+   "summary": "冬アニメ『スピリットサークル』より、2026年12月27日（日）から年末3時間スペシャルとして一挙放送される初回（第1話～第7話）のあらすじと先行場面カットが公開された。",
    "i18n": {
     "zh": {
-     "title": "动画《直到赋予杂务的魔术师意识到自己是最强的》的演员阵容中将增加间宫康弘、高梨健吾和日高里奈。播出前的特别节目将于12月26日星期六公开。"
+     "title": "冬季动画《精灵圆》第一集是3小时特别篇！风太与峰子的相遇中，隐藏着怎样令人震惊的命运？初步剪辑已发布",
+     "summary": "将于2026年12月27日（星期日）起以3小时年终特辑一次性播出的冬季动画《精灵圆》第一集（第1集至第7集）的剧情简介和初步场景剪辑已公开。"
     },
     "en": {
-     "title": "Yasuhiro Mamiya, Kengo Takanashi, and Rina Hidaka will be added to the cast of the anime “Until the chore granting magician realizes he is the strongest.” A special program just before the broadcast will be released on Saturday, December 26th."
+     "title": "The first episode of the winter anime “Spirit Circle” is a 3-hour special! What is the shocking fate hidden in the encounter between Fuuta and Mineko? Preliminary cut released",
+     "summary": "The synopsis and preliminary scene cuts of the first episode (episodes 1 to 7) of the winter anime ``Spirit Circle'', which will be broadcast all at once as a 3-hour year-end special from Sunday, December 27, 2026, have been released."
     }
    }
   },
   {
-   "id": "191666ff1d5d",
-   "title": "『ひきこまり吸血姫の悶々』のオンラインくじが登場 「パジャマ」がテーマの描き下ろしイラストを使用したオリジナルグッズがラインナップ",
-   "url": "https://ln-news.com/articles/127424",
-   "source": "ラノベニュースオンライン",
-   "category": "novel",
+   "id": "d70a1d50882e",
+   "title": "スタイリッシュ荒ぶりリズムゲーム『UNBEATABLE』24時間限定で無料配布中、Epic Gamesストアにて。定価3200円の高評価ゲーム",
+   "url": "https://automaton-media.com/articles/newsjp/20261227-487324/",
+   "source": "AUTOMATON",
+   "category": "game",
    "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-25T08:30:00+08:00",
-   "summary": "",
+   "weight": 7,
+   "published": "2026-12-27T00:00:54+08:00",
+   "summary": "Epic Gamesストアにて12月27日、『UNBEATABLE』の無料配布が開始された。配布期間は12月28日午前1時まで。",
    "i18n": {
     "zh": {
-     "title": "“蛰小玛丽吸血鬼公主的痛苦”在线抽奖现已开放。以“睡衣”为主题，以新绘制的插图为特色的原创商品阵容。"
+     "title": "时尚粗犷节奏游戏《UNBEATABLE》仅在 Epic Games Store 24 小时免费提供。评价很高的游戏，标价3200日元",
+     "summary": "《UNBEATABLE》于 12 月 27 日在 Epic Games Store 开始免费发行。发放期限截止至12月28日凌晨1点。"
     },
     "en": {
-     "title": "An online lottery for “Hikikomari Vampire Princess’s Agony” is now available. A lineup of original goods featuring newly drawn illustrations with the theme of “pajamas.”"
+     "title": "Stylish rough rhythm game \"UNBEATABLE\" is available for free for 24 hours only at Epic Games Store. Highly rated game with a list price of 3200 yen",
+     "summary": "Free distribution of \"UNBEATABLE\" began on December 27th at the Epic Games Store. The distribution period is until 1:00 a.m. on December 28th."
     }
+   },
+   "story": {
+    "sources": 2,
+    "heat": 1.75,
+    "members": [
+     "40758d940342"
+    ]
    }
   },
   {
-   "id": "99121e1d308e",
-   "title": "アニメ『転生したらスライムだった件 第4期第3クール』ティザービジュアルが公開 第5クールまでの放送時期も発表",
-   "url": "https://ln-news.com/articles/127568",
-   "source": "ラノベニュースオンライン",
-   "category": "novel",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-25T07:00:00+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "动画《关于我转生变成史莱姆这档事第四季第3季》公开预告视觉图，并公布了第5季的播出时间表"
-    },
-    "en": {
-     "title": "Anime “That Time I Got Reincarnated as a Slime Season 4 3rd Season” teaser visual released and broadcast schedule up to the 5th season also announced"
-    }
-   }
-  },
-  {
-   "id": "13d19119c8b6",
-   "title": "『追放された元聖女ですが、宿屋の女将始めました！』のコミカライズ連載が開始",
-   "url": "https://ln-news.com/articles/127522",
-   "source": "ラノベニュースオンライン",
-   "category": "novel",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-25T05:00:00+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "「我是被放逐的前圣人，却开始当旅店老板！ ' 漫画连载开始"
-    },
-    "en": {
-     "title": "``I'm a former saint who was exiled, but I started working as an innkeeper! ' Comic serialization begins"
-    }
-   }
-  },
-  {
-   "id": "e3c0dafb7912",
-   "title": "アニメ『冰剣の魔術師が世界を統べるII』第12話「世界最強の魔術師である少年は世界を……」のあらすじ＆先行カット解禁",
-   "url": "https://ln-news.com/articles/127555",
-   "source": "ラノベニュースオンライン",
-   "category": "novel",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-24T18:00:00+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "动画《冰剑魔法师统治世界II》第12集剧情简介和预览剪辑公开“世界最强魔法师的少年统治世界……”"
-    },
-    "en": {
-     "title": "Synopsis and preview cuts released for the anime “The Ice Sword Magician Rules the World II” Episode 12 “The boy who is the world’s strongest magician rules the world...”"
-    }
-   }
-  },
-  {
-   "id": "cb2c2e231945",
-   "title": "『本日も愛され日和 ～不遇の幼女、今日から愛され公爵令嬢はじめます～』のコミカライズ連載が開始",
-   "url": "https://ln-news.com/articles/127545",
-   "source": "ラノベニュースオンライン",
-   "category": "novel",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-24T16:30:00+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "漫画《今天也是被爱的好日子～不幸的小女孩从今天开始被爱，公爵的女儿～》开始"
-    },
-    "en": {
-     "title": "Comic serialization of ``Today is also a good day to be loved ~ An unfortunate little girl begins to be loved today, the daughter of a duke~'' begins"
-    }
-   }
-  },
-  {
-   "id": "e623e8bb9d19",
-   "title": "【12月14日～12月20日】週間ライトノベル売上ランキング",
-   "url": "https://ln-news.com/articles/127556",
-   "source": "ラノベニュースオンライン",
-   "category": "novel",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-24T15:00:00+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "【12月14日-12月20日】每周轻小说销量排名"
-    },
-    "en": {
-     "title": "[December 14th to December 20th] Weekly light novel sales ranking"
-    }
-   }
-  },
-  {
-   "id": "5591d3def29c",
-   "title": "アニメ『転生したらスライムだった件 クレイマンREVENGE』キービジュアル第1弾＆PV第1弾が公開",
-   "url": "https://ln-news.com/articles/127566",
-   "source": "ラノベニュースオンライン",
-   "category": "novel",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-24T13:30:00+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "动画《关于我转生成为史莱姆克雷人的复仇》第1弹主视觉图及第1弹PV公开"
-    },
-    "en": {
-     "title": "Anime “That Time I Got Reincarnated as a Slime Clayman REVENGE” 1st key visual & 1st PV released"
-    }
-   }
-  },
-  {
-   "id": "72647ad5d5a7",
-   "title": "アニメ『魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる』放送直前特番が12月26日（土）配信決定",
-   "url": "https://ln-news.com/articles/127564",
-   "source": "ラノベニュースオンライン",
-   "category": "novel",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-24T12:00:00+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "动画《转世的精灵，踏上掌握魔法的旅程，利用多余的寿命成为活生生的传奇》的先行特别节目将于12月26日星期六播出。"
-    },
-    "en": {
-     "title": "The pre-broadcast special program for the anime ``A reincarnated elf who goes on a journey to master magic, and uses his extra lifespan to become a living legend'' will be released on Saturday, December 26th."
-    }
-   }
-  },
-  {
-   "id": "8ad7bb44e5f0",
-   "title": "『幼女戦記』ターニャ、ヴィーシャ、メアリーをイメージした香水が登場",
-   "url": "https://ln-news.com/articles/127495",
-   "source": "ラノベニュースオンライン",
-   "category": "novel",
-   "lang": "ja",
-   "weight": 8,
-   "published": "2026-12-24T10:00:00+08:00",
-   "summary": "",
-   "i18n": {
-    "zh": {
-     "title": "Tanya Senki 以 Tanya、Visha 和 Mary 为灵感的香水现已上市"
-    },
-    "en": {
-     "title": "Perfume inspired by Tanya, Visha, and Mary from Tanya Senki is now available"
-    }
-   }
-  },
-  {
-   "id": "21113e411af3",
-   "title": "稳中向好，核周报 12.26",
+   "id": "c97cec1025e1",
+   "title": "最后一期，核周报 12.26",
    "url": "https://www.gcores.com/radios/223718",
    "source": "机核 GCORES",
    "category": "game",
    "lang": "zh",
    "weight": 7,
    "published": "2026-12-26T23:00:00+08:00",
-   "summary": "本期时间轴制作：西楼本周要闻：《2026 年中国游戏产业报告》发布；《命运：群星》将于27年2月22日停服；Team Cherry 官宣《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」；Xbox 与 Skydance 扩大合作，《光环》电影与《魔兽争霸》剧集宣布；《塞尔达传说》真人电影首支预告公开；白金工作室宣布Project G.G.开发暂停等。",
+   "summary": "本期时间轴制作：西楼本周要闻：《2026年中国游戏产业报告》发布；《命运：群星》将于27年2月22日停服；Team Cherry 官宣《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」；Xbox 与 Skydance 扩大合作，《光环》电影与《魔兽争霸》剧集宣布；《塞尔达传说》真人电影首支预告公开；白金工作室宣布Project G.G.开发暂停等。",
    "i18n": {
     "ja": {
-     "title": "安定しているが改善中、原子力週間報告書 12.26",
-     "summary": "この号のタイムライン制作: Xilou からの今週のニュース: 「2026 中国ゲーム産業レポート」がリリースされました。 「Destiny: Stellaris」は2月22日、27日にサービスを終了します。 Team Cherryが『Hollow Knight: Silk Song』の無料DLC第2弾「Steelslayer」を正式発表; Xbox と Skydance は協力を拡大し、映画「Halo」と「Warcraft」シリーズが発表されました。 『ゼルダの伝説』実写映画第1弾予告編が公開;プラチナスタジオがプロジェクトG.G.を発表開発中止等"
+     "title": "最終号、原子力週間報告書 12.26",
+     "summary": "この号のタイムライン制作: 今週の西楼ニュース: 「2026 年中国ゲーム産業レポート」がリリースされました。 「Destiny: Stellaris」は2月22日、27日にサービスを終了します。 Team Cherry、『Hollow Knight: Silk Song』無料DLC第2弾「Steelslayer」を正式発表; Xbox と Skydance が協力を拡大、映画「Halo」と「Warcraft」シリーズが発表。 『ゼルダの伝説』実写映画初の予告編が公開;プラチナムスタジオがプロジェクトG.G.を発表開発中止等"
     },
     "en": {
-     "title": "Stable but improving, Nuclear Weekly Report 12.26",
-     "summary": "Timeline production of this issue: News of the week from Xilou: \"2026 China Game Industry Report\" was released; \"Destiny: Stellaris\" will cease service on February 22, 27; Team Cherry officially announced the second free DLC \"Steelslayer\" of \"Hollow Knight: Silk Song\"; Xbox and Skydance expanded cooperation, \"Halo\" movies and \"Warcraft\" series were announced; \"The Legend of Zelda\" live-action movie first trailer was released; Platinum Studios announced Project G.G. Development is suspended, etc."
+     "title": "The last issue, Nuclear Weekly Report 12.26",
+     "summary": "Timeline production of this issue: Xilou News this week: \"2026 China Game Industry Report\" is released; \"Destiny: Stellaris\" will cease service on February 22, 27; Team Cherry officially announces the second free DLC \"Steelslayer\" of \"Hollow Knight: Silk Song\"; Xbox and Skydance expand their cooperation, \"Halo\" movies and \"Warcraft\" series are announced; \"The Legend of Zelda\" live-action movie first trailer is released; Platinum Studios announces Project G.G. Development is suspended, etc."
     }
    }
   },
@@ -1535,6 +1211,28 @@
    "dup_of": "42d21823a24b"
   },
   {
+   "id": "8edfea89d5ae",
+   "title": "『Escape from Tarkov』シーズン2まもなく開幕、舞台は青ヘル「国連軍」が支配する“if世界”。新マップに新ボス、「歩きながら弾込め」など新要素も",
+   "url": "https://automaton-media.com/articles/newsjp/20261226-487309/",
+   "source": "AUTOMATON",
+   "category": "game",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-12-26T18:53:42+08:00",
+   "summary": "Battlestate Gamesは12月26日、『Escape from Tarkov』のシーズン2「UNTAR Control」を開始した。",
+   "i18n": {
+    "zh": {
+     "title": "《逃离塔科夫》第二季即将开播，背景是蓝色地狱“联合国军”统治的“如果世界”。新地图、新boss、“边走边装子弹”等新元素",
+     "summary": "Battlestate Games 于 12 月 26 日推出了《逃离塔科夫》第二季《UNTAR Control》。"
+    },
+    "en": {
+     "title": "Season 2 of “Escape from Tarkov” will begin soon, and the setting is an “if world” ruled by the Blue Hell “United Nations Forces.” New map, new boss, new elements such as \"load bullets while walking\"",
+     "summary": "Battlestate Games launched Season 2 of Escape from Tarkov, UNTAR Control, on December 26th."
+    }
+   },
+   "dup_of": "42d21823a24b"
+  },
+  {
    "id": "6a636662dab5",
    "title": "見えそうで見えないスカートが絶妙！「鳴潮」リンネーがバイクと一緒に1/7スケールフィギュア化",
    "url": "https://animeanime.jp/article/2026/12/26/105995.html",
@@ -1552,6 +1250,27 @@
     "en": {
      "title": "The skirt that seems to be visible but invisible is exquisite! \"Narushio\" Rinnay is made into a 1/7 scale figure with a motorcycle",
      "summary": "From \"Narushio\" comes a 1/7 scale finished figure of \"Rinnay\". There are two types, a deluxe version and a regular version, and reservations are being accepted on the hobby mail order site \"AmiAmi\"."
+    }
+   }
+  },
+  {
+   "id": "f88dbe961240",
+   "title": "​おまけだけど、やっぱり嬉しい、喜び方もいろいろ。AUTOMATONライター陣が選ぶ「2026年で一番嬉しかった実績（トロフィー）」 大賞",
+   "url": "https://automaton-media.com/articles/columnjp/automaton-awards-2026-trophy-20261226-487255/",
+   "source": "AUTOMATON",
+   "category": "game",
+   "lang": "ja",
+   "weight": 7,
+   "published": "2026-12-26T17:34:30+08:00",
+   "summary": "本稿では、年末企画第1弾としてAUTOMATONライター陣が「今年一番嬉しかった実績」をピックアップ。",
+   "i18n": {
+    "zh": {
+     "title": "这是额外的奖励，但我仍然很快乐，而且快乐的方式有很多。 AUTOMATON作家评选的“2026年最幸福的成就（奖杯）”",
+     "summary": "在这篇文章中，作为我们年终项目的第一部分，AUTOMATON 作者选择了“今年让我们最快乐的成就”。"
+    },
+    "en": {
+     "title": "It's a bonus, but I'm still happy, and there are many ways to be happy. ``The happiest achievement (trophy) in 2026'' selected by AUTOMATON writers Grand Prize",
+     "summary": "In this article, as the first part of our year-end project, the AUTOMATON writers have selected ``the achievements that made us the happiest this year.''"
     }
    }
   },
@@ -1766,6 +1485,27 @@
    }
   },
   {
+   "id": "ff4fe3f5d062",
+   "title": "触乐本周行业大事：2026年国内游戏市场收入3714.19亿元，OpenAI展示两周制作的游戏原型，《塞尔达传说》真人电影公布首支预告",
+   "url": "http://www.chuapp.com/article/291874.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-26T12:05:00+08:00",
+   "summary": "■ 2026年国内游戏市场收入3714.19亿元，小游戏收入同比增长34.51% 12月18日，中国音像与数字出版协会游戏出版工作委员会在2026年度中国游戏产业年会上发布《2026年中国游戏产业报告》。报告显示，2026年国内游戏市场实际销售收入3714.19亿元，同比增长5.88%；游戏用户规模6.87亿，同比增长0.55%。两项数据均创历史新高，但增速较上年有所回落。 从细分市场看，移动游戏仍是基本盘，实际销售收入2684.17亿元，同比增长4.41%，占国内市场约72.27%；客户端游戏收入856.92亿元，同比增长9.64%。报告认为，多款移动游戏新品同步推出PC版本，双端互通产品为",
+   "i18n": {
+    "ja": {
+     "title": "今週のチュレの主な業界イベント：2026年の国内ゲーム市場収益は3,714億1,900万元、OpenAIが2週間で制作したゲームプロトタイプを披露、実写映画「ゼルダの伝説」初予告編公開",
+     "summary": "■ 2026 年の国内ゲーム市場収益は 3,714 億 1,900 万元、ミニゲーム収益は前年比 34.51% 増加します。 12月18日、中国視聴覚デジタル出版協会ゲーム出版作業委員会は2026年中国ゲーム産業年次会議において「2026年中国ゲーム産業報告書」を発表した。報告書によると、2026年の国内ゲーム市場の実際の売上収益は3,714億1,900万元で、前年比5.88%増加した。ゲームユーザー数は 6 億 8,700 万人で、前年比 0.55% 増加しました。いずれのデータも過去最高を記録したが、伸び率は前年より低下した。市場セグメントの観点から見ると、モバイルゲームは依然として基本的な市場であり、実際の売上収益は2,684億1,700万元で前年比4.41%増加し、国内市場の約72.27%を占めています。クライアントゲームの収益は856億9,200万元で、前年比9.64％増加した。レポートでは、多数の新しいモバイル ゲーム製品が PC バージョンで同時に発売され、デュアルエンドの相互運用性製品がリリースされると考えています。"
+    },
+    "en": {
+     "title": "Major industry events of Chule this week: Domestic game market revenue in 2026 is 371.419 billion yuan, OpenAI shows off a game prototype produced in two weeks, and the \"Legend of Zelda\" live-action movie releases its first trailer",
+     "summary": "■ In 2026, the domestic game market revenue will be 371.419 billion yuan, and mini-game revenue will increase by 34.51% year-on-year. On December 18, the Game Publishing Working Committee of the China Audiovisual and Digital Publishing Association released the \"2026 China Game Industry Report\" at the 2026 China Game Industry Annual Conference. The report shows that the actual sales revenue of the domestic game market in 2026 is 371.419 billion yuan, a year-on-year increase of 5.88%; the number of game users is 687 million, a year-on-year increase of 0.55%. Both data hit record highs, but the growth rate dropped from the previous year. From the perspective of market segments, mobile games are still the basic market, with actual sales revenue of 268.417 billion yuan, a year-on-year increase of 4.41%, accounting for approximately 72.27% of the domestic market; client game revenue is 85.692 billion yuan, a year-on-year increase of 9.64%. The report believes that a number of new mobile game products will be launched simultaneously on PC versions, and dual-end interoperability products will be"
+    }
+   }
+  },
+  {
    "id": "848909825ca0",
    "title": "「ピングー」フレンチカジュアルなアパレルで大人かわいい♪ プルオーバー、トートバッグほかアパレル＆雑貨全5アイテム登場",
    "url": "https://animeanime.jp/article/2026/12/26/105987.html",
@@ -1829,27 +1569,6 @@
    }
   },
   {
-   "id": "cc6a71faccba",
-   "title": "息遣いひとつで世界が変わる…2026年に観てよかった声優の熱演シーン【ライター3選①】「グロウアップショウ」「鎧真伝サムライトルーパー」「リゼロ」",
-   "url": "https://animeanime.jp/article/2026/12/26/105985.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-26T11:15:03+08:00",
-   "summary": "2026年のアニメから、声優のお芝居が光った名場面を3つ紹介。『グロウアップショウ』鶴巻瑞佳、『鎧真伝サムライトルーパー』新垣美麗、『リゼロ』ナツキ・スバルの胸を打つシーンを振り返ります。",
-   "i18n": {
-    "zh": {
-     "title": "世界只需要一口气就可以改变……2026年你会很高兴看到的声优场景【作者选3选①】《成长秀》《新电武士》《Re：零》",
-     "summary": "介绍 2026 年动画中声优表演大放异彩的三个著名场景。让我们回顾一下《成长秀》中的鹤卷水香、《武士队》中的新垣美玲、《Re：从零开始》中的菜月昴的惊心动魄的场景。"
-    },
-    "en": {
-     "title": "The world can change with just one breath...Voice actor scenes that you'll be glad to see in 2026 [Writer's 3 selections ①] \"Grow-up Show,\" \"Shinden Samurai Trooper,\" and \"Re:Zero\"",
-     "summary": "Introducing three famous scenes from the 2026 anime where the voice actors' performances shined. Let's take a look back at the heart-pounding scenes of Mizuka Tsurumaki from \"Grow Up Show,\" Mirei Aragaki from \"Samurai Trooper,\" and Subaru Natsuki from \"Re:Zero.\""
-    }
-   }
-  },
-  {
    "id": "3d64a22fa8bf",
    "title": "開発終了のステルスアクション『Thick As Thieves』、ソースコードをGitHubで公開。“オープンソース化”で作品の未来をコミュニティに託す",
    "url": "https://automaton-media.com/articles/newsjp/20261226-487271/",
@@ -1871,174 +1590,6 @@
    }
   },
   {
-   "id": "cb0e49331fb7",
-   "title": "「ちいかわ」パンの焼き色まで再現！ “ちいかわベーカリー”のミニチュアチャームが登場♪ 郎パン・モモンガなど全10種",
-   "url": "https://animeanime.jp/article/2026/12/26/105984.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-26T11:00:03+08:00",
-   "summary": "『ちいかわ』の世界観を楽しめる「ちいかわベーカリー」のメニューをモチーフにした食玩「ちいかわベーカリー カフェチュアチャーム ビスケットつき」が登場。2027年2月より、全国量販店の菓子売場などにて発売される。",
-   "i18n": {
-    "zh": {
-     "title": "连“Chiikawa”面包的烤色都再现了！ “Chiikawa Bakery”迷你吊饰登场♪Ropan、Momonga等10种",
-     "summary": "介绍以可以欣赏“Chiikawa”世界观的“Chiikawa Bakery”菜单为基础的糖果玩具“Chiikawa Bakery Cafeture Charm with Biscuit”。 2027年2月起，将在全国大型零售商的糖果部销售。"
-    },
-    "en": {
-     "title": "Even the baked color of “Chiikawa” bread is reproduced! “Chiikawa Bakery” miniature charms are now available ♪ 10 types including Ropan and Momonga",
-     "summary": "Introducing the candy toy ``Chiikawa Bakery Cafeture Charm with Biscuit'', which is based on the menu of ``Chiikawa Bakery'' where you can enjoy the world view of ``Chiikawa''. From February 2027, it will be sold in confectionery departments of mass retailers nationwide."
-    }
-   }
-  },
-  {
-   "id": "178642c2a017",
-   "title": "「銀魂」銀さんたちの鋭い眼光にキュン♡「ギンッ！」な目元デザインの新グッズが登場",
-   "url": "https://animeanime.jp/article/2026/12/26/105983.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-26T10:30:03+08:00",
-   "summary": "TVアニメ『銀魂』より、銀時や桂、高杉らの「ギンッ！」とした目元をデザインしたグッズが登場。2026年12月26日（土）より、全国アニメイトやアニメイト通販にて販売される。",
-   "i18n": {
-    "zh": {
-     "title": "“银魂”银桑锐利的眼神会让你兴奋♡“银！”的新商品眼睛设计现已推出",
-     "summary": "电视动画《银魂》中，以银时、桂、高杉等人的视角设计的周边商品现已上市。从 2026 年 12 月 26 日星期六起，它将在全国 Animate 和 Animate 邮购商店出售。"
-    },
-    "en": {
-     "title": "\"Gintama\" Gin-san's sharp eyes will make you excited ♡ New goods with \"Gin!\" eye design now available",
-     "summary": "From the TV anime ``Gintama'', goods designed with the eyes of Gintoki, Katsura, Takasugi, etc. are now available. From Saturday, December 26, 2026, it will be sold at Animate and Animate mail order stores nationwide."
-    }
-   }
-  },
-  {
-   "id": "6e9951a77195",
-   "title": "「サンリオ」マイスウィートピアノが“鏡餅”に!?「未年」の主役が新コスで登場♪「サンリオピューロランド」年末年始イベントが開催【12月26日～】",
-   "url": "https://animeanime.jp/article/2026/12/26/105982.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-26T10:00:03+08:00",
-   "summary": "東京都多摩市にあるサンリオの屋内型テーマパーク「サンリオピューロランド」では、2026年12月26日から2027年1月12日までの期間限定で年末年始イベント「NEW YEAR PUROLAND 2027」が開催される。晴れ着姿のキャラクターたちと年末年始をお祝いできるもので、事前予約不要の「開運！ハイタッチグリーティング」で開運パワーを届ける。また、「未（ひつじ）」年の主役・マイスウィートピアノは“鏡餅”のような姿の新コスチュームで登場する。",
-   "i18n": {
-    "zh": {
-     "title": "“三丽鸥”我的甜蜜钢琴变成了“镜饼”！？主角“米天”以新服装登场♪“三丽鸥彩虹乐园”年末年初活动即将举办【12月26日～】",
-     "summary": "位于东京多摩市的三丽鸥室内主题公园“三丽鸥彩虹乐园”将于2026年12月26日至2027年1月12日期间限时举办年末新年活动“NEW YEAR PUROLAND 2027”。您可以与穿着最漂亮衣服的角色一起庆祝年末年初，并用“好运！”传递好运的力量。无需提前预订的“高五问候”。此外，今年的主角“羊”我的甜蜜钢琴将以“镜饼”造型的新服装登场。"
-    },
-    "en": {
-     "title": "“Sanrio” My Sweet Piano has become “Kagami-mochi”!? The main character of “Miten” appears in a new costume ♪ “Sanrio Puroland” year-end and New Year event will be held [from December 26th]",
-     "summary": "Sanrio's indoor theme park \"Sanrio Puroland\" in Tama City, Tokyo will hold a year-end and New Year event \"NEW YEAR PUROLAND 2027\" for a limited time from December 26, 2026 to January 12, 2027. You can celebrate the year-end and New Year holidays with characters dressed in their best clothes, and deliver the power of good luck with the ``Good Luck! High Five Greetings'' that do not require advance reservations. In addition, My Sweet Piano, the main character of the year ``Sheep'', will appear in a new costume that looks like a ``kagami mochi''."
-    }
-   }
-  },
-  {
-   "id": "4fb8876a07c2",
-   "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
-   "url": "https://animeanime.jp/article/2026/12/26/105981.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-26T09:30:03+08:00",
-   "summary": "ABEMAにて、人気アニメ350作品以上を無料で届ける特別企画「年末年始 アニメ無料大放出祭」が開催。『薬屋のひとりごと』『呪術廻戦』などの話題作から懐かしの名作まで無料一挙放送するほか、大晦日からは『金田一少年の事件簿』全148話の年越し無料一挙放送も実施する。",
-   "i18n": {
-    "zh": {
-     "title": "元旦假期免费观看超过350部动漫作品！ 《药剂师的堀后》、《柔术快线》、《Re：从零开始》……《金田一》全集跨年播出☆【ABEMA】",
-     "summary": "ABEMA正在举办一个名为“新年免费动漫发布节”的特别项目，将免费提供超过350部流行动漫作品。除了免费播放《药剂师一五》、《柔术海战》等热门作品以及怀旧名作之外，《金田一事件档案》的全148集也将从除夕开始一次性免费播放。"
-    },
-    "en": {
-     "title": "Watch over 350 anime works for free during the New Year holidays! “Horigoto of the Apothecary”, “Jujutsu Kaisen”, “Re:Zero”…All episodes of “Kindaichi” available for New Year’s Eve ☆ [ABEMA]",
-     "summary": "ABEMA is holding a special project called ``New Year's Free Anime Release Festival'' that will deliver over 350 popular anime works for free. In addition to broadcasting everything from popular works such as ``Hitorigoto of the Apothecary'' and ``Jujutsu Kaisen'' to nostalgic masterpieces for free, all 148 episodes of ``The Kindaichi Case Files'' will be broadcast for free all at once from New Year's Eve."
-    }
-   }
-  },
-  {
-   "id": "9398ad23e202",
-   "title": "「トイ・ストーリー」の仲間と旅に出よう♪「THREEPPY」に全21種のアイテム登場！ ファスナーを開くとおもちゃが現れる圧縮バッグなど",
-   "url": "https://animeanime.jp/article/2026/12/26/105980.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-26T09:00:03+08:00",
-   "summary": "ディズニー＆ピクサー映画『トイ・ストーリー』より、キャラクターたちをスケッチ風の線画で描いたトラベルグッズが登場。2026年12月下旬より、全21種が全国のTHREEPPY店舗にて順次発売中だ。",
-   "i18n": {
-    "zh": {
-     "title": "与《玩具总动员》的朋友们一起踏上旅程吧♪全21种商品现已在“THREEPPY”中登场！打开拉链时会露出玩具的压缩袋",
-     "summary": "迪士尼和皮克斯电影《玩具总动员》中，以素描风格的人物线条画为特色的旅行用品现已上市。所有 21 款将于 2026 年 12 月下旬起在全国 THREEPPY 商店发售。"
-    },
-    "en": {
-     "title": "Let's go on a journey with friends from \"Toy Story\" ♪ All 21 types of items are now available in \"THREEPPY\"! Compression bags that reveal toys when you open the zipper",
-     "summary": "From the Disney & Pixar movie \"Toy Story\", travel goods featuring sketch-style line drawings of characters are now available. All 21 types will be on sale at THREEPPY stores nationwide from late December 2026."
-    }
-   }
-  },
-  {
-   "id": "b95668b37a8a",
-   "title": "パレオ部分は着脱可能、太ももをストレートに楽しめる！『ユミアのアトリエ』より「ユミア」が水着姿で1/7フィギュア化",
-   "url": "https://animeanime.jp/article/2026/12/26/105979.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-26T08:45:02+08:00",
-   "summary": "「ユミア・リースフェルト」を水着姿で1/7スケールフィギュア化！パレオを外して、すばらしい脚線美をよりストレートに楽しめます。",
-   "i18n": {
-    "zh": {
-     "title": "帕雷奥部分可拆卸，因此您可以享受笔直的大腿！ 「Atelier Yumia」的「Yumia」泳装化为 1/7 人偶",
-     "summary": "「尤米娅·里斯菲尔德」泳装 1/7 比例模型！您可以取下帕雷奥，享受更直的美丽双腿。"
-    },
-    "en": {
-     "title": "The pareo part is removable, so you can enjoy straight thighs! \"Yumia\" from \"Atelier Yumia\" is made into a 1/7 figure in a swimsuit",
-     "summary": "A 1/7 scale figure of \"Yumia Riesfeld\" in a swimsuit! You can remove the pareo and enjoy your beautiful legs straighter."
-    }
-   }
-  },
-  {
-   "id": "0c0ec33cf4cb",
-   "title": "【《死亡循环》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
-   "url": "https://www.gcores.com/articles/223780",
-   "source": "机核 GCORES",
-   "category": "game",
-   "lang": "zh",
-   "weight": 7,
-   "published": "2026-12-26T08:45:00+08:00",
-   "summary": "为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址：【12月26日】 <《死亡循环》>【12月25日】 <《星之海：日落版》>【12月24日】 <《Fortune Seller》>【12月23日】 <《抓抓地牢》免费领>【12月22日】 <《我在地府打麻将》免费领>【12月21日】 <《守墓人》免费领>【12月20日】 <《千年抵抗》>【12月19日】 <《速速上菜！》>【12月18日】 <《沙石镇时光》",
-   "i18n": {
-    "ja": {
-     "title": "[「デス ループ」] 15 日間の無料特典: Epic がクリスマス終了の「プラス ワン」カーニバルを開始",
-     "summary": "2026 年の終わりと 2027 年の到来を記念して、Epic Games ストアは最新の特典である Plus One イベントをプレイヤーに提供しました。 12月11日から毎日、公式から「謎のゲーム」がプレゼントされる。各ゲームの申請期限は 24 時間です。興味のあるプレイヤーはこの絶好の機会をお見逃しなく。毎日更新される引き換えアドレスは以下のとおりです。 [12月26日] <『デスループ』> [12月25日] <『スターオーシャン サンセットエディション』> [12月24日] <『フォーチュン・セラー』> [12月23日] <『グラブ・ザ・ダンジョン』無料化> 【12月22日】 <『冥界で麻雀をする』無料化> 【12月21日】 <『墓守』無料化> 【12月20日】 <「千年の抵抗」> 【12月19日】 <「すぐにサービスを！」>【12月18日】 <「サンドストーンタウンの時間」"
-    },
-    "en": {
-     "title": "[\"Death Loop\"] 15 days of freebies: Epic kicks off the Christmas-end \"Plus One\" carnival",
-     "summary": "To celebrate the end of 2026 and the arrival of 2027, the Epic Games Store has brought players the latest benefit, the Plus One event. Starting from December 11, the official will give away a \"mysterious game\" every day. Each game has 24 hours to claim. Interested players must not miss this great opportunity. The following is the redemption address updated daily: [December 26] <\"Death Loop\"> [December 25] <\"Star Ocean: Sunset Edition\"> [December 24] <\"Fortune Seller\"> [December 23] <\"Grab the Dungeon\" for free> [December 22] <\"I Play Mahjong in the Underworld\" for free> [December 21] <\"Gravekeeper\" is available for free> [December 20] <\"Thousand Years of Resistance\"> [December 19] <\"Serve quickly! 》>【December 18】<\"Time in Sandstone Town\""
-    }
-   }
-  },
-  {
-   "id": "afaaa527a4d2",
-   "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
-   "url": "https://animeanime.jp/article/2026/12/26/105978.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-26T08:00:03+08:00",
-   "summary": "2027年に放送20周年を迎える『仮面ライダー電王』の展覧会「仮面ライダー電王20周年記念『MEGA電王展』」の開催が決定した。2027年4月23日から5月16日まで、池袋・サンシャインシティ 展示ホールDにて行われる。",
-   "i18n": {
-    "zh": {
-     "title": "《假面骑士电王》20周年纪念“MEGA电王展”将于2027年4月举办！高岩精司和关俊彦将桃太郎带入生活的超级特别消息！",
-     "summary": "决定于2027年举办庆祝20周年的假面骑士电王20周年纪念「MEGA电王展」。将于2027年4月23日～5月16日在池袋阳光城展览馆D举办。"
-    },
-    "en": {
-     "title": "“Kamen Rider Den-O” 20th Anniversary “MEGA Den-O Exhibition” will be held in April 2027! Super special news where Seiji Takaiwa & Toshihiko Seki bring Momotaros to life!",
-     "summary": "It has been decided that the Kamen Rider Den-O 20th Anniversary ``MEGA Den-O Exhibition'' will be held, an exhibition for ``Kamen Rider Den-O'' which will celebrate its 20th anniversary in 2027. It will be held at Ikebukuro Sunshine City Exhibition Hall D from April 23rd to May 16th, 2027."
-    }
-   }
-  },
-  {
    "id": "f3ed45763dc5",
    "title": "タイムループ殺し屋FPS『DEATHLOOP』24時間限定で無料配布中、Epic Gamesストアにて。定価8778円の大作がタダ",
    "url": "https://automaton-media.com/articles/newsjp/20261225-487244/",
@@ -2056,27 +1607,6 @@
     "en": {
      "title": "Time loop killer FPS \"DEATHLOOP\" is being distributed free of charge for 24 hours only at the Epic Games Store. A masterpiece with a list price of 8,778 yen is free.",
      "summary": "Free distribution of ``DEATHLOOP'' began on December 26th at the Epic Games Store. The distribution period is until 1:00 a.m. on December 27th."
-    }
-   }
-  },
-  {
-   "id": "035fdf46344f",
-   "title": "「ホタルの嫁入り」第2期は2027年放送！ふたりを引き裂く本当の黒幕とは？「叶えてはいけない恋だった…」",
-   "url": "https://animeanime.jp/article/2026/12/26/105977.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-26T00:00:03+08:00",
-   "summary": "TVアニメ『ホタルの嫁入り』第2期の放送が2027年に決定。あわせて、新章開幕を予感させるティザービジュアルと新映像が公開された。",
-   "i18n": {
-    "zh": {
-     "title": "《萤之夜》第二季将于2027年播出！拆散两人的真正主谋到底是谁？ “这是一种不应该实现的爱情……”",
-     "summary": "TV动画《萤的夜入》第二季将于2027年播出。同时公开了预告片和新视频，预示着新篇章的开启。"
-    },
-    "en": {
-     "title": "The second season of “Hotaru no Yomeiri” will be broadcast in 2027! What is the real mastermind who separates the two? \"It was a love that should never have come true...\"",
-     "summary": "The second season of the TV anime “Hotaru no Yomeiri” will be broadcast in 2027. At the same time, a teaser visual and new video have been released that foreshadow the opening of a new chapter."
     }
    }
   },
@@ -2207,90 +1737,6 @@
    }
   },
   {
-   "id": "d835cce61c85",
-   "title": "「チー付与」暗殺の母、まさかのギャル化！ミニスカ＆ルーズソックス姿がインパクト抜群な新作くじ",
-   "url": "https://animeanime.jp/article/2026/12/25/105976.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T19:00:03+08:00",
-   "summary": "レインやリリィ、暗殺の母たちが制服姿に！描き下ろしイラストを使用したグッズや、どんぐりのダイカットクッションがラインナップされています。",
-   "i18n": {
-    "zh": {
-     "title": "“Chi Grant”刺杀案的母亲意外变身辣妹！带有令人印象深刻的迷你裙和宽松袜子的新彩票",
-     "summary": "Rain、莉莉、暗杀之母都穿上了制服！该系列包括使用新绘制的插图的商品和橡子模切垫子。"
-    },
-    "en": {
-     "title": "The mother of “Chi Grant” assassination has become an unexpected gal! A new lottery with an impressive miniskirt and loose socks",
-     "summary": "Rain, Lily, and the Mother of Assassinations are in uniform! The lineup includes goods using newly drawn illustrations and acorn die-cut cushions."
-    }
-   }
-  },
-  {
-   "id": "ac0f14756204",
-   "title": "“見せてもらおうか、2027年の福袋とやらを”「ガンダム」10万円相当が5万円台に!? ファン必見のグッズ詰め合わせハッピーバッグが登場！",
-   "url": "https://animeanime.jp/article/2026/12/25/105975.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T18:45:04+08:00",
-   "summary": "『機動戦士ガンダム』の関連グッズが入った2027年の福袋が登場。2027年1月1日（金）より、STRICT-G各店舗にて順次発売される。",
-   "i18n": {
-    "zh": {
-     "title": "“让我告诉你2027年的福袋会是什么样子。”相当于10万日元的“高达”现在已经到了5万日元的范围了！？隆重推出粉丝们必看的商品齐全的快乐包！",
-     "summary": "包含“机动战士高达”相关周边商品的2027年福袋现已上市。将于 2027 年 1 月 1 日星期五起在各 STRICT-G 商店依次发售。"
-    },
-    "en": {
-     "title": "“Let me show you what lucky bags will be like in 2027.” “Gundam” equivalent to 100,000 yen is now in the 50,000 yen range!? Introducing a happy bag with an assortment of goods that is a must-see for fans!",
-     "summary": "A 2027 lucky bag containing goods related to \"Mobile Suit Gundam\" is now available. It will be released sequentially at each STRICT-G store from Friday, January 1, 2027."
-    }
-   }
-  },
-  {
-   "id": "e5fcffcb555a",
-   "title": "ユニクロ×サンリオのベビー向けパジャマが元日に登場！ハローキティ＆ミミィや、ポチャッコとシナモロールのペアデザインも",
-   "url": "https://animeanime.jp/article/2026/12/25/105974.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T18:45:02+08:00",
-   "summary": "新年から春まで着られる可愛らしいパジャマ全3種がラインナップします。",
-   "i18n": {
-    "zh": {
-     "title": "优衣库 x 三丽鸥婴儿睡衣元旦上市！还提供 Hello Kitty 和 Mimmy 以及 Pochacco 和 Cinnamoroll 的配对设计。",
-     "summary": "备有从新年到春天都可以穿的可爱睡衣，共3种。"
-    },
-    "en": {
-     "title": "Uniqlo x Sanrio baby pajamas will be available on New Year's Day! Pair designs of Hello Kitty & Mimmy and Pochacco and Cinnamoroll are also available.",
-     "summary": "We have a lineup of three types of cute pajamas that can be worn from New Year to spring."
-    }
-   }
-  },
-  {
-   "id": "26a46cf1f1c7",
-   "title": "「ハリー・ポッターと賢者の石」公開25周年記念一番くじまとめ！“タイムターナー”の懐中時計、“組分け帽子”ランダムライトなど豪華",
-   "url": "https://animeanime.jp/article/2026/12/25/105973.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T18:30:03+08:00",
-   "summary": "「一番くじ Harry Potter ～Welcome to Hogwarts～」が12月26日発売予定！",
-   "i18n": {
-    "zh": {
-     "title": "《哈利·波特与魔法石》25周年良品抽奖汇总！豪华“时间转换器”怀表、“分院帽”随机灯等",
-     "summary": "《一番签哈利·波特～欢迎来到霍格沃茨～》预定12月26日上映！"
-    },
-    "en": {
-     "title": "``Harry Potter and the Philosopher's Stone'' 25th Anniversary Ichiban Lottery Summary! Luxury “Time Turner” pocket watch, “Sorting Hat” random light, etc.",
-     "summary": "“Ichiban Kuji Harry Potter ~Welcome to Hogwarts~” will be released on December 26th!"
-    }
-   }
-  },
-  {
    "id": "fa9d08f7e2cd",
    "title": "任天堂成为AI图像识别技术公司PUX多数股东",
    "url": "https://www.gcores.com/articles/223984",
@@ -2308,69 +1754,6 @@
     "en": {
      "title": "Nintendo becomes majority shareholder of AI image recognition technology company PUX",
      "summary": "Nintendo recently announced that it plans to incorporate PUX, a software development company that specializes in AI image recognition technology, into its consolidated statements and sign a share transfer agreement with Morpho. If all conditions are met, Nintendo plans to acquire all 374 PUX shares held by Morpho for 210 million yen on April 1, 2027. After the transaction is completed, Nintendo's shareholding ratio will increase from 49.22% to 70%, with Panasonic Holdings holding the remaining 30%. Nintendo said it hopes to consolidate the group's software development foundation and further strengthen its technology research and development capabilities. PUX was established in 2012 through Panasonic's internal entrepreneurial plan and mainly develops AI image recognition technology that can detect and identify faces, human bodies and various objects. According to a press release issued by Panasonic in September 2013, Nintendo's 3DS and Wii U and other consoles had already adopted PUX at that time."
-    }
-   }
-  },
-  {
-   "id": "a1443934431f",
-   "title": "「ジョジョ3部」主人公「空条承太郎」の帽子ぬいぐるみが1月プライズ展開！ふかふかビックサイズで圧倒的な存在感",
-   "url": "https://animeanime.jp/article/2026/12/25/105972.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T18:15:03+08:00",
-   "summary": "「ジョジョの奇妙な冒険 スターダストクルセイダース -空条承太郎-でか帽子ぬいぐるみ」が2027年1月7日より順次展開予定！",
-   "i18n": {
-    "zh": {
-     "title": "《JoJo Part 3》主角“九条承太郎”帽子毛绒玩具将于一月作为奖品举行！ Fluffy and big size with overwhelming presence",
-     "summary": "《JoJo的奇妙冒险星尘斗士 - 九条承太郎 - 大帽子毛绒》将于2027年1月7日起依次发售！"
-    },
-    "en": {
-     "title": "“JoJo Part 3” main character “Jotaro Kujo” hat stuffed toy will be held as a prize in January! Fluffy and big size with overwhelming presence",
-     "summary": "\"JoJo's Bizarre Adventure Stardust Crusaders - Jotaro Kujo - Big Hat Plush\" will be released sequentially from January 7, 2027!"
-    }
-   }
-  },
-  {
-   "id": "896aa9728ec9",
-   "title": "スヌーピー＆ウッドストックの腕時計が登場！フライング・エース姿やハートを抱く姿も♪ 数量限定のコラボ3モデル",
-   "url": "https://animeanime.jp/article/2026/12/25/105971.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T18:00:03+08:00",
-   "summary": "『PEANUTS』より、スヌーピーやウッドストックをデザインしたコラボレーションウォッチが登場。遊び心あふれる姿を3モデルで表現し、2027年1月8日より発売される。2026年12月25日から予約受付を開始した。",
-   "i18n": {
-    "zh": {
-     "title": "史努比和伍德斯托克手表现已上市！还以王牌飞行员的姿态出现，并拿着一颗心♪ 3 种限量合作型号",
-     "summary": "“PEANUTS”推出史努比与伍德斯托克设计的合作腕表。外观俏皮的三款模型将于2027年1月8日起发售。2026年12月25日起开始接受预订。"
-    },
-    "en": {
-     "title": "Snoopy & Woodstock watches are now available! Also shown in Flying Ace form and holding a heart♪ 3 limited edition collaboration models",
-     "summary": "From \"PEANUTS\", a collaboration watch with Snoopy and Woodstock designs is now available. Three models express a playful appearance and will be released from January 8, 2027. We started accepting reservations from December 25, 2026."
-    }
-   }
-  },
-  {
-   "id": "2e62bd436624",
-   "title": "「名探偵コナン」劇場版30周年記念コンサートが大阪＆東京で開催！オーケストラと名シーン映像で30作品の軌跡をたどる",
-   "url": "https://animeanime.jp/article/2026/12/25/105970.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T17:55:02+08:00",
-   "summary": "『名探偵コナン』より、劇場版30周年を記念した「名探偵コナン スペシャルコンサート2027」が開催決定。2027年3月に大阪、5月に東京で公演を行い、スペシャル映像とオリジナル編成のオーケストラ・バンドによる演奏を届ける。",
-   "i18n": {
-    "zh": {
-     "title": "《名侦探柯南》30周年纪念演唱会将在大阪、东京举办！跟随管弦乐队和著名场景视频的 30 部作品的轨迹",
-     "summary": "出自《名侦探柯南》，为了纪念电影版上映30周年，将举办“名侦探柯南特别演唱会2027”。演出将于 2027 年 3 月在大阪和 2027 年 5 月在东京举行，其中包括原创管弦乐队和乐队的特别视频和表演。"
-    },
-    "en": {
-     "title": "“Detective Conan” 30th anniversary concert will be held in Osaka and Tokyo! Follow the trajectory of 30 works with orchestra and videos of famous scenes",
-     "summary": "From \"Detective Conan\", \"Detective Conan Special Concert 2027\" will be held to commemorate the 30th anniversary of the movie version. Performances will be held in Osaka in March 2027 and Tokyo in May 2027, featuring special videos and performances by an original orchestra and band."
     }
    }
   },
@@ -2418,27 +1801,6 @@
    }
   },
   {
-   "id": "2d426e81ed2a",
-   "title": "「ガンダム SEED FREEDOM ZERO」劇場先行ガンプラや、ハロ型クリアケースも！豪華パンフ＆グッズ発売決定",
-   "url": "https://animeanime.jp/article/2026/12/25/105969.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T17:45:02+08:00",
-   "summary": "『機動戦士ガンダム SEED FREEDOM ZERO』の公開にあわせて、豪華パンフレットやグッズ、劇場先行ガンプラの発売が決定。公開日の1月15日より順次、各劇場ほかにて販売される。",
-   "i18n": {
-    "zh": {
-     "title": "还有「高达SEED FREEDOM ZERO」剧场版高达模型和光环形状的透明盒！豪华小册子和商品即将发售",
-     "summary": "配合『机动战士高达SEED FREEDOM ZERO』发售，还将发售豪华宣传册、周边商品、剧场先行高达模型。将于1月15日上映，在院线及其他院线上映。"
-    },
-    "en": {
-     "title": "\"Gundam SEED FREEDOM ZERO\" theater advance gunpla and halo-shaped clear case too! Luxury pamphlets and goods to be released",
-     "summary": "In conjunction with the release of \"Mobile Suit Gundam SEED FREEDOM ZERO,\" luxury pamphlets, goods, and theater advance gunpla will be released. It will go on sale at theaters and other theaters from January 15th, the release date."
-    }
-   }
-  },
-  {
    "id": "485a929b603c",
    "title": "在QQ群里搬波澜壮阔的屎，在现实里茫然无措地快乐，录音笔VOL.855",
    "url": "https://www.gcores.com/radios/223970",
@@ -2456,48 +1818,6 @@
     "en": {
      "title": "Moving magnificent shit in the QQ group, feeling helpless and happy in reality, Voice Recorder VOL.855",
      "summary": "[Recorder] is a member-only program launched by GPASS. The content comes from some short records of daily life and work in the computer core office. Each episode lasts about ten minutes (probably). The content may be some inappropriate thoughts, some sudden crazy remarks, or some unscrupulous person may have secretly recorded real daily conversations (dui ma) in the office. In short, even we ourselves don’t know who will participate in each issue and what will be recorded."
-    }
-   }
-  },
-  {
-   "id": "933f6cf5b930",
-   "title": "クリスマスを一緒に過ごしたい“女性”キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」灰原哀、1位は…サンタコスも可愛いあのキャラが5連覇！＜26年版＞",
-   "url": "https://animeanime.jp/article/2026/12/25/105968.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T17:30:03+08:00",
-   "summary": "アニメ！アニメ！では毎年恒例の「クリスマスを一緒に過ごしたいキャラは？」と題した読者アンケートを実施しました。本記事では女性キャラクター編の結果を発表します。",
-   "i18n": {
-    "zh": {
-     "title": "你想和哪个“女性”角色一起过圣诞节？第三名：《火影忍者》中的日向日向，第二名：《名侦探柯南》中的灰原爱，第一名是……那个穿着圣诞老人服装的可爱角色连续第五次获胜！ <第26版>",
-     "summary": "日本动画片！日本动画片！我们进行了年度读者调查，题为“您想与哪个角色共度圣诞节？”在这篇文章中，我们将公布女性角色版的结果。"
-    },
-    "en": {
-     "title": "Which “female” character would you like to spend Christmas with? 3rd place: Hinata Hyuga from ``NARUTO'', 2nd place: Ai Haibara from ``Detective Conan'', 1st place is... That cute character who also wears a Santa costume wins for the fifth time in a row! <26th edition>",
-     "summary": "anime! anime! We conducted our annual reader survey titled \"Which character would you like to spend Christmas with?\" In this article, we will announce the results for the female character edition."
-    }
-   }
-  },
-  {
-   "id": "e682791bc53c",
-   "title": "2026年ベストアニメは!? ハライチ・岩井が大賞受賞作を大予想！新MC・徳井青空＆上坂すみれにも全幅の信頼♪「心強いです」【日本アニメトレンド大賞インタビュー】",
-   "url": "https://animeanime.jp/article/2026/12/25/105967.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T17:10:03+08:00",
-   "summary": "アニメ！アニメ！では「日本アニメトレンド大賞2026」放送に先駆けて、MCを務める岩井さんに独占インタビューを実施。2026年のアニメの振り返りとトレンド大賞予想などを岩井さんにお答えいただいた。",
-   "i18n": {
-    "zh": {
-     "title": "2026 年最好的动漫是什么？岩井原一预测大奖得主！我对新任MC德井青空和上坂堇充满信心♪“很放心”【日本动漫趋势奖采访】",
-     "summary": "日本动画片！日本动画片！在“Japan Anime Trend Awards 2026”播出之前，我们对担任主持人的岩井先生进行了独家采访。我们请岩井先生回顾2026年的动漫，并为我们提供他对趋势奖的预测。"
-    },
-    "en": {
-     "title": "What is the best anime of 2026? Haraichi Iwai predicts the grand prize winner! I have full confidence in the new MCs Aozora Tokui and Sumire Uesaka ♪ “It’s reassuring” [Japan Anime Trend Award Interview]",
-     "summary": "anime! anime! Prior to the broadcast of \"Japan Anime Trend Awards 2026\", we conducted an exclusive interview with Mr. Iwai, who will serve as MC. We asked Mr. Iwai to look back on anime in 2026 and give us his predictions for the Trend Awards."
     }
    }
   },
@@ -2523,27 +1843,6 @@
    }
   },
   {
-   "id": "0cbbcaa9aac9",
-   "title": "「ええ声すぎ！」大塚明夫から“耳が幸せ”なクリスマスプレゼント！ 榎木淳弥と安元洋貴の仲良しショットも♪【声優クリスマスまとめ】",
-   "url": "https://animeanime.jp/article/2026/12/25/105966.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T16:45:02+08:00",
-   "summary": "12月25日はクリスマス。Xでは声優たちからもクリスマスにちなんだ投稿が続々と寄せられている。ファンへのメッセージやクリスマスならではのオフショット、家族との心温まるエピソードなど、声優たちのクリスマスの様子を紹介する。",
-   "i18n": {
-    "zh": {
-     "title": "“是啊，太大声了！”大冢明夫送来的让耳朵高兴的圣诞礼物！榎木纯也和安本博树的特写♪【声优圣诞节概要】",
-     "summary": "12月25日是圣诞节。 X收到了很多来自配音演员的与圣诞节相关的帖子。我们将介绍声优们的圣诞节时刻，包括给粉丝的留言、圣诞节特有的旁白以及与家人的温馨片段。"
-    },
-    "en": {
-     "title": "“Yes, it’s too loud!” A Christmas present from Akio Otsuka that will make your ears happy! A close-up shot of Junya Enoki and Hiroki Yasumoto ♪ [Voice Actor Christmas Summary]",
-     "summary": "December 25th is Christmas. X has been receiving a lot of Christmas-related posts from voice actors. We will introduce the voice actors' Christmas moments, including messages to fans, off-shots unique to Christmas, and heartwarming episodes with their families."
-    }
-   }
-  },
-  {
    "id": "103fde510ae3",
    "title": "『白銀の城』のドジっ子メイド「フウ」の“ちゃんと強い”戦法が話題に。顔面全弾ブチ込み反復縦跳び",
    "url": "https://automaton-media.com/articles/newsjp/20261225-487145/",
@@ -2561,69 +1860,6 @@
     "en": {
      "title": "The “proper and strong” tactics of the clumsy maid “Fu” from “Silver Castle” have become a hot topic. Repeated vertical jump with full shot to the face",
      "summary": "One of the playable characters in ``Silver Castle'', ``Fu'', has once again come up with an unusual strategy. It has become a hot topic on social media due to its practical techniques and visual impact."
-    }
-   }
-  },
-  {
-   "id": "ed3d3526c0ef",
-   "title": "Apple TVで見れるものは？アニメ作品と日本語吹き替えの有無を一覧で紹介",
-   "url": "https://animeanime.jp/article/2026/12/25/105965.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T16:35:14+08:00",
-   "summary": "Apple TVで見れるものを、アニメ・ドラマ・映画・スポーツに分けて紹介します。見放題の海外アニメ18作品を作品ページで1本ずつ確かめ、日本語吹き替えと字幕の有無を一覧にしました。日本のアニメの有無や料金、Apple Oneとの違いもわかります。",
-   "i18n": {
-    "zh": {
-     "title": "我可以在 Apple TV 上观看什么？介绍动漫作品列表以及是否有日语配音。",
-     "summary": "我们将介绍您可以在 Apple TV 上观看的内容，分为动漫、电视剧、电影和体育。我们逐一查看了作品页面上可无限观看的18部外国动漫作品，并列出了它们是否有日文配音和字幕。您还可以查看日本动漫的可用性、价格以及与 Apple One 的差异。"
-    },
-    "en": {
-     "title": "What can I watch on Apple TV? Introducing a list of anime works and whether or not they are dubbed in Japanese.",
-     "summary": "We will introduce what you can watch on Apple TV, divided into anime, dramas, movies, and sports. We checked each of the 18 foreign anime works that are available for unlimited viewing on the work page, and listed whether or not they have Japanese dubbing and subtitles. You can also see the availability of Japanese anime, prices, and differences with Apple One."
-    }
-   }
-  },
-  {
-   "id": "b00998459948",
-   "title": "声優・井口裕香、グラマラスBODY＆白ビキニで26年を締めくくる♪ 年内最後のグラビア掲載＆表紙飾る「BUBKA」発売",
-   "url": "https://animeanime.jp/article/2026/12/25/105964.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T16:30:03+08:00",
-   "summary": "声優の井口裕香が表紙と巻頭を飾る、アイドル活字＆グラビア、カルチャーマガジン「BUBKA」の2027年2月号が2026年12月25日より発売中だ。16Pにわたる大ボリュームでグラビアとインタビューを収めており、井口にとってはこれが年内最後のグラビア掲載となる。",
-   "i18n": {
-    "zh": {
-     "title": "声优井口由香以迷人身材和白色比基尼结束26周年♪今年最后一本凹版印刷＆封面上的“BUBKA”已发布",
-     "summary": "由声优井口由香担任封面和扉页的偶像平面凹版文化杂志《BUBKA》2027年2月号将于2026年12月25日起发售。该杂志包含凹版和采访，共16页大卷，这将是井口今年最后一本凹版出版物。"
-    },
-    "en": {
-     "title": "Voice actress Yuka Iguchi concludes 26 years with a glamorous body and white bikini ♪ Last gravure publication of the year & “BUBKA” on the cover released",
-     "summary": "The February 2027 issue of the idol print and gravure culture magazine \"BUBKA\", featuring voice actress Yuka Iguchi on the cover and opening page, is on sale from December 25, 2026. It contains gravure and interviews in a large volume of 16 pages, and this will be Iguchi's last gravure publication of the year."
-    }
-   }
-  },
-  {
-   "id": "cc21f812f9a6",
-   "title": "ドラマ「ハリー・ポッターと賢者の石」キャスト・あらすじ・吹替声優・Hulu配信時間 【情報まとめ】",
-   "url": "https://animeanime.jp/article/2026/12/25/105963.html",
-   "source": "アニメ！アニメ！",
-   "category": "anime",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T16:15:17+08:00",
-   "summary": "『ハリー・ポッターと賢者の石』は、J・K・ローリング原作のを原作とする世界中で愛され続けているファンタジー小説だ。こちらでは、ドラマ版『ハリー・ポッターと賢者の石』の作品概要、キャスト情報、登場キャラクター、関連動画などをまとめて紹介します。",
-   "i18n": {
-    "zh": {
-     "title": "电视剧《哈利·波特与魔法石》演员阵容、剧情简介、配音配音演员、Hulu发行时间【信息汇总】",
-     "summary": "《哈利·波特与魔法石》是根据 J.K.罗琳。在这里，我们为大家介绍一下剧版《哈利·波特与魔法石》，包括剧情简介、演员信息、人物、相关视频等。"
-    },
-    "en": {
-     "title": "Drama \"Harry Potter and the Philosopher's Stone\" Cast, synopsis, dubbing voice actors, Hulu distribution time [Information summary]",
-     "summary": "``Harry Potter and the Philosopher's Stone'' is a fantasy novel that continues to be loved all over the world, based on the original work by J.K. Rowling. Here, we will introduce the drama version of \"Harry Potter and the Philosopher's Stone\", including the summary, cast information, characters, related videos, etc."
     }
    }
   },
@@ -2691,27 +1927,6 @@
    }
   },
   {
-   "id": "caddb31296da",
-   "title": "VTuber特化のAWUがSteam向けに「3つのゲームブランド」を一挙新設。VTuberと広げる新レーベル、“パーティーゲームのパブリッシング”もがっつり支援",
-   "url": "https://automaton-media.com/articles/newsjp/20261225-487132/",
-   "source": "AUTOMATON",
-   "category": "game",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T14:28:34+08:00",
-   "summary": "AWUは12月25日、Steamで展開する3つのゲームブランドを新設した。自社開発だけでなく、作品のパブリッシングを手がけるブランドもあるという。",
-   "i18n": {
-    "zh": {
-     "title": "专注于VTuber的AWU为Steam打造了“三个新游戏品牌”。与VTuber一起拓展的新标签，“派对游戏发行”也全面支持",
-     "summary": "12月25日，AWU成立了三个新游戏品牌并在Steam上发布。除了内部开发之外，一些品牌还发布自己的作品。"
-    },
-    "en": {
-     "title": "AWU, which specializes in VTubers, has created \"three new game brands\" for Steam. A new label expanding with VTubers, “party game publishing” is also fully supported",
-     "summary": "On December 25th, AWU established three new game brands to be released on Steam. In addition to in-house development, some brands also publish their works."
-    }
-   }
-  },
-  {
    "id": "337f5340b1fc",
    "title": "《神鬼寓言》允许玩家与所有NPC结婚，但离婚费用可能导致破产",
    "url": "https://www.gcores.com/articles/223995",
@@ -2729,195 +1944,6 @@
     "en": {
      "title": "Fable allows players to marry all NPCs, but divorce costs can lead to bankruptcy",
      "summary": "The Playground Games development team said in an interview with Game Informer that the new \"Fable\" will allow players to marry all NPCs, but a series of divorces may make players bankrupt. Co-founder and general manager Ralph Fulton revealed that once a partner discovers a player has been unfaithful, they will file for divorce and take away half of the player's gold coins. He reminds players that maintaining multiple marriages is not a moral issue, but an economic cost. Even if you hide it from your partner, players may run into other troubles. The development team drew inspiration from Fable 2's mission \"Blackmail!\" If someone discovers that the player is married to two NPCs at the same time, they may blackmail the player. \"Fable\" will be released on February 23. There are more than 1,000 NPCs in the game designed one by one by the development team. everyone"
-    }
-   }
-  },
-  {
-   "id": "09e639073082",
-   "title": "最大4人協力・“地球まるごと皮むき”ゲーム『Peel the Earth』発表。緑の大地がどんどん茶色く、素手から始める壮大すぎ環境破壊労働",
-   "url": "https://automaton-media.com/articles/newsjp/20261225-487122/",
-   "source": "AUTOMATON",
-   "category": "game",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T12:36:44+08:00",
-   "summary": "kohlgamesは12月24日、『Peel the Earth』を発表した。",
-   "i18n": {
-    "zh": {
-     "title": "宣布推出最多 4 名玩家可以合作“剥离整个地球”的游戏“剥离地球”。绿色的地球正在变成棕色，徒手开始的破坏环境的劳动太过宏大。",
-     "summary": "kohlgames 于 12 月 24 日宣布推出“Peel the Earth”。"
-    },
-    "en": {
-     "title": "Announcement of ``Peel the Earth'', a game where up to 4 players can cooperate and ``peel the entire Earth''. The green earth is turning brown, and the environmentally destructive labor that starts with bare hands is too grand.",
-     "summary": "kohlgames announced ``Peel the Earth'' on December 24th."
-    }
-   }
-  },
-  {
-   "id": "1767085ed42c",
-   "title": "「圧倒的に好評」な個性派ダンスバトル『亜電』の続編、『萌学亜電』発表。今度はダンスの力で学園から脱出",
-   "url": "https://automaton-media.com/articles/newsjp/20261225-487112/",
-   "source": "AUTOMATON",
-   "category": "game",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T12:14:38+08:00",
-   "summary": "鷹館氏は12月25日、『萌学亜電』を発表した。本作は2024年12月にリリースされたSFダンスバトル『亜電』の続編となる。",
-   "i18n": {
-    "zh": {
-     "title": "“超高人气”的独特舞蹈对战《亚丁》的续作《萌岳亚丁》现已公开。这一次，我将凭借舞蹈的力量逃离学校。",
-     "summary": "高馆先生于12月25日宣布了“萌岳亚丁”。本作是2024年12月上映的SF舞战《亚丁》的续作。"
-    },
-    "en": {
-     "title": "The sequel to the ``overwhelmingly popular'' unique dance battle ``Aden'', ``Moegaku Aden'', has been announced. This time, I will escape from the school with the power of dance.",
-     "summary": "Mr. Takadate announced ``Moegaku Aden'' on December 25th. This work is a sequel to the SF dance battle \"Aden\" released in December 2024."
-    }
-   }
-  },
-  {
-   "id": "4415d720944d",
-   "title": "協力マルチ対応の新たなゾンビサバイバル『Zeverland』来年2月17日早期アクセス配信へ。日用品から珍武器DIY、“武装キャンピングカー”で終末世界を駆け抜ける",
-   "url": "https://automaton-media.com/articles/newsjp/20261225-487101/",
-   "source": "AUTOMATON",
-   "category": "game",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T11:45:04+08:00",
-   "summary": "Quantum Quirksは12月24日、『Zeverland』を2027年2月17日に早期アクセス配信すると発表した。",
-   "i18n": {
-    "zh": {
-     "title": "Zeverland是一款兼容多人合作游戏的新型僵尸生存游戏，将于明年2月17日推出抢先体验。从日常用品到DIY稀有武器，驾驶“武装露营车”穿越末世",
-     "summary": "Quantum Quirks 于 12 月 24 日宣布，Zeverland 将于 2027 年 2 月 17 日推出抢先体验。"
-    },
-    "en": {
-     "title": "Zeverland, a new zombie survival game compatible with cooperative multiplayer games, will be released in early access on February 17th next year. From daily necessities to DIY rare weapons, drive through the apocalypse in an “armed camper”",
-     "summary": "Quantum Quirks announced on December 24th that Zeverland will be released in early access on February 17th, 2027."
-    }
-   }
-  },
-  {
-   "id": "3467b1f9250c",
-   "title": "SNKオールスターRPG『SNKクロスオーバー』は、コンテンツ何でもありで“もはやカオス”。京もテリーも舞もアテナも、1チームに詰め込んで戦闘・探索・デート",
-   "url": "https://automaton-media.com/articles/newsjp/snkco-20261225-486817/",
-   "source": "AUTOMATON",
-   "category": "game",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T11:11:21+08:00",
-   "summary": "『SNKクロスオーバー』の先行プレイレポートをお届けする。",
-   "i18n": {
-    "zh": {
-     "title": "SNK全明星RPG《SNK Crossover》无论是哪种内容都“已经混乱”。 Kyo、Terry、Mai 和 Athena 组成一支队伍，进行战斗、探索和约会。",
-     "summary": "我们为您带来《SNK Crossover》的初步游玩报告。"
-    },
-    "en": {
-     "title": "SNK All-Star RPG “SNK Crossover” is “already chaotic” with any kind of content. Kyo, Terry, Mai, and Athena are packed into one team for battle, exploration, and dating.",
-     "summary": "We bring you a preliminary play report of \"SNK Crossover\"."
-    }
-   }
-  },
-  {
-   "id": "78024246057b",
-   "title": "基本プレイ無料『白銀の城』の事件では推理をミスると偽エンディング、“推しキャラ”すら安全じゃない。太ももやタイツとスリルが入り混じるガチミステリー",
-   "url": "https://automaton-media.com/articles/columnjp/20261225-487061/",
-   "source": "AUTOMATON",
-   "category": "game",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T11:00:08+08:00",
-   "summary": "『白銀の城』のストーリーやサブクエストの“容赦ない作り”に肝を冷やすことになった。",
-   "i18n": {
-    "zh": {
-     "title": "就免费玩的《银色城堡》而言，如果推理出错，就会得到错误的结局，甚至连你的“最喜欢的角色”也不安全。一个混合了大腿、紧身衣和刺激的严肃谜团",
-     "summary": "《银色城堡》的故事和支线任务的“无情构建”让我感到不寒而栗。"
-    },
-    "en": {
-     "title": "In the case of ``Silver Castle'', which is free to play, if you make a mistake in the reasoning, you will get a false ending, and even your ``favorite character'' is not safe. A serious mystery that mixes thighs, tights, and thrills",
-     "summary": "I was left chilled by the ``merciless construction'' of the story and side quests in ``Silver Castle.''"
-    }
-   }
-  },
-  {
-   "id": "c8ea057abf79",
-   "title": "日テレの現実侵食系ミステリーゲーム『流出したドラマ台本』がっつり1650円引きセール中。『Her Story』風の映像検索に“本物の地上波ドラマ”まで絡んでくる不穏な謎解きARG",
-   "url": "https://automaton-media.com/articles/newsjp/20261225-487080/",
-   "source": "AUTOMATON",
-   "category": "game",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T11:00:01+08:00",
-   "summary": "日本テレビが展開するARGブランドMinibreak.は12月25日、ミステリーゲーム『流出したドラマ台本』の年末年始限定セールを開始した。",
-   "i18n": {
-    "zh": {
-     "title": "日本电视台的侵蚀现实的悬疑游戏“泄露的戏剧脚本”正在以 1,650 日元的折扣出售。一款令人不安的解谜 ARG，涉及“她的故事”风格的视频搜索和“真实的地面戏剧”",
-     "summary": "12月25日，日本电视台旗下ARG品牌Minibreak。悬疑游戏《剧情剧本泄露》开始年末新年限量特卖。"
-    },
-    "en": {
-     "title": "NTV's reality-eroding mystery game ``Leaked Drama Script'' is on sale for 1,650 yen off. A disturbing mystery solving ARG that involves “Her Story” style video search and “real terrestrial drama”",
-     "summary": "On December 25th, Nippon Television's ARG brand Minibreak. started a limited year-end and New Year sale for the mystery game ``Leaked Drama Script.''"
-    }
-   }
-  },
-  {
-   "id": "e2300f813887",
-   "title": "『三國志 戦棋版』が挑む“SRPG×SLGの融合”とは？『ブリガンダイン アビス』プロデューサー・齋藤勝氏を迎えて掘り下げる、戦術と戦略の設計哲学",
-   "url": "https://automaton-media.com/articles/interviewsjp/sangokushi-brigandine-20261223-486730/",
-   "source": "AUTOMATON",
-   "category": "game",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T10:51:29+08:00",
-   "summary": "Qookka Gamesは12月1日、コーエーテクモゲームス『三國志14』の公式ライセンスを受けた基本プレイ無料のタクティカルRPG『三國志 戦棋版』をiOS/Android/Windows向けに正式リリースした。 『三 […]",
-   "i18n": {
-    "zh": {
-     "title": "《三国演义版》挑战的“SRPG x SLG融合”是什么？与 Brigandine Abyss 制作人 Masaru Saito 一起深入探讨战术和策略的设计哲学",
-     "summary": "12月1日，Qookka Games正式发布iOS/Android/Windows免费战术RPG《三国演义战棋版》，并获得光荣特库摩游戏《三国演义14》官方授权。“三[…]"
-    },
-    "en": {
-     "title": "What is the “fusion of SRPG x SLG” that “Romance of the Three Kingdoms Sengi Edition” challenges? A deep dive into the design philosophy of tactics and strategy with Brigandine Abyss producer Masaru Saito",
-     "summary": "On December 1st, Qookka Games officially released the free-to-play tactical RPG ``Romance of the Three Kingdoms Sengi Edition'' for iOS/Android/Windows, which was officially licensed by Koei Tecmo Games' ``Romance of the Three Kingdoms 14.'' “Three […]"
-    }
-   }
-  },
-  {
-   "id": "440e66473e94",
-   "title": "Nintendo Switch 2/Switchの新作もお安い「新春セール」12月28日より開催へ。激レア『マインクラフト』や、『ゼルダ無双 封印戦記』『FFレゾナンス』などがセール対象に",
-   "url": "https://automaton-media.com/articles/newsjp/20261225-487050/",
-   "source": "AUTOMATON",
-   "category": "game",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T09:43:51+08:00",
-   "summary": "任天堂は12月25日、ニンテンドーeショップ・Nintendo Storeにて、「ニンテンドーeショップ 新春セール」を12月28日から開催すると発表した。",
-   "i18n": {
-    "zh": {
-     "title": "新年促销将于 12 月 28 日开始，届时还会推出新版 Nintendo Switch 2/Switch。超稀有《我的世界》《塞尔达无双：封印之战》《FF共鸣》等发售",
-     "summary": "任天堂12月25日宣布，将于12月28日起在任天堂eShop/任天堂商店举办“任天堂eShop新年特卖”。"
-    },
-    "en": {
-     "title": "New Year's Sale, where new Nintendo Switch 2/Switch releases are also available, will be held from December 28th. Super rare “Minecraft”, “Zelda Warriors: The Sealed War”, “FF Resonance”, etc. are on sale",
-     "summary": "Nintendo announced on December 25th that the ``Nintendo eShop New Year Sale'' will be held from December 28th at the Nintendo eShop/Nintendo Store."
-    }
-   }
-  },
-  {
-   "id": "23ea1b352bdf",
-   "title": "ニンテンドープリペイドカード9000円をコンビニで買うとさらに1000円分もらえるキャンペーン、なんと2年ぶりに開催へ。セブン、ファミマ、ローソンにて",
-   "url": "https://automaton-media.com/articles/newsjp/20261225-487053/",
-   "source": "AUTOMATON",
-   "category": "game",
-   "lang": "ja",
-   "weight": 7,
-   "published": "2026-12-25T09:40:51+08:00",
-   "summary": "セブン‐イレブン、ファミリーマート、ローソンのコンビニエンスストアにて、ニンテンドープリペイドカードを対象とした期間限定キャンペーンが12月28日より開催されることが発表された。",
-   "i18n": {
-    "zh": {
-     "title": "在便利店购买9000日元的任天堂预付卡，两年来首次举办优惠1000日元的活动。七号店、全家便利店、罗森",
-     "summary": "宣布从 12 月 28 日起，将在 7-11、Family Mart、Lawson 便利店举办任天堂预付卡限时促销活动。"
-    },
-    "en": {
-     "title": "A campaign where you can get an additional 1000 yen when you buy a 9000 yen Nintendo prepaid card at a convenience store is being held for the first time in two years. At Seven, Family Mart, Lawson",
-     "summary": "It has been announced that a limited time campaign for Nintendo prepaid cards will be held at 7-Eleven, Family Mart, and Lawson convenience stores starting December 28th."
     }
    }
   },
@@ -2964,23 +1990,1024 @@
    }
   },
   {
-   "id": "975573deb262",
-   "title": "アクションゲームの「1対多」がなんとかなるのは、実は“見えない順番待ち”があるから。『時オカ』のZ注目にも使われた、殺陣の流儀",
-   "url": "https://automaton-media.com/articles/newsjp/20261225-487043/",
-   "source": "AUTOMATON",
+   "id": "a7290a32f942",
+   "title": "《牧场物语来吧！风之繁华市集》销量突破一百万",
+   "url": "https://www.gcores.com/articles/223958",
+   "source": "机核 GCORES",
    "category": "game",
-   "lang": "ja",
+   "lang": "zh",
    "weight": 7,
-   "published": "2026-12-25T08:41:10+08:00",
-   "summary": "3Dアクションゲームでは、1対多の状況でも切り抜けられることが多い。袋叩きにされずに済むのは、ゲーム内での工夫があるという。",
+   "published": "2026-12-25T08:30:00+08:00",
+   "summary": "Marvelous Inc. 宣布，温馨生活游戏《牧场物语》系列最新作《牧场物语 来吧！风之繁华集市》全球累计出货量正式突破100万套。 《牧场物语 来吧！风之繁华集市》改编自2008年发售的《牧场物语 欢迎来到风之集市》（原名：牧場物語 ようこそ！風のバザールへ）。本作延续了原作中“亲手将牧场收获带到集市售卖”的经典乐趣，并在画面、角色与游戏体验上全面升级，打造焕然一新的“煦风镇”。玩家将在这片崭新的土地上开启全新牧场人生，体验更加丰富的游戏内容。游戏中，玩家需要经营牧场，在每周举办的市集上摆摊出售农作物和加工品，让一度闻名世界的市集重现繁荣。玩家还可以利用风车加工商品，或是乘滑翔伞在小镇上",
    "i18n": {
-    "zh": {
-     "title": "动作游戏中“一对多”之所以成为可能，其实是因为有一个“看不见的等待名单”。 《时冈》中Z所关注的剑术风格",
-     "summary": "在 3D 动作游戏中，即使是一对多的情况下，您也常常可以生存。据说他之所以没有被打，是因为游戏里的巧妙之处。"
+    "ja": {
+     "title": "さあ、牧場物語！ 『風の巨乳マーケット』販売本数100万本突破",
+     "summary": "株式会社マーベラスは、アットホーム生活ゲーム『ハーベストムーン』シリーズ最新作『ハーベストムーン』が登場したことを発表しました。 『風の街』の全世界累計出荷本数が正式に100万本を突破しました。牧場物語さあ！ 『風のマーケット』は、2008年に公開された『牧場物語 風のマーケットへようこそ』（原題：牧場物語「ようこそ！风のバザールへ」）を原作とした作品です。本作は、前作の「牧場から収穫物を市場に運んで売る」という古典的な楽しさを継承しつつ、グラフィック、キャラクター、ゲーム体験を全面的にアップグレードし、全く新しい「徐峰鎮」を作り上げています。プレイヤーはこの新天地で新たな牧場生活をスタートさせ、より充実したゲームコンテンツを体験していきます。ゲームでは、プレイヤーは牧場を経営し、毎週開かれる市場で農作物や加工品を販売する露店を立ち上げ、かつて世界的に有名だった市場に繁栄を取り戻す必要があります。プレイヤーは風車を使って商品を加工したり、パラグライダーを使って街を走り回ったりすることもできます。"
     },
     "en": {
-     "title": "The reason why \"one-to-many\" in action games is possible is actually because there is an \"invisible waiting list.\" The style of sword fighting that was also used in Z's attention in \"Tokioka\"",
-     "summary": "In 3D action games, you can often survive even one-on-many situations. It is said that the reason he didn't get beaten up was because of the ingenuity within the game."
+     "title": "Come on Harvest Story! The sales volume of \"Busty Market of the Wind\" exceeded one million",
+     "summary": "Marvelous Inc. 宣布，温馨生活游戏《牧场物语》系列最新作《牧场物语 来吧！ The cumulative global shipments of \"Busty Market of the Wind\" officially exceeded 1 million units. Harvest Story Come on! \"Wind Market\" is adapted from \"Harvest Story: Welcome to the Wind Market\" released in 2008 (original name: Harvest Story \"ようこそ!风のバザールへ\"). This game continues the classic fun of \"bringing harvests from the ranch to the market to sell\" in the original game, and has comprehensively upgraded the graphics, characters and game experience to create a brand new \"Xu Feng Town\".玩家将在这片崭新的土地上开启全新牧场人生，体验更加丰富的游戏内容。 In the game, players need to run a ranch and set up stalls to sell crops and processed products at the weekly market to restore prosperity to the once world-famous market.玩家还可以利用风车加工商品，或是乘滑翔伞在小镇上"
+    }
+   }
+  },
+  {
+   "id": "1b5f8e332eaa",
+   "title": "背弃本性吧，每个人都想统治世界：读书《虚拟偶像爱朵露》Vol.2",
+   "url": "https://www.gcores.com/radios/223720",
+   "source": "机核 GCORES",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-24T23:00:00+08:00",
+   "summary": "本期时间轴制作：猪猪米本期我们讲《虚拟偶像爱朵露》的第三章和第四章。故事稍稍展开了一些脉络，但依然令人奇怪：莱尼的心魔和良知究竟从何而来？琪雅在航班中并排坐着的怪人到底怎么了？在东京的寂寞夜幕里，失业的网络调查员小心翼翼地讲出自己的过去，而太平洋上的航班上，受惊吓的少女缩进她的虚拟空间，只有我们读者被困在谜团之中...",
+   "i18n": {
+    "ja": {
+     "title": "本質を捨てて、誰もが世界を支配したい：『バーチャルアイドルあいどる』Vol.2を読む",
+     "summary": "今号のタイムライン制作：Zhuzhumi 今回は「バーチャルアイドルあいどる」の第3章と第4章についてお話します。物語は少しずつ展開していきますが、それでも人々に疑問を抱かせます：レニーの内なる悪魔と良心はどこから来たのか？飛行機で隣に座った変人チアに何が起こったのでしょうか？東京の孤独な夜、失業中のインターネット調査員が自分の過去を丁寧に語る一方、太平洋上の飛行機では怯える少女が仮想空間に縮み込み、私たち読者だけがその謎に閉じ込められる…。"
+    },
+    "en": {
+     "title": "Abandon your true nature, everyone wants to rule the world: Read \"Virtual Idol Aidolu\" Vol.2",
+     "summary": "本期时间轴制作：猪猪米本期我们讲《虚拟偶像爱朵露》的第三章和第四章。故事稍稍展开了一些脉络，但依然令人奇怪：莱尼的心魔和良知究竟从何而来？琪雅在航班中并排坐着的怪人到底怎么了？ In the lonely night of Tokyo, an unemployed Internet investigator carefully tells his past, while on a flight over the Pacific, a frightened girl shrinks into her virtual space, and only we readers are trapped in the mystery..."
+    }
+   }
+  },
+  {
+   "id": "00423cc2a70b",
+   "title": "这个可爱的新开放世界，成就了一场跨越十年的老友重逢",
+   "url": "http://www.chuapp.com/article/291869.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-24T22:04:00+08:00",
+   "summary": "炽白是《仙境传说RO：守护永恒的爱1》（下称《守爱1》）的老玩家，他的挂机时长超过了2000小时。关于这款游戏，他记忆最深的是一次线下聚会，他们几人一起参加了会长的婚礼。但后来，他所在的公会群已经很久没人说话了。 《守爱1》的公会婚礼 炽白向我分享了他之前珍藏的照片。除了公会战合影、风景照，还有一些CP照。他跟我说，他们认识的过程并没有很特别。大家在一个公会，对方是新手，他带她一起玩，后来就组了CP，每天一起玩游戏，挂机和打本都在一起。 炽白与CP早期在《守爱1》中的合影 回想起来，他在大学期间一直在玩《守爱1》。在记忆中，似乎没有一款游戏，可以让他玩这么久。 好在最近，他们这些阔别多年的老友",
+   "i18n": {
+    "ja": {
+     "title": "この素敵な新しいオープンワールドは、10 年にわたる旧友の再会を生み出します",
+     "summary": "炽白は《仙境転送 RO：守护永恒的爱 1》（以下《守爱 1》）の老玩具家、他のゲーム機の使用時間は 2000 時間を超えています。ちなみに、最も深いのは次回のミーティングであると認識しており、そのメンバーは一緒に長期間の結婚式に参加しています。 《守爱1》の公会婚礼カニホワイトは、以前の珍写真を共有しています。公開会議の写真、背景写真のほかに、いくつかの CP 写真も持っています。特に大家は、ある公開会議で、相手が新人で、他のバンドを巻き込んでCPを構成し、毎日、ゲーム機とコンピューターが同時に行われました。幸いなことに、長年別居していたこれらの古い友人は、最近、大学時代にずっと《守愛情1》を遊んでいた。"
+    },
+    "en": {
+     "title": "This lovely new open world creates a reunion of old friends spanning ten years",
+     "summary": "Chibai is a veteran player of \"Ragnarok RO: Guarding Eternal Love 1\" (hereinafter referred to as \"Guarding Love 1\"). He has been idle for more than 2,000 hours. What he remembers most about this game is an offline gathering where several of them attended the president’s wedding. But then, no one in the guild group he belonged to spoke to for a long time. Guild Wedding in \"Shou Ai 1\" Zhibai shared with me his previously treasured photos. In addition to guild battle group photos, landscape photos, and some CP photos. He told me that the process of their acquaintance was not very special. We were in the same guild, and the other party was a novice. He took her to play together, and later we formed a CP. We played games together every day, hanging up and playing together. An early photo of Chibai and CP in \"Shou Ai 1\". Looking back, he had been playing \"Shou Ai 1\" during college. In his memory, there seemed to be no game that he could play for so long. Fortunately, recently, these old friends who have been separated for many years have"
+    }
+   }
+  },
+  {
+   "id": "3f910b6cb868",
+   "title": "腾讯“神游”今日开测，真能拯救V圈吗？",
+   "url": "http://www.chuapp.com/article/291870.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-24T21:35:00+08:00",
+   "summary": "12月24日，腾讯旗下的《虚环》开启了第二轮「满月回」测试，触乐也受邀参与了内测。 与市面上常见的二次元游戏不同，《虚环》里的角色并不完全来自虚构世界，她们有着现实中的原型——一群仍然活跃在网络世界的虚拟主播。 成为游戏媒体编辑后，很少会有让我心情如此复杂，在体验了游戏内容后对着空白文档反复犹豫，不知道该从何说起的时刻了。也许从我第一次接触到虚拟主播——那会儿谢拉还不是企鹅，月之美兔还没成为“委員長”——的时候说起？ 如果是游戏里的旁白读到以上这段话，大概会说：“那你一定是虚老嗨了！” 哦不，似乎扯太远了，还是从游戏首曝开始说起吧。我还记得第一次在星瞳——一位虚拟主播——三周年纪念直播的末尾看",
+   "i18n": {
+    "ja": {
+     "title": "Tencentの「Shenyou」は本日ベータテストを開始、本当にVサークルを救うことができるか？",
+     "summary": "12月24日、テンセントの「バーチャルリング」は第2ラウンドの「満月回帰」テストを開始し、Chuleも内部テストに参加するよう招待された。市販されている一般的な 2D ゲームとは異なり、「バーチャル リング」のキャラクターは完全に架空の世界から来たものではありません。彼らは本物のプロトタイプ、つまりオンライン世界で今も活動している仮想アンカーのグループを持っています。ゲームメディア編集者になってから、こんなに複雑な気持ちになることは滅多にありません。ゲーム内容を体験した後も、白紙の書類を前に何度も迷ってしまい、どこから始めればよいのか分かりません。おそらくそれは、私が初めてバーチャルアンカーに触れたとき、つまりシエラがまだペンギンでなく、月の美しいウサギがまだ「委員長」になっていなかったときから始まったのでしょうか？ゲームのナレーターが上記の文章を読んだら、おそらくこう言うでしょう。「それなら、あなたはハイになっているはずです!」いや、話が遠すぎるようなので、ゲームの最初の公開から始めましょう。バーチャルアンカーのシントンの3周年記念生放送の終わりに初めて見たときのことを今でも覚えています。"
+    },
+    "en": {
+     "title": "Tencent's \"Shenyou\" launches beta test today, can it really save V Circle?",
+     "summary": "On December 24, Tencent’s “Virtual Ring” launched its second round of “Full Moon Return” testing, and Chule was also invited to participate in the internal testing. Different from common two-dimensional games on the market, the characters in \"Virtual Ring\" do not come entirely from the fictional world. They have real prototypes-a group of virtual anchors who are still active in the online world. After becoming a game media editor, there are rarely times when I feel so complicated. After experiencing the game content, I repeatedly hesitate in front of the blank document and don’t know where to start.也许从我第一次接触到虚拟主播——那会儿谢拉还不是企鹅，月之美兔还没成为“委員長”——的时候说起？ If the narrator in the game reads the above paragraph, he will probably say: \"Then you must be high!\" Oh no, it seems to be too far, let's start from the first reveal of the game.我还记得第一次在星瞳——一位虚拟主播——三周年纪念直播的末尾看"
+    }
+   }
+  },
+  {
+   "id": "02c5bda71a86",
+   "title": "触乐夜话：玩了一些老游戏",
+   "url": "http://www.chuapp.com/article/291868.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-24T21:35:00+08:00",
+   "summary": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 最舒服的被窝，最狂野的基建（图/小罗） 最近，我重新玩起了《异星工厂（Factorio）》。 这是一款以流水线管理——换个如今更大众化一些的说法，就是“拉电线”——而闻名的游戏。我已经忘记是什么时候买的游戏了，根据入库顺序来看，在买入《异星工厂》之前，我买了《逃脱者2（The Escapists 2）》，在它之后，我买的是《十字军之王2》。也差不多是从这个时候起，我开始养成了从Steam购买游戏的习惯，并在喜加一的道路上一发不可收拾。时至今日，我最喜欢的游戏圈格言仍然是“我花钱买的游戏，凭什么还要玩儿”——我虽然不完全认同这个说法，但在面对不",
+   "i18n": {
+    "ja": {
+     "title": "Touch Le Night Talk: 古いゲームをいくつかプレイしました",
+     "summary": "Tu Le は夜に、くだらない話、幽霊の話、ゲームに関する新しいことなどを毎日話します。最も快適なベッド、最もワイルドなインフラ（写真／ロナウジーニョ） 最近、また「Factorio」をプレイしました。これは、組み立てラインの管理、または今日のより一般的な用語で「ワイヤーを引く」ことで有名なゲームです。いつゲームを買ったか忘れてしまいました。収納順によれば、『フォロ』を買う前に『The Escapists 2』を購入し、その後に『Crusaders Kings 2』を購入しました。 Steam でゲームを買う習慣が身についてしまったのもこの頃で、ゲームをプレイする道が遠ざかってしまいました。今日に至るまで、ゲーム業界での私のお気に入りのモットーは依然として「なぜお金を払ったゲームをプレイしなければならないのか?」です。 - この意見に完全に同意するわけではありませんが、別の状況に直面したとき、"
+    },
+    "en": {
+     "title": "Touch Le Night Talk: Played some old games",
+     "summary": "Tu Le talks at night, talking nonsense, ghost things, and new things related to games every day. The most comfortable bed, the wildest infrastructure (Photo / Ronaldinho) Recently, I played \"Factorio\" again. This is a game famous for its assembly line management - or, in today's more popular parlance, \"pulling wires.\" I have forgotten when I bought the game. According to the order of storage, before buying \"Foro\", I bought \"The Escapists 2\", and after it, I bought \"Crusaders Kings 2\". It was around this time that I started to develop the habit of buying games from Steam, and I got out of hand on the road to playing games. To this day, my favorite motto in the gaming industry is still \"Why should I play the game I paid for?\" - Although I don't completely agree with this statement, but when faced with different situations,"
+    }
+   }
+  },
+  {
+   "id": "4cce8c6e7603",
+   "title": "游戏帝国S3 Vol.2丨虚拟世界（中）",
+   "url": "https://www.gcores.com/radios/221882",
+   "source": "机核 GCORES",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-24T21:00:00+08:00",
+   "summary": "本期时间轴制作：阿机Adji 在互联网尚未普及的年代，曾经有过数以千计的、完全由文字构成的虚拟世界。这些MUD沿着已有的源代码开枝散叶，形成了完全不同的，根本意义上的设计取舍，背后是对于“乐趣”二字内涵的分歧。这期《游戏帝国》，我们聊聊网络游戏1978-1995年间的探索，以及它们曾经寄托过的那些远超电子游戏所能承载的愿望。",
+   "i18n": {
+    "ja": {
+     "title": "Game Empire S3 Vol.2丨仮想世界（後編）",
+     "summary": "この号の年表 作成者: Adji インターネットが普及する前の時代、完全にテキストで構成された仮想世界が何千もありました。これらの MUD は既存のソース コードに沿って分岐し、基本的な意味でまったく異なる設計の選択肢を形成します。その背景には、「楽しい」という言葉の意味合いの違いがあります。 「ゲーム エンパイア」の今号では、1978 年から 1995 年までのオンライン ゲームの探求と、彼らがかつてオンライン ゲームに抱いていたビデオ ゲームの限界をはるかに超えた願望について話します。"
+    },
+    "en": {
+     "title": "Game Empire S3 Vol.2丨Virtual World (Part 2)",
+     "summary": "Timeline of this issue produced by: Adji In an era before the Internet became popular, there were thousands of virtual worlds composed entirely of text. These MUDs branch out along the existing source code, forming completely different design choices in a fundamental sense. Behind them are differences in the connotation of the word \"fun\". In this issue of \"Game Empire\", we talk about the exploration of online games from 1978 to 1995, and the aspirations they once placed on them that far exceeded what video games could carry."
+    }
+   }
+  },
+  {
+   "id": "6aafe5264098",
+   "title": "消除不了压力源，游戏从业者：我觉得逃跑比较好",
+   "url": "http://www.chuapp.com/article/291867.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-23T19:05:00+08:00",
+   "summary": "当事情都堆在那里，但就是不想做时，他们会觉得：“该离开工位走走了。” 小宁曾在一座二线城市做游戏文案策划，也是一名外包。压力上来的时候，他会戴着耳机下楼，什么也不想，就在园区里走走。一圈不够，要走好几圈。他会走上20分钟再回去，在工位待一会，再下去转转。最早他只在周六加班时散步，后来工作日也会出去。小宁将这种排解压力的方式视作合理的“摸鱼”。反正待在工位上，他也什么都做不了。 “不然会憋坏的。”炸弹如此解释。现在他在上海工作。在某个工作日的下午茶时间，他还会走出大楼，沿着河流堤岸走，一路走到商圈。最远一次，他走了两小时。 市场环境日新月异，游戏体量逐渐膨胀，团队规模动辄数百上千人，一款游戏开发",
+   "i18n": {
+    "ja": {
+     "title": "ストレスの原因を取り除くことはできません。ゲーム実践者：逃げたほうがいいと思います。",
+     "summary": "ものが山積みになっているのに、やりたくないときは、「ワークステーションを離れて立ち去る時間だ」と感じるでしょう。 Xiao Ning はかつて、二級都市でゲームのコピーライターおよびプランナーとして働いており、外注業者でもありました。ストレスを感じると、ヘッドフォンをしたまま階下に降り、何も考えずにキャンパスを歩き回っていました。 1周では不十分で、何周も歩かなければなりません。彼は 20 分間歩いてから戻り、しばらくワークステーションにいて、それからまた散歩に戻りました。散歩は最初は残業のある土曜日だけでしたが、その後は平日にも出かけるようになりました。シャオニンさんは、このストレス解消法を合理的な「釣り」だと考えている。とにかく、ワークステーションにいる間は何もできませんでした。 「そうしないと、状況が悪くなるよ。」爆弾が説明してくれた。現在、彼は上海で働いています。平日のティータイムにはビルを出て川の堤防に沿って商店街まで歩いた。彼がかかった最長の旅は2時間かかった。市場環境は日々変化しており、ゲームの規模は徐々に拡大しており、チームの規模は簡単に数百人、数千人に達することがあります。ゲームの開発"
+    },
+    "en": {
+     "title": "The source of stress cannot be eliminated. Game practitioner: I think it is better to escape.",
+     "summary": "When things are piled up there but they just don’t want to do them, they will feel: “It’s time to leave the workstation and walk away.” Xiao Ning once worked as a game copywriter and planner in a second-tier city and was also an outsourcer. When he was stressed, he would go downstairs with his headphones on and just walk around the campus without thinking about anything. One lap is not enough, you have to walk several laps. He would walk for 20 minutes and then go back, stay at the workstation for a while, and then go back for a walk. At first, he only went for walks on Saturdays when he was working overtime, and later he also went out on weekdays. Xiao Ning regards this way of relieving stress as a reasonable \"fishing\". Anyway, he couldn't do anything while staying at his workstation. \"Otherwise, it will get bad.\" Bomb explained. Now he works in Shanghai. During tea time on a weekday, he would walk out of the building and walk along the river embankment to the shopping district. The longest trip he took took two hours. The market environment is changing with each passing day, the size of games is gradually expanding, and the team size can easily reach hundreds or thousands of people. The development of a game"
+    }
+   }
+  },
+  {
+   "id": "5c3499efefae",
+   "title": "触乐夜话：拉斯维加斯不完全游记",
+   "url": "http://www.chuapp.com/article/291863.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-23T19:05:00+08:00",
+   "summary": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 不赌博不就是在赌自己输吗（图/小罗） 我现在所在的，是美国西南部莫哈韦沙漠腹地，一座由霓虹与筹码堆出来的奇迹之城。这里被称为“世界娱乐之都”，也被叫做“罪恶之城”。对于游戏玩家来说，它还有另一个熟悉的身份：这里正是《辐射：新维加斯》和《GTA：圣安地列斯》的现实原型。 你或许没有来过这里，但很难没听说过它的名字。欢迎收看本期触乐夜话，这一次，我们要聊的就是这座以纸醉金迷为代名词的城市——拉斯维加斯。 模仿了一下我平时很喜欢看的旅行博主的开场白 我是12月初受邀前往拉斯维加斯的。为什么现在才写快2周前的拉斯维加斯？因为夜话排期就是如此安排的。 ",
+   "i18n": {
+    "ja": {
+     "title": "Night Talk: ラスベガス未完の旅日記",
+     "summary": "Tu Le は夜に、くだらない話、幽霊の話、ゲームに関する新しいことなどを毎日話します。ギャンブルをしなければ、負けることに賭けていることになります。 （写真／ロナウド） 私が今いる場所は、米国南西部のモハーベ砂漠の中心部、ネオンとチップでできた奇跡の街です。 「世界のエンターテイメントの中心地」として知られ、また「シンシティ」としても知られています。ゲーマーにとっては、これにはもう 1 つのおなじみのアイデンティティもあります。それは、「Fallout: New Vegas」と「GTA: San Andreas」の現実のプロトタイプです。ここに行ったことはないかもしれませんが、その名前を聞いたことがないのは難しいでしょう。今号のTouche Night Talkへようこそ。今回は、人生と富の代名詞であるこの都市、ラスベガスについてお話します。普段好んで読んでいる旅行ブロガーさんの冒頭の言葉を真似してみました。 12月初旬にラスベガスに招待されました。なぜ今、ほぼ 2 週間前のラスベガスについて書いているのでしょうか?夜のチャットのスケジュールはこのように組まれているからです。"
+    },
+    "en": {
+     "title": "Night Talk: An Incomplete Travel Diary of Las Vegas",
+     "summary": "Tu Le talks at night, talking nonsense, ghost things, and new things related to games every day. If you don’t gamble, you’re just betting that you’ll lose. (Photo/Ronaldo) Where I am now is in the heart of the Mojave Desert in the southwestern United States, a city of miracles made of neon lights and chips. It is known as the \"Entertainment Capital of the World\" and also known as \"Sin City\". For gamers, it also has another familiar identity: it is the real-life prototype for \"Fallout: New Vegas\" and \"GTA: San Andreas\". You may not have been here, but it’s hard not to have heard of its name. Welcome to this issue of Touche Night Talk. This time, we are going to talk about this city synonymous with life and wealth—Las Vegas. I imitated the opening remarks of a travel blogger I usually like to read. I was invited to Las Vegas in early December. Why am I only writing about Las Vegas almost 2 weeks ago now? Because this is how the night chat schedule is arranged."
+    }
+   }
+  },
+  {
+   "id": "64de35c0263f",
+   "title": "在拉斯维加斯，千人公开赛成了一场玩家的嘉年华",
+   "url": "http://www.chuapp.com/article/291866.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-23T14:20:00+08:00",
+   "summary": "拉斯维加斯，一座向来不缺热闹的城市。 刚下飞机，航站楼里一排排亮着灯的老虎机就已经出现在眼前。沿着拉斯维加斯大道，大大小小的酒店、霓虹灯牌和各式娱乐设施共同构成了这座城市独特的景象。 这座建在沙漠里的城市，习惯把运气与博弈摆在最显眼的地方。把一场同样讲究刷新概率与临场决策的比赛放在这里举办，倒显得格外契合。 受拳头邀请，我在12月中旬来到拉斯维加斯，现场报道今年的《英雄联盟：云顶之弈》（后文简称云顶之弈）拉斯维加斯公开赛。2023年首届公开赛在这里举办，此后赛事先后来到澳门和巴黎，今年时隔3年重返拉斯维加斯。 刚抵达拉斯维加斯时，我在Uber上和司机闲聊，随口提起自己此行的目的。司机听完笑了笑",
+   "i18n": {
+    "ja": {
+     "title": "ラスベガスでは、サウザンド プレーヤーズ オープンがプレーヤーたちのカーニバルとなっています",
+     "summary": "ラスベガスは、常に刺激に欠ける街です。飛行機を降りると、すでにターミナル内のライトが点灯したスロットマシンの列が目の前にありました。ラスベガス ストリップ沿いには、大小のホテル、ネオンサイン、さまざまなエンターテイメント施設が一体となって、この街に独特の景観を作り出しています。砂漠に築かれたこの都市は、最も目立つ場所に運とゲームを置くことに慣れています。特にリフレッシュ確率やその場の判断も重視したゲームをここで開催するのがふさわしいと思われる。ライアットゲームズ様からのお誘いで、今年の『リーグ・オブ・レジェンド：チームファイト タクティクス』（以下、チームファイト タクティクス）ラスベガス・オープンを生レポートするため、12月中旬にラスベガスに来ました。最初の全英オープンは 2023 年にここで開催されます。それ以来、イベントはマカオとパリで開催されています。今年は3年ぶりにラスベガスに戻ってきます。初めてラスベガスに到着したとき、Uber で運転手と会話をしていて、何気なく旅行の目的について話しました。それを聞いて運転手は微笑んだ"
+    },
+    "en": {
+     "title": "In Las Vegas, the Thousand Players Open has become a carnival for players",
+     "summary": "Las Vegas is a city that never lacks excitement. As soon as I got off the plane, rows of slot machines with lights on in the terminal were already in front of me. Along the Las Vegas Strip, large and small hotels, neon signs and various entertainment facilities together create a unique scene in this city. This city built in the desert is accustomed to putting luck and gaming in the most conspicuous place. It seems particularly fitting to hold a game here that also pays attention to refresh probability and on-the-spot decision-making. Invited by Riot Games, I came to Las Vegas in mid-December to report live on this year’s “League of Legends: Teamfight Tactics” (hereinafter referred to as Teamfight Tactics) Las Vegas Open. The first Open will be held here in 2023. Since then, the event has been to Macau and Paris. This year, it returns to Las Vegas after three years. When I first arrived in Las Vegas, I was chatting with the driver in Uber and casually mentioned the purpose of my trip. The driver smiled after hearing this"
+    }
+   }
+  },
+  {
+   "id": "3779a4e30ab0",
+   "title": "触乐夜话：遇见一只“小比噶”",
+   "url": "http://www.chuapp.com/article/291864.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-22T19:05:00+08:00",
+   "summary": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 这张图一定包含了私人恩怨！三花好~（图/小罗） 大概两个月前，我在骑车回家的路上偶遇了一只小猫，远远看去，白色的它在路边像一片雪飘过去了。我便停下车倒回去看，这才发现是一只小三花。然后我把它带回了家。 路边的小三花 那段时间，其实我一直想领养一只小猫，尤其是小黑猫。今年6月，在家里的猫老大托帕离开的时候，护士询问我们：“希望托帕转生成什么样？”我不假思索地回答道：“小黑猫。”等回过神来，我才在想：“为什么不说简州长毛猫（托帕的猫咪身份）呢？”但后来我和家人商量后觉得，我们养过一只这样的猫就好。但是，从何寻找小黑猫呢？刚刚领养了小猫的陈静老师向",
+   "i18n": {
+    "ja": {
+     "title": "チュレ・ナイト・トーク：「リトル・ビガ」との出会い",
+     "summary": "Tu Le は夜に、くだらない話、幽霊の話、ゲームに関する新しいことなどを毎日話します。この写真には個人的な恨みが含まれているに違いありません!サンファハオ〜（写真／Xiao Luo） ２か月ほど前、自転車で帰宅途中に子猫に出会いました。遠くから見ると、道端を雪のように漂う白い子猫のように見えました。車を止めてバックして見てみると、それは小さな三毛猫であることがわかりました。それから私はそれを家に持ち帰りました。道路上の小さな三花 その頃、私は実はずっと子猫、特に小さな黒猫を飼いたいと思っていました。今年の6月、飼い猫のトパが旅立ったとき、看護師は私たちに「トパにはどんな生まれ変わりをさせたいですか？」と尋ねました。私は何も考えずに「小さな黒猫です」と答えました。我に返ったとき、「なぜ単純な長毛猫（トパの猫の正体）について言及しないのだろうか？」と思いました。でも、家族と話し合った結果、私たちはこのまま猫を育ててしまったのだと感じました。でも、小さな黒猫はどこで見つけられるのでしょうか？子猫を引き取ったばかりのチェン・ジン教師は、次のように感謝の気持ちを表した。"
+    },
+    "en": {
+     "title": "Chule Night Talk: Meeting a \"Little Biga\"",
+     "summary": "Tu Le talks at night, talking nonsense, ghost things, and new things related to games every day. This picture must contain personal grudges! Sanhuahao~ (Photo / Xiao Luo) About two months ago, I met a kitten on the way home by bicycle. From a distance, it looked like a white kitten drifting by the roadside like a piece of snow. I stopped the car and backed up to take a look, and then I realized it was a small calico. Then I took it home. Little Sanhua on the Road During that time, I actually always wanted to adopt a kitten, especially a little black cat. In June of this year, when the family cat Topa left, the nurse asked us: \"What kind of reincarnation do we want Topa to be?\" I replied without thinking: \"Little black cat.\" When I came to my senses, I thought: \"Why not mention the simple long-haired cat (Topa's cat identity)?\" But after discussing it with my family, I felt that we had just raised a cat like this. But where to find the little black cat? Teacher Chen Jing, who just adopted a kitten, expressed her gratitude to"
+    }
+   }
+  },
+  {
+   "id": "2dc2a02a4d6d",
+   "title": "不到40人、3000万成本，当一家AVG团队偏要挑战3D RPG",
+   "url": "http://www.chuapp.com/article/291850.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-22T19:05:00+08:00",
+   "summary": "“从做游戏PV到现在做第三款游戏，你们觉得自己从未改变的部分是什么？” “不变的是要赚钱。” 对面答案抛得太快，让我有些惊讶。我原本以为会获得一个相对理想主义的回答，没想到却如此实际。我眼前的人是谣，成都异美科技的研发负责人，在新作《卫青传》里任主策划一职。面对我短暂的沉默，他有些好笑地强调：“开公司、做产品不是为了赚钱，是为了什么梦想吗？” 不过，他们制作游戏的路径，看起来却没那么实际。成都异美在2020年成立，从前叫红茶Games，核心成员来自同人社团二维镜像。从2021年起，他们在3年内推出了硬派+黑色幽默风格的《海沙风云》和双女主文字冒险游戏《梦灯花》。近日，在12月中旬，他们又曝光了",
+   "i18n": {
+    "ja": {
+     "title": "40 人未満、コスト 3,000 万の AVG チームが 3D RPG に挑戦したい",
+     "summary": "「ゲームPVを作ってから3作目を作るまで、ずっと変わっていないことは何だと思いますか？」 「変わらないのはお金を稼ぐことだ。」あまりにも早く答えが出たので少し驚きました。当初は比較的理想的な答えが得られるだろうと思っていましたが、これほど現実的であるとは予想していませんでした。目の前にいるのは、新作『The Legend of Wei Qing』のチーフプランナーを務める成都宜美科技の研究開発責任者、ユアン氏だ。私のしばしの沈黙に直面して、彼は面白おかしくこう強調した。「会社を開いたり、製品を作ったりするのは、お金を稼ぐためではなく、夢のためではないでしょうか？」しかし、彼らのゲーム制作への道はそれほど現実的ではないようです。 Chengdu Yimei は 2020 年に設立され、以前は Black Tea Games として知られており、その中心メンバーはファンクラブの 2 次元ミラーから来ています。 2021年からはハードコア＋ブラックユーモアスタイルの『海沙風雲』とダブルヒロインテキストアドベンチャーゲーム『鄧登華』を3年以内にリリースする予定だ。最近、12月中旬に再び暴露されました。"
+    },
+    "en": {
+     "title": "With less than 40 people and a cost of 30 million, an AVG team wants to challenge 3D RPG",
+     "summary": "\"From making game PV to now making the third game, what do you think has never changed?\" \"The one thing that hasn't changed is making money.\" The answer was given so quickly that I was a little surprised. I originally thought I would get a relatively idealistic answer, but I didn't expect it to be so practical. The person in front of me is Yuan, the head of research and development at Chengdu Yimei Technology, who serves as the chief planner of the new work \"The Legend of Wei Qing\". Facing my brief silence, he emphasized somewhat amusingly: \"Opening a company and making products is not for making money, but for some dream?\" However, their path to making games does not seem that practical. Chengdu Yimei was established in 2020, formerly known as Black Tea Games, and its core members come from the two-dimensional mirror of the fan club. Starting from 2021, they will launch the hardcore + black humor style \"Haisha Fengyun\" and the dual heroine text adventure game \"Deng Denghua\" within 3 years. Recently, in mid-December, they exposed it again"
+    }
+   }
+  },
+  {
+   "id": "deb3c4a04459",
+   "title": "UGA2026游戏大赏线上投票正式开启！投票即抽 PS5 等近千份好礼",
+   "url": "http://www.chuapp.com/article/291865.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-22T18:00:06+08:00",
+   "summary": "由多家中国游戏媒体联合主办、面向中国玩家的游戏大奖——UGA游戏大赏2026（Ultra Game Awards 2026），线上投票今日正式开启。 ■ 三大赛道 21 个奖项，年度归属由玩家定夺 本届UGA2026线上投票共设立 21 个奖项，覆盖年度游戏赛道、独立游戏赛道与玩家之声三大赛道，汇聚海内外知名厂商、开发者、行业伙伴与 20 余家核心游戏媒体，共同见证属于中国玩家的年度评选。 ■ 三重福利活动连轴开启，近千份好礼回馈玩家 活动期间，多家硬件、外设与游戏品牌联袂助阵，准备了 PS5 主机、人体工学椅、多款热门联名外设与海量实用好礼。除参与线上投票即可解锁的投票抽奖外，颁奖典礼前还将",
+   "i18n": {
+    "ja": {
+     "title": "UGA2026 Game Awards のオンライン投票が正式に開始されました!投票して PS5 やその他約 1,000 のギフトを獲得しましょう",
+     "summary": "中国の複数のゲームメディアが共同主催する中国プレイヤー向けのゲーム賞「UGA Game Awards 2026（Ultra Game Awards 2026）」のオンライン投票が本日正式に開始された。 ■ 3 つの主要トラックに 21 の賞があり、年間の貢献はプレーヤーによって決定されます。今回のUGA2026オンライン投票では、年間ゲームトラック、インディペンデントゲームトラック、プレイヤーの声の3大トラックを対象に、計21の賞が設けられました。国内外の有名メーカー、開発者、業界パートナー、20以上のコアゲームメディアが一堂に会し、毎年恒例の中国プレイヤーの選考を目撃します。 ■ トリプル福利厚生イベントが開始され、約 1,000 個のギフトがプレイヤーに還元されます。イベント期間中、多くのハードウェア、周辺機器、ゲーム ブランドが協力し、PS5 本体、人間工学に基づいた椅子、さまざまな人気の共同ブランド周辺機器、および多数の実用的なギフトを用意しました。インターネット投票に参加すると解放される投票くじのほか、"
+    },
+    "en": {
+     "title": "UGA2026 Game Awards online voting officially opens! Vote to win a PS5 and nearly a thousand other gifts",
+     "summary": "Online voting for the UGA Game Awards 2026 (Ultra Game Awards 2026), a game award for Chinese players jointly sponsored by a number of Chinese game media, officially opened today. ■ There are 21 awards in three major tracks, and the annual attribution is determined by the players. This UGA2026 online voting has established a total of 21 awards, covering the three major tracks of the annual game track, the independent game track and the voice of players. It brings together well-known manufacturers, developers, industry partners and more than 20 core game media at home and abroad to witness the annual selection of Chinese players. ■ A triple welfare event is launched, with nearly a thousand gifts given back to players. During the event, a number of hardware, peripheral and game brands joined hands to help, preparing PS5 consoles, ergonomic chairs, a variety of popular co-branded peripherals and a large number of practical gifts. In addition to the voting lottery that can be unlocked by participating in online voting, there will also be"
+    }
+   }
+  },
+  {
+   "id": "5eb0838b7df7",
+   "title": "创造全球销量纪录之后，《盛世天下》总制作人Demi频频 “走错片场”？",
+   "url": "http://www.chuapp.com/article/291862.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-21T23:20:00+08:00",
+   "summary": "在《南风窗》社会价值年度盛典上，《盛世天下》总制作人单米（Demi）荣获“年度游戏制作人”。据悉，这是《南风窗》首次颁发“年度游戏制作人”荣誉，也是游戏、互动影视品类首次登上社会价值年度盛典。 当一部单机互动影视作品主线故事尘埃落定，它为什么还能持续吸引圈外新玩家入局，不断向外生长？答案藏在作品最核心的设计里：它不再单向交付既定剧情，而是把“命运的主体性”和“故事的解释权”完整交还给玩家。 12月19日，《南风窗》社会价值年度盛典现场，《盛世天下》总制作人单米（Demi）缓步上台，捧起了“年度游戏制作人”奖杯。同台领奖的，还有年度作家冯唐、年度思想者何怀宏、年度科学家马兆远、年度科普专家王一、",
+   "i18n": {
+    "ja": {
+     "title": "「ゴールデン・エイジ」のチーフ・プロデューサーであるデミは、世界的なセールス記録を樹立した後、頻繁に「間違ったセットに行った」？",
+     "summary": "「Nanfengchuang」の毎年恒例の社会価値式典で、「Prosperous World」のチーフプロデューサーであるデミ氏が「ゲームプロデューサーオブザイヤー」を受賞しました。報道によると、「Nanfengchuang」が「今年のゲームプロデューサー」の栄誉を受賞したのは今回が初めてで、ゲームとインタラクティブ映画・テレビ部門が年次社会価値授賞式に登場したのも初めてだという。独立したインタラクティブな映画やテレビ作品のメインストーリーが決着したのに、なぜ業界外から新たなプレーヤーを引きつけ、外へ向けて成長し続けることができるのでしょうか?答えは作品の核となるデザインにあります。確立されたプロットを一方向に伝えるのではなく、「運命の主観」と「ストーリーを解釈する権利」を完全にプレイヤーに返します。 12月19日、「Nan Feng Chuang」の年次社会価値式典で、「Prosperous World」のチーフプロデューサーであるデミ氏がゆっくりとステージに上がり、「ゲームプロデューサー・オブ・ザ・イヤー」のトロフィーを獲得した。同じステージでこの賞を受賞したのは、今年の作家賞の馮唐、今年の思想家、何懐紅、今年の科学者馬昭遠、今年の科学普及専門家、王毅、"
+    },
+    "en": {
+     "title": "After setting a global sales record, Demi, the chief producer of \"The Golden Age\" frequently \"went to the wrong set\"?",
+     "summary": "At the annual social value ceremony of \"Nanfengchuang\", Demi, the chief producer of \"Prosperous World\", won the \"Game Producer of the Year\". It is reported that this is the first time that \"Nanfengchuang\" has awarded the honor of \"Game Producer of the Year\", and it is also the first time that the game and interactive film and television categories have appeared in the annual social value ceremony. When the main story of a stand-alone interactive film and television work has been settled, why can it continue to attract new players from outside the industry and continue to grow outwards? The answer lies in the core design of the work: it no longer delivers the established plot in one direction, but completely returns the \"subjectivity of fate\" and \"the right to interpret the story\" to the players. On December 19, at the annual social value ceremony of \"Nan Feng Chuang\", Demi, the chief producer of \"Prosperous World\", slowly came on stage and won the \"Game Producer of the Year\" trophy. Also receiving the award on the same stage were Writer of the Year Feng Tang, Thinker of the Year He Huaihong, Scientist of the Year Ma Zhaoyuan, Science Popularization Expert of the Year Wang Yi,"
+    }
+   }
+  },
+  {
+   "id": "27112485db49",
+   "title": "触乐夜话：精神病狼人杀",
+   "url": "http://www.chuapp.com/article/291861.html",
+   "source": "触乐",
+   "category": "game",
+   "lang": "zh",
+   "weight": 7,
+   "published": "2026-12-21T23:20:00+08:00",
+   "summary": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 The World！发动！（图/小罗） 历时两周，我终于磨磨唧唧打完了《异病侦探》。倒不是说这游戏不好玩，反而是让我生出一股“得抽空匀一个周末来专门打通它”的冲动，但众所周知计划赶不上变化，越是如此规划，越是容易走形。所以最后也只是抽片刻闲暇来断断续续体验它。 《异病侦探》的官方介绍说，这是一款融合“认知障碍”与“本格推理”的解谜游戏。认知障碍在本作中体现为“异能”，即可以作用于自身也可以扩大范围作用于他人的特殊能力，再加上鲜明的群像刻画与悬疑推理元素，很难不联想到《弹丸论破》及相关作品。 但和《弹丸论破》不同的是，本作对异能的开发更深入 第",
+   "i18n": {
+    "ja": {
+     "title": "Touch Le Night Talk: 精神異常者狼殺",
+     "summary": "Tu Le は夜に、くだらない話、幽霊の話、ゲームに関する新しいことなどを毎日話します。世界！打ち上げ！ （写真／ロナウジーニョ） ２週間の苦労の末、ようやく『奇病探偵』が完成しました。このゲームが面白くないわけではありませんが、「週末丸々かけてクリアしたい」という衝動に駆られました。しかし、誰もが知っているように、計画は変化に追いつくことができません。計画を立てれば立てるほど、体調が崩れやすくなります。それで結局、ほんの少しの暇をとって断続的に体験することにした。 『探偵奇病』の公式紹介文には、「認知障害」と「個人の推理」を組み合わせたパズルゲームであると記載されています。認知障害は、自分自身に影響を与えたり、他者に影響を与える範囲を拡大したりする特別な能力である「力」として本作に反映されています。特徴的な群像やサスペンス推理要素も相まって、『ダンガンロンパ』やその関連作品を思い出さずにはいられません。ただし、『ダンガンロンパ』とは異なり、本作では能力の育成がより深くなっている。"
+    },
+    "en": {
+     "title": "Touch Le Night Talk: Psychotic Werewolf Killing",
+     "summary": "Tu Le talks at night, talking nonsense, ghost things, and new things related to games every day. The World! launch! (Photo / Ronaldinho) After two weeks of hard work, I finally finished \"Detective of Strange Diseases\". It’s not that this game isn’t fun, but it gave me the urge to “spend a whole weekend to finish it.” But as we all know, plans can’t keep up with changes. The more you plan, the easier it is to go out of shape. So in the end I just took a few moments of leisure to experience it intermittently. The official introduction of \"Detective Strange Disease\" states that this is a puzzle game that combines \"cognitive impairment\" and \"individual reasoning\". Cognitive impairment is reflected in this work as \"powers\", which are special abilities that can affect oneself or expand the scope to affect others. Coupled with the distinctive group portraits and suspense reasoning elements, it is difficult not to think of \"Danganronpa\" and related works. But unlike \"Danganronpa\", this game develops abilities more deeply."
+    }
+   }
+  },
+  {
+   "id": "7710aba54833",
+   "title": "【今日更新】一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活",
+   "url": "https://bgm.tv/subject/536270",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【本日の更新】 目が覚めたら最強の装備と宇宙船を持っていました。自分の一戸建てを目標に、傭兵として自由に生きていくことにした。"
+    },
+    "en": {
+     "title": "[Today’s update] When I woke up, I had the most powerful equipment and a spaceship. I decided to live freely as a mercenary with my own single-family building as the goal."
+    }
+   }
+  },
+  {
+   "id": "4d161423cd72",
+   "title": "【今日更新】青之箱 第二季",
+   "url": "https://bgm.tv/subject/548156",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【本日の更新】ブルーボックス シーズン2"
+    },
+    "en": {
+     "title": "【Today’s Update】Blue Box Season 2"
+    }
+   }
+  },
+  {
+   "id": "d221896e8579",
+   "title": "【今日更新】我的幸福婚姻 特别篇",
+   "url": "https://bgm.tv/subject/551304",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【本日更新】わたしの幸せな結婚 特別編"
+    },
+    "en": {
+     "title": "【Today’s Update】My Happy Marriage Special Chapter"
+    }
+   }
+  },
+  {
+   "id": "d33df9cf064f",
+   "title": "【今日更新】青之芦苇 第二季",
+   "url": "https://bgm.tv/subject/555605",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【本日の更新】グリーンリード シーズン2"
+    },
+    "en": {
+     "title": "【Today’s Update】Green Reed Season 2"
+    }
+   }
+  },
+  {
+   "id": "62c73d6451db",
+   "title": "【今日更新】杀手旅店 第二季",
+   "url": "https://bgm.tv/subject/589775",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【本日更新】キラーホテル シーズン2"
+    },
+    "en": {
+     "title": "【Today’s Update】Killer Hotel Season 2"
+    }
+   }
+  },
+  {
+   "id": "f3d7b99515b6",
+   "title": "【今日更新】极致软弱千金小姐，不小心答应了精明未婚夫的赌局",
+   "url": "https://bgm.tv/subject/596771",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【本日の更新】極度の弱気な金持ちのお嬢様が、うっかり辣腕の婚約者の賭けに乗ってしまった。"
+    },
+    "en": {
+     "title": "[Today’s update] The extremely weak rich lady accidentally agreed to the bet of her shrewd fiancé."
+    }
+   }
+  },
+  {
+   "id": "53d63c44dc6d",
+   "title": "【今日更新】大叔喜欢可爱小玩意",
+   "url": "https://bgm.tv/subject/605533",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【本日の更新】おじさんはかわいい雑貨がお好き"
+    },
+    "en": {
+     "title": "【Today’s update】Uncle likes cute gadgets"
+    }
+   }
+  },
+  {
+   "id": "13cfb797dde9",
+   "title": "【今日更新】和没有信徒的女神大人一起攻略异世界",
+   "url": "https://bgm.tv/subject/621073",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【本日更新】信者のいない女神と異世界を冒険"
+    },
+    "en": {
+     "title": "[Today’s update] Explore a different world with the goddess who has no believers"
+    }
+   }
+  },
+  {
+   "id": "65d05016a5eb",
+   "title": "【今日更新】龙珠超 比鲁斯",
+   "url": "https://bgm.tv/subject/623249",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【本日更新】ドラゴンボール超 ビルス"
+    },
+    "en": {
+     "title": "【Today’s Update】Dragon Ball Super Beerus"
+    }
+   }
+  },
+  {
+   "id": "72e35fe41941",
+   "title": "【今日更新】黑暗召唤师在地下恋爱中",
+   "url": "https://bgm.tv/subject/630160",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【本日更新】ダークサマナーはアンダーグラウンドで恋をする"
+    },
+    "en": {
+     "title": "[Today’s update] The Dark Summoner is in love underground"
+    }
+   }
+  },
+  {
+   "id": "e6514c9fef6a",
+   "title": "【今日更新】肥志百科 第15季",
+   "url": "https://bgm.tv/subject/632817",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【本日の更新】デブ大百科 シーズン15"
+    },
+    "en": {
+     "title": "[Today’s update] Fat Encyclopedia Season 15"
+    }
+   }
+  },
+  {
+   "id": "57bc23dc930b",
+   "title": "【今日更新】魔法姐妹露露特莉莉 第2部分",
+   "url": "https://bgm.tv/subject/634210",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【本日更新】マジカルシスター ルルット・リリィ その２"
+    },
+    "en": {
+     "title": "【Today’s Update】Magical Sister Lulut Lily Part 2"
+    }
+   }
+  },
+  {
+   "id": "15210421429d",
+   "title": "【今日更新】啵普与帕噗与珀尔嗒",
+   "url": "https://bgm.tv/subject/635258",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【本日の更新】ポップとパプとペルタ"
+    },
+    "en": {
+     "title": "【Today’s Update】Pop and Papu and Pelta"
+    }
+   }
+  },
+  {
+   "id": "9ab617b83b12",
+   "title": "【今日更新】战车椅子",
+   "url": "https://bgm.tv/subject/636023",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【本日の更新】チャリオットチェア"
+    },
+    "en": {
+     "title": "【Today’s Update】Chariot Chair"
+    }
+   }
+  },
+  {
+   "id": "731ffdcf9746",
+   "title": "【今日更新】来自远方",
+   "url": "https://bgm.tv/subject/636058",
+   "source": "Bangumi 每日放送",
+   "category": "anime",
+   "lang": "zh",
+   "weight": 6,
+   "published": "2026-12-27T09:13:04+08:00",
+   "summary": "",
+   "i18n": {
+    "ja": {
+     "title": "【今日の更新】遠方からお越しの皆様"
+    },
+    "en": {
+     "title": "【Today’s update】Coming from afar"
+    }
+   }
+  },
+  {
+   "id": "0d97b6eb1aed",
+   "title": "【今日放送 22:00】ブラッククローバー 第2期 第13集",
+   "url": "https://anilist.co/anime/195604",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日22:00播出】黑色五叶草第二季第13集"
+    },
+    "en": {
+     "title": "[Broadcast today 22:00] Black Clover Season 2 Episode 13"
+    }
+   }
+  },
+  {
+   "id": "48f6effc4587",
+   "title": "【今日放送 22:30】#ゾンビさがしてます 第12集",
+   "url": "https://anilist.co/anime/199007",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日22:30播出】#寻找僵尸第12集"
+    },
+    "en": {
+     "title": "[Broadcast today 22:30] #Looking for zombies Episode 12"
+    }
+   }
+  },
+  {
+   "id": "f6e4d3ef914d",
+   "title": "【今日放送 22:45】恐怖コレクター 第12集",
+   "url": "https://anilist.co/anime/203473",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日22:45播出】恐怖收藏家Vol. 12"
+    },
+    "en": {
+     "title": "[Broadcast today 22:45] Horror Collector Vol. 12"
+    }
+   }
+  },
+  {
+   "id": "2d8eeb3d3b28",
+   "title": "【今日放送 23:30】生徒会にも穴はある！ 第12集",
+   "url": "https://anilist.co/anime/191656",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日23:30播出】学生会也有漏洞！第12卷"
+    },
+    "en": {
+     "title": "[Broadcast today 23:30] There are holes in the student council too! Volume 12"
+    }
+   }
+  },
+  {
+   "id": "5685d99f4698",
+   "title": "【今日放送 06:00】おでかけ子ザメ シーズン2 第38集",
+   "url": "https://anilist.co/anime/204269",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日06:00播出】鲨鱼宝宝出游第2季第38集"
+    },
+    "en": {
+     "title": "[Broadcast today 06:00] Outing Baby Shark Season 2 Episode 38"
+    }
+   }
+  },
+  {
+   "id": "d9ebbb385a3e",
+   "title": "【今日放送 06:00】ゆるゆる図鑑 第13集",
+   "url": "https://anilist.co/anime/213298",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日06:00播出】Yuruyuru图画书第13卷"
+    },
+    "en": {
+     "title": "[Broadcast today 06:00] Yuruyuru Picture Book Volume 13"
+    }
+   }
+  },
+  {
+   "id": "821ff0117ca0",
+   "title": "【今日放送 06:00】タヌキとキツネ 第13集",
+   "url": "https://anilist.co/anime/218011",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日06:00播出】浣熊与狐狸Vol. 13"
+    },
+    "en": {
+     "title": "[Broadcast today 06:00] Raccoon and Fox Vol. 13"
+    }
+   }
+  },
+  {
+   "id": "52b6607cc9f4",
+   "title": "【今日放送 07:00】コウペンちゃん 第90集",
+   "url": "https://anilist.co/anime/185646",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "[今天07:00播出] Koupen-chan 第90集"
+    },
+    "en": {
+     "title": "[Broadcast today 07:00] Koupen-chan Episode 90"
+    }
+   }
+  },
+  {
+   "id": "6c539b109ae0",
+   "title": "【今日放送 07:30】名探偵プリキュア！ 第47集",
+   "url": "https://anilist.co/anime/202957",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日07:30播出】名侦探光之美少女！第47卷"
+    },
+    "en": {
+     "title": "[Broadcast today 07:30] Detective Precure! Volume 47"
+    }
+   }
+  },
+  {
+   "id": "2ff00b61856f",
+   "title": "【今日放送 08:16】ぷにるんず ぷに４ 第13集",
+   "url": "https://anilist.co/anime/216860",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日播出08:16】Punirunzu Puni 4 第13集"
+    },
+    "en": {
+     "title": "[Broadcast today 08:16] Punirunzu Puni 4 Episode 13"
+    }
+   }
+  },
+  {
+   "id": "f43d5b43072e",
+   "title": "【今日放送 08:30】おねがいアイプリ 第39集",
+   "url": "https://anilist.co/anime/206523",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日08:30播出】Onegai Ipuri 第39集"
+    },
+    "en": {
+     "title": "[Broadcast today 08:30] Onegai Ipuri Episode 39"
+    }
+   }
+  },
+  {
+   "id": "3300e91c9a42",
+   "title": "【今日放送 09:00】ポップパップポルターズ 第12集",
+   "url": "https://anilist.co/anime/217787",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "[今日09:00播出] Pop Pup Porters Vol. 1 12"
+    },
+    "en": {
+     "title": "[Broadcast today 09:00] Pop Pup Porters Vol. 12"
+    }
+   }
+  },
+  {
+   "id": "26b045e415c3",
+   "title": "【今日放送 10:00】武神主宰 大威篇 第437集",
+   "url": "https://anilist.co/anime/155723",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日10:00播出】步金主持戴维篇第437卷"
+    },
+    "en": {
+     "title": "[Broadcast today 10:00] Bujin Presiding Daiwei Chapter Volume 437"
+    }
+   }
+  },
+  {
+   "id": "e88c81e88174",
+   "title": "【今日放送 10:00】光阴之外2 第28集",
+   "url": "https://anilist.co/anime/213356",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日10:00播出】公园之街2 第28集"
+    },
+    "en": {
+     "title": "[Broadcast today 10:00] Kouen no Gai 2 Episode 28"
+    }
+   }
+  },
+  {
+   "id": "64c43bae3a75",
+   "title": "【今日放送 10:00】武动乾坤 第7季 第7集",
+   "url": "https://anilist.co/anime/206215",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日10:00播出】武侠第七季第7集"
+    },
+    "en": {
+     "title": "[Broadcast today 10:00] Martial Arts Season 7 Episode 7"
+    }
+   }
+  },
+  {
+   "id": "ebc944a98a14",
+   "title": "【今日放送 15:30】アオのハコ Season２ 第12集",
+   "url": "https://anilist.co/anime/189123",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日15:30播出】青之箱第2季第12集"
+    },
+    "en": {
+     "title": "[Broadcast today 15:30] Ao no Hako Season 2 Episode 12"
+    }
+   }
+  },
+  {
+   "id": "d654eab55d79",
+   "title": "【今日放送 16:00】夜桜さんちの大作戦 第2期 第2クール 第12集",
+   "url": "https://anilist.co/anime/213657",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日16:00播出】夜樱家族的大作线第2季第2季第12集"
+    },
+    "en": {
+     "title": "[Broadcast today 16:00] Yozakura Family's Daisakusen 2nd season 2nd season Episode 12"
+    }
+   }
+  },
+  {
+   "id": "0074723f7de0",
+   "title": "【今日放送 16:30】ダイヤのA actⅡ -Second Season- 第2クール 第12集",
+   "url": "https://anilist.co/anime/213658",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日16:30播出】钻石王牌第二幕-第二季- 第二季卷. 12"
+    },
+    "en": {
+     "title": "[Broadcast today 16:30] Ace of Diamond actⅡ -Second Season- 2nd season Vol. 12"
+    }
+   }
+  },
+  {
+   "id": "ff55750da6e6",
+   "title": "【今日放送 17:00】ホロのぐらふぃてぃ 第398集",
+   "url": "https://anilist.co/anime/118123",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日17:00播出】全息涂鸦第398集"
+    },
+    "en": {
+     "title": "[Broadcast today 17:00] Holo no Graffiti Episode 398"
+    }
+   }
+  },
+  {
+   "id": "34318c5a5d84",
+   "title": "【今日放送 17:00】スピリットサークル 第1集",
+   "url": "https://anilist.co/anime/219548",
+   "source": "AniList 放送表",
+   "category": "anime",
+   "lang": "ja",
+   "weight": 6,
+   "published": "2026-12-27T09:13:03+08:00",
+   "summary": "",
+   "i18n": {
+    "zh": {
+     "title": "【今日17:00播出】灵环第1卷"
+    },
+    "en": {
+     "title": "[Broadcast today 17:00] Spirit Circle Volume 1"
+    }
+   }
+  },
+  {
+   "id": "a5c4b56da575",
+   "title": "拭くだけでメガネがくもらない「幸せなくもらないメガネふき」の効果を検証してみた",
+   "url": "https://gigazine.net/news/20261227-shiawase-glasses-cross/",
+   "source": "GIGAZINE",
+   "category": "general",
+   "lang": "ja",
+   "weight": 5,
+   "published": "2026-12-27T09:00:00+08:00",
+   "summary": "「幸せなくもらないメガネふき」はメガネを拭くだけでくもり止め効果を付与できる便利グッズです。GIGAZINE冬のプレゼント大放出企画の景品として提供してもらったので、実際に使って効果を確かめてみました。続きを読む...",
+   "i18n": {
+    "zh": {
+     "title": "我们测试了“快乐防雾眼镜擦拭巾”的有效性，只需擦拭即可防止眼镜起雾。",
+     "summary": "“快乐防雾眼镜擦”是一款只需擦拭眼镜即可起到防雾效果的便利物品。我收到它作为 GIGAZINE 冬季礼物发布项目的奖品，所以我实际上尝试使用它，看看它的效果如何。阅读更多..."
+    },
+    "en": {
+     "title": "We tested the effectiveness of the ``Happy Anti-Fog Glasses Wipe'' that prevents your glasses from fogging up just by wiping them.",
+     "summary": "\"Happy Anti-Fog Glasses Wipe\" is a convenient item that can provide anti-fog effects just by wiping your glasses. I received it as a prize for the GIGAZINE winter gift release project, so I actually tried using it to see how effective it was. read more..."
+    }
+   }
+  },
+  {
+   "id": "d7d53b4f9646",
+   "title": "【年末年始セール50％オフ】2026年にAmazon・Apple Books・Google Playブックスで特に人気だったGIGAZINE書籍が年末年始期間中半額で手に入るセール開催中！【2026年1月4日(月)まで】",
+   "url": "https://gigazine.net/news/20261227-ebook-year-end-sale/",
+   "source": "GIGAZINE",
+   "category": "general",
+   "lang": "ja",
+   "weight": 5,
+   "published": "2026-12-27T08:00:00+08:00",
+   "summary": "年末の忙しい時間の息抜きにも年始の落ち着いた時間のお供にもなる電子書籍の半額セールを開催しました。2026年を通して特に注文が多かった作品ランキングをAmazon・Apple Books・Google Playブックスのストアごとに公開し、それぞれの作品を各ストアで年末年始期間中だけ50％オフにしています。ぜひこの機会にチェックお願いします。続きを読む...",
+   "i18n": {
+    "zh": {
+     "title": "【年末元旦促销50折】2026年在Amazon、Apple Books、Google Play Books上特别受欢迎的GIGAZINE图书，目前年末元旦期间半价促销！ [截至 2026 年 1 月 4 日星期一]",
+     "summary": "我们举办了电子书半价促销活动，可以用来在年底的忙碌中休息一下，也可以用来陪伴您度过年初的平静时光。我们将发布亚马逊、Apple Book、Google Play Books 各商店 2026 年全年订购量最多的作品排名，各商店仅在年末元旦假期期间对每部作品提供 50% 的折扣。请借此机会检查一下。阅读更多..."
+    },
+    "en": {
+     "title": "[Year-end and New Year sale 50% off] GIGAZINE books that were especially popular on Amazon, Apple Books, and Google Play Books in 2026 are currently on sale at half price during the year-end and New Year period! [Until Monday, January 4, 2026]",
+     "summary": "We held a half-price sale on e-books that can be used to take a break from the busy time at the end of the year or to accompany you during a calm time at the beginning of the year. We will publish a ranking of the most ordered works throughout 2026 for each Amazon, Apple Books, and Google Play Books store, and each store will offer 50% off on each work only during the year-end and New Year holidays. Please take this opportunity to check it out. read more..."
+    }
+   }
+  },
+  {
+   "id": "d13b21241a97",
+   "title": "子どもがサンタクロースの正体を他の子どもに話したらどうなるのか？",
+   "url": "https://gigazine.net/news/20261227-santa-claus-truth/",
+   "source": "GIGAZINE",
+   "category": "general",
+   "lang": "ja",
+   "weight": 5,
+   "published": "2026-12-27T07:00:00+08:00",
+   "summary": "謎に包まれたサンタクロース、その姿を偶然見かけてしまった子どもは他の子どもにサンタクロースの情報を伝えてしまうかもしれず、あるいは何も知らない子どもが他の子どもからサンタクロースについて教えられることがあるかもしれません。こうした状況に親がどう対応すればいいのかについて、幼児教育の専門家がアドバイスしています。続きを読む...",
+   "i18n": {
+    "zh": {
+     "title": "如果一个孩子告诉另一个孩子圣诞老人是谁，会发生什么？",
+     "summary": "一个碰巧看到神秘圣诞老人的孩子可能会将有关圣诞老人的信息传递给其他孩子，或者一个什么都不知道的孩子可能会被另一个孩子传授有关圣诞老人的知识。幼儿教育专家就父母应如何应对这些情况提供建议。阅读更多..."
+    },
+    "en": {
+     "title": "What happens if a child tells another child who Santa Claus is?",
+     "summary": "A child who happens to see the mysterious Santa Claus may pass on information about Santa Claus to other children, or a child who does not know anything may be taught about Santa Claus by another child. Early childhood education experts offer advice on how parents should respond to these situations. read more..."
     }
    }
   },
@@ -3132,255 +3159,192 @@
    }
   },
   {
-   "id": "360e1739c112",
-   "title": "無料でWindowsのタスクバーのトレイにワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量を表示できる「BatteryHub」",
-   "url": "https://gigazine.net/news/20261226-batteryhub/",
-   "source": "GIGAZINE",
-   "category": "general",
-   "lang": "ja",
-   "weight": 5,
-   "published": "2026-12-25T23:00:00+08:00",
-   "summary": "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wireless Battery」という名称でしたが、バージョン1.1.0よりBatteryHubへと改名されました。続きを読む...",
-   "i18n": {
-    "zh": {
-     "title": "“BatteryHub”可让您在 Windows 任务栏托盘中免费显示无线鼠标、键盘、耳机和控制器的剩余电池电量",
-     "summary": "“BatteryHub”是一款软件，可在 Windows 任务栏托盘中以易于理解的方式显示 Logitech、Razer、SteelSeries、Corsair 和 HyperX 等各种品牌的无线鼠标、键盘、耳机和控制器的剩余电池电量。以前它被称为“无线电池”，但从 1.1.0 版本开始，它已更名为 BatteryHub。阅读更多..."
-    },
-    "en": {
-     "title": "``BatteryHub'' allows you to display the remaining battery power of wireless mouse, keyboard, headset, and controller in the Windows taskbar tray for free",
-     "summary": "\"BatteryHub\" is software that displays the remaining battery power of wireless mice, keyboards, headsets, and controllers from a wide variety of brands such as Logitech, Razer, SteelSeries, Corsair, and HyperX in an easy-to-understand manner in the Windows taskbar tray. Previously it was called \"Wireless Battery\", but from version 1.1.0 it has been renamed to BatteryHub. read more..."
-    }
-   }
-  },
-  {
-   "id": "6511f0dbe5f5",
-   "title": "一般的な光学ドライブでCDや片面一層のDVD・Blu-rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」",
-   "url": "https://gigazine.net/news/20261225-disc-image-studio/",
-   "source": "GIGAZINE",
-   "category": "general",
-   "lang": "ja",
-   "weight": 5,
-   "published": "2026-12-25T22:00:00+08:00",
-   "summary": "光ディスクの盤面にイラストや文字を焼き付けるには、かつて専用ドライブや専用メディアが必要でした。そこでレーザーで信号を刻む物理層規格に沿って書き込み用データを生成し、一般的な光学ドライブと通常のCDや片面一層のDVD・Blu-rayだけで記録面に目に見える画像を描き出せるほか、通常のデータ保存との両立や実験的なカラー描画にも対応した無料のオープンソースツールが「Disc Image Studio」です。続きを読む...",
-   "i18n": {
-    "zh": {
-     "title": "“Disc Image Studio”允许您使用普通光驱在 CD、单面 DVD 和蓝光光盘的记录表面上刻录可见图像。",
-     "summary": "过去，需要特殊的驱动器和介质才能将插图和文本刻录到光盘表面。 Disc Image Studio是一款免费的开源工具，它按照用激光雕刻信号的物理层标准生成写入数据，只需一般光驱和普通CD或单面单层DVD/蓝光即可在记录表面绘制可见图像。它兼容普通数据存储，还支持实验性彩色绘制。阅读更多..."
-    },
-    "en": {
-     "title": "``Disc Image Studio'' allows you to burn visible images on the recording surface of CDs, single-sided DVDs, and Blu-rays with a general optical drive.",
-     "summary": "光ディスクの盤面にイラストや文字を焼き付けるには、かつて専用ドライブや専用メディアが必要でした。 Disc Image Studio is a free open source tool that generates writing data in accordance with the physical layer standard that engraves signals with a laser, and can draw a visible image on the recording surface with just a general optical drive and a regular CD or single-sided single-layer DVD/Blu-ray.It is compatible with normal data storage and also supports experimental color drawing. read more..."
-    }
-   }
-  },
-  {
-   "id": "d3b9a71d3c20",
-   "title": "ASUSのメモリ64GB搭載14型ビジネス向けノートPC「ASUS ExpertBook Ultra(B9406CAA)」レビュー",
-   "url": "https://gigazine.net/news/20261225-asus-expertbook-ultra-b9406/",
-   "source": "GIGAZINE",
-   "category": "general",
-   "lang": "ja",
-   "weight": 5,
-   "published": "2026-12-25T21:30:00+08:00",
-   "summary": "「ASUS ExpertBook Ultra(B9406CAA)」は14型の有機ELディスプレイを備えた重さ約1.1kgのビジネス向けノートPCです。Intelの「Core Ultra X7 358H」と64GBのメモリを搭載したモデルを借りることができたので、外観をチェックしたり各種ベンチマークを実行したりしてみました。続きを読む...",
-   "i18n": {
-    "zh": {
-     "title": "华硕14英寸64GB内存商务笔记本电脑“ASUS ExpertBook Ultra (B9406CAA)”评测",
-     "summary": "“ASUS ExpertBook Ultra (B9406CAA)”是一款重约1.1公斤、配备14英寸有机EL显示屏的商务笔记本电脑。我借到了一台配备英特尔“Core Ultra X7 358H”和64GB内存的型号，所以我检查了外观并运行了各种基准测试。阅读更多..."
-    },
-    "en": {
-     "title": "Review of ASUS's 14-inch business notebook PC with 64GB of memory \"ASUS ExpertBook Ultra (B9406CAA)\"",
-     "summary": "\"ASUS ExpertBook Ultra (B9406CAA)\" is a business notebook PC weighing approximately 1.1 kg and equipped with a 14-inch organic EL display. I was able to borrow a model equipped with Intel's \"Core Ultra X7 358H\" and 64GB of memory, so I checked the appearance and ran various benchmarks. read more..."
-    }
-   }
-  },
-  {
-   "id": "f08a774c4e2a",
-   "title": "【漫画更新】Shin no Jitsuryoku wa Girigiri made Kakushiteiyou to Omou 第 41 话「Shadow Moon」",
-   "url": "https://mangadex.org/chapter/2e2a5892-cbdf-40d5-9112-d6b2f45a1d1a",
+   "id": "ef2a9d1d3500",
+   "title": "【漫画更新】Koi tte Nande Hen to Niteru no 第 ? 话",
+   "url": "https://mangadex.org/chapter/6699861c-08a5-4535-bdd8-e4b95a3fe126",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-26T23:57:26+08:00",
+   "published": "2026-12-27T09:13:05+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】真の能力はギリギリまで隠していようと想う 第41話「シャドームーン」"
+     "title": "【マンガ更新】恋ってなんだ編と二照の章?"
     },
     "en": {
-     "title": "【Manga Update】Shin no Jitsuryoku wa Girigiri made Kakushiteiyou to Omou Chapter 41 \"Shadow Moon\""
+     "title": "【Manga Update】Koi tte Nande Hen to Niteru no Chapter ?"
     }
    }
   },
   {
-   "id": "42dcf871606b",
-   "title": "【漫画更新】Maou ni Natta node, Dungeon Tsukutte Jingai Musume to Honobono Suru 第 94.2 话",
-   "url": "https://mangadex.org/chapter/fa441b49-e9ee-40a5-97b9-13c30f5a87c7",
+   "id": "d31bab752009",
+   "title": "【漫画更新】FUGA: Melodies of Steel 第 ? 话「Solatorobo Fanbook Complete Collection: Comic Section」",
+   "url": "https://mangadex.org/chapter/d76f4103-dc75-4d8f-836c-48c976d0db52",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-26T23:57:26+08:00",
+   "published": "2026-12-27T09:13:05+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】魔王になったノード、ダンジョンつくって人外娘とほのぼのする 第94.2話"
+     "title": "【マンガ更新】FUGA 鋼鉄の旋律編? 『ソラトロボ ファンブック大全集 コミック編』"
     },
     "en": {
-     "title": "【Manga Update】Maou ni Natta node, Dungeon Tsukutte Jingai Musume to Honobono Suru Chapter 94.2"
+     "title": "【Manga Update】FUGA: Melodies of Steel Chapter ? \"Solatorobo Fanbook Complete Collection: Comic Section\""
     }
    }
   },
   {
-   "id": "116e4188ed9a",
-   "title": "【漫画更新】Kyou kara Onushi wa Warawa no Musuko 第 28 话",
-   "url": "https://mangadex.org/chapter/9bda077c-d0a1-40e7-9d80-25a4c4d94fa8",
+   "id": "8cdcd197ecf2",
+   "title": "【漫画更新】Tokusatsu Gagaga 第 105 话「Spirit」",
+   "url": "https://mangadex.org/chapter/d2eca8b7-2ab4-4aa4-bbfe-6ce6a3b40775",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-26T23:57:26+08:00",
+   "published": "2026-12-27T09:13:05+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】今日から主は笑いの娘 第28話"
+     "title": "【マンガ更新】トクサツガガガ 第105話「スピリット」"
     },
     "en": {
-     "title": "【Manga Update】Kyou kara Onushi wa Warawa no Musuko Chapter 28"
+     "title": "【Manga Update】Tokusatsu Gagaga Chapter 105 \"Spirit\""
     }
    }
   },
   {
-   "id": "8fd99947a15c",
-   "title": "【漫画更新】Official \"Test\" Manga 第 86.3 话「Bad Apple!! (10fps gif)」",
-   "url": "https://mangadex.org/chapter/7290bd04-207d-4d57-bda3-6b3e1aa53615",
+   "id": "d6c2b9c008cd",
+   "title": "【漫画更新】Okaasan Boukensha, Login Bonus de Skill \"Shufu\" ni Mezamemashita. Shuuichi Moraeru Chirashi de Boukensha Seikatsu Ganbarimasu! 第 57 话「This Hated Form」",
+   "url": "https://mangadex.org/chapter/7db9f2de-0a70-449b-bfbe-6c4a0d8073cf",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-26T23:57:26+08:00",
+   "published": "2026-12-27T09:13:05+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】『テスト』公式マンガ第86.3話「Bad Apple!!（10fps gif）」"
+     "title": "【マンガ更新】おかあさん冒険社、ログインボーナスでスキル『主婦』にめざめました。修一もえるちらしで冒険者生活がんばります！第57話「憎むべきこの姿」"
     },
     "en": {
-     "title": "【Manga Update】Official \"Test\" Manga Chapter 86.3 \"Bad Apple!! (10fps gif)\""
+     "title": "【Manga Update】Okaasan Boukensha, Login Bonus de Skill \"Shufu\" ni Mezamemashita. Shuuichi Moraeru Chirashi de Boukensha Seikatsu Ganbarimasu! Chapter 57 \"This Hated Form\""
     }
    }
   },
   {
-   "id": "a8a368b07c27",
-   "title": "【漫画更新】Umanori Sarete Tairyoku ga Nakunaru made Yarareru Akuyaku: Kondo wa Shujinkou no Koukando o Agemakutteitara Zen'in ni Horerareta Ken 第 3 话",
-   "url": "https://mangadex.org/chapter/c02a064a-bf27-47f5-9c84-87b3f08a9517",
+   "id": "79b4a1abb5ec",
+   "title": "【漫画更新】SILLY PIGEONS 2 第 4 话「VOLUME 5 CHAPTER 4」",
+   "url": "https://mangadex.org/chapter/8fea5aea-3220-4a32-9c65-dda988c1c4c4",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-26T23:57:26+08:00",
+   "published": "2026-12-27T09:13:05+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】「馬乗られて大力がなくなるまでやられる悪役:近藤は修人行の交感堂をあげマクっていたら全員に放たれた剣」第3話"
+     "title": "【コミック更新】SILLY PIGIONS 2 第4章「5巻第4章」"
     },
     "en": {
-     "title": "【Manga Update】Umanori Sarete Tairyoku ga Nakunaru made Yarareru Akuyaku: Kondo wa Shujinkou no Koukando o Agemakutteitara Zen'in ni Horerareta Ken Chapter 3"
+     "title": "【Comic Update】SILLY PIGEONS 2 Chapter 4 \"VOLUME 5 CHAPTER 4\""
     }
    }
   },
   {
-   "id": "3d41c0b949ab",
-   "title": "【漫画更新】Mimi 第 273 话「Favorite Film.」",
-   "url": "https://mangadex.org/chapter/ec7919dd-eb55-4bf8-9285-4f19859af447",
+   "id": "65e89e998530",
+   "title": "【漫画更新】Cardfight!! Vanguard DivineZ Parallactic Dawn Arc 第 13 话「Parallactic Dawn - 1」",
+   "url": "https://mangadex.org/chapter/b1cd9c8c-7b95-47a1-8069-86bc9c788da9",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-26T23:57:26+08:00",
+   "published": "2026-12-27T09:13:05+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】ミミ 第273話「好きな映画」。"
+     "title": "【マンガ更新】カードファイト!!ヴァンガード DivineZ パララクティック・ドーン編 第13章「パララクティック・ドーン-1」"
     },
     "en": {
-     "title": "【Manga Update】Mimi Chapter 273 \"Favorite Film.\""
+     "title": "【Manga Update】Cardfight!! Vanguard DivineZ Parallactic Dawn Arc Chapter 13 \"Parallactic Dawn - 1\""
     }
    }
   },
   {
-   "id": "82b874c543f1",
-   "title": "【漫画更新】Ippitsu Ayaru 第 11 话「ELEVENTH BRUSH STROKE: OF WAKA POETRY AND LOVE」",
-   "url": "https://mangadex.org/chapter/da6eb3f7-89ef-4b16-aa89-90d671c51902",
+   "id": "73a7b580e67a",
+   "title": "【漫画更新】Dear Boys: The Early Days 第 3 话「Loose Boys Stand Up Please!?」",
+   "url": "https://mangadex.org/chapter/bdab429c-22a0-4cba-8fea-5490f161b2e1",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-26T23:57:26+08:00",
+   "published": "2026-12-27T09:13:05+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】一筆あやる 第11章「ELEVENTH BRUSH STROKE: OF WAKA POETRY AND LOVE」"
+     "title": "【マンガ更新】Dear Boys: The Early Days 第3章「Loose Boys Stand Up Please!?」"
     },
     "en": {
-     "title": "【Manga Update】Ippitsu Ayaru Chapter 11 \"ELEVENTH BRUSH STROKE: OF WAKA POETRY AND LOVE\""
+     "title": "【Manga Update】Dear Boys: The Early Days Chapter 3 \"Loose Boys Stand Up Please!?\""
     }
    }
   },
   {
-   "id": "489fae6b8c6b",
-   "title": "【漫画更新】Lunolita 第 16 话「ALL ABOUT LOVE」",
-   "url": "https://mangadex.org/chapter/91145706-2a7e-4705-b18f-0a6cb8b5de7a",
+   "id": "fce70c6c084c",
+   "title": "【漫画更新】Cosmic Mimimi 第 2 话「A Premonition Of Super Rotation」",
+   "url": "https://mangadex.org/chapter/5e5d2e95-24f6-4b19-986c-ebb7f8f43c8e",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-26T23:57:26+08:00",
+   "published": "2026-12-27T09:13:05+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】ルノリータ 第16話「ALL ABOUT LOVE」"
+     "title": "【マンガ更新】コズミックミミミ 第2章「スーパーローテーションの予感」"
     },
     "en": {
-     "title": "【Manga Update】Lunolita Chapter 16 \"ALL ABOUT LOVE\""
+     "title": "【Manga Update】Cosmic Mimimi Chapter 2 \"A Premonition Of Super Rotation\""
     }
    }
   },
   {
-   "id": "fdca7b3d5def",
-   "title": "【漫画更新】Muteki no Subaru 第 33 话「Untouchable」",
-   "url": "https://mangadex.org/chapter/2d90b6e0-194c-47cc-9774-3183936a6756",
+   "id": "1f70054090e2",
+   "title": "【漫画更新】Disney Twisted Wonderland: Anthology Comic 第 7 话「Second-Year Student Sleepover!」",
+   "url": "https://mangadex.org/chapter/5a1c7052-0edb-4445-8f83-673131bceec4",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-26T23:57:26+08:00",
+   "published": "2026-12-27T09:13:05+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】無敵のスバル 第33話「アンタッチャブル」"
+     "title": "【コミック更新】ディズニー ツイステッドワンダーランド アンソロジーコミック 第7章「2年生のお泊り会！」"
     },
     "en": {
-     "title": "【Manga Update】Muteki no Subaru Chapter 33 \"Untouchable\""
+     "title": "【Comic Update】Disney Twisted Wonderland: Anthology Comic Chapter 7 \"Second-Year Student Sleepover!\""
     }
    }
   },
   {
-   "id": "544503a25ddc",
-   "title": "【漫画更新】Eiyuu Kikan 第 78 话「“BEST FRIENDS”」",
-   "url": "https://mangadex.org/chapter/2f949215-66af-47eb-95f9-3f68d18d0ff0",
+   "id": "8e15a722f658",
+   "title": "【漫画更新】Hero Girl × Healer Boy: Touch or Death 第 82 话「Approaching Ogre Part 2」",
+   "url": "https://mangadex.org/chapter/707800e3-b335-44a3-b069-0b026152435b",
    "source": "MangaDex",
    "category": "comic",
    "lang": "zh",
    "weight": 4,
-   "published": "2026-12-26T23:57:26+08:00",
+   "published": "2026-12-27T09:13:05+08:00",
    "summary": "",
    "i18n": {
     "ja": {
-     "title": "【マンガ更新】英雄気分 第78話「BEST FRIENDS」"
+     "title": "【マンガ更新】ヒーロー女子×ヒーラー男子：Touch or Death 第82話「迫るオーガ 後編」"
     },
     "en": {
-     "title": "【Manga Update】Eiyuu Kikan Chapter 78 \"\"BEST FRIENDS\"\""
+     "title": "[Manga Update] Hero Girl × Healer Boy: Touch or Death Chapter 82 \"Approaching Ogre Part 2\""
     }
    }
   }
